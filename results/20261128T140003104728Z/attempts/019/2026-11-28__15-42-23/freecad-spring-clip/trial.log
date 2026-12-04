@@ -1,0 +1,6 @@
+2026-11-28T15:42:25.021608+00:00 INFO trial start task=freecad-spring-clip
+2026-11-28T15:42:26.021608+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/freecad-spring-clip:4.1.0
+2026-11-28T15:42:29.021608+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:48:22.112439+00:00 INFO agent finished steps=18
+2026-11-28T15:48:25.112439+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T15:48:25.112439+00:00 INFO trial end duration=362.1s

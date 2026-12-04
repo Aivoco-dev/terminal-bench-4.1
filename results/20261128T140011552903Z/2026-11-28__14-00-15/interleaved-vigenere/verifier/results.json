@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_plaintext_english",
+      "status": "passed"
+    },
+    {
+      "name": "test_key_recovered",
+      "status": "passed"
+    },
+    {
+      "name": "test_length_preserved",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.11
+}

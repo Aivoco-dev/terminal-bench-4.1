@@ -1,0 +1,43 @@
+{
+  "task_name": "vf2-speedup-networkx",
+  "trial_name": "vf2-speedup-networkx__4cb7ae06",
+  "instruction": "Speed up the graph isomorphism check in /app/isomorph.py. The pure Python matcher takes over 90 seconds on the benchmark graphs; make it finish under 10 seconds with identical verdicts while keeping the public function signature.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T19:32:16.427779+00:00",
+  "completed_at": "2026-11-28T19:35:35.577736+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T19:32:22.427779+00:00",
+    "finished_at": "2026-11-28T19:35:32.577736+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_runtime",
+        "status": "passed"
+      },
+      {
+        "name": "test_verdicts_identical",
+        "status": "passed"
+      },
+      {
+        "name": "test_small_graphs",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2215611,
+  "n_output_tokens": 1508,
+  "metrics": {
+    "steps": 11,
+    "duration_s": 199.15
+  }
+}

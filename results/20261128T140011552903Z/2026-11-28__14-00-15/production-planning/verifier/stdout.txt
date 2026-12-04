@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_plan_schema                               [ 25%] PASSED
+tests/test_outputs.py::test_feasible                                  [ 25%] PASSED
+tests/test_outputs.py::test_objective_reported                        [ 25%] PASSED
+tests/test_outputs.py::test_solve_time                                [ 25%] PASSED
+============================== 4 passed in 1.60s ==============================

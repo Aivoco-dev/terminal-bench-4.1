@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_dialog_validation",
+      "status": "passed"
+    },
+    {
+      "name": "test_tab_order",
+      "status": "failed"
+    },
+    {
+      "name": "test_submit_state",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.58
+}

@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_totals",
+      "status": "failed"
+    },
+    {
+      "name": "test_idempotency",
+      "status": "passed"
+    },
+    {
+      "name": "test_quarantine",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.7
+}

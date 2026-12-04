@@ -1,0 +1,47 @@
+{
+  "task_name": "fp8-rmsnorm-gemm",
+  "trial_name": "fp8-rmsnorm-gemm__67ab8881",
+  "instruction": "Write a Triton kernel in /app/kernel.py that fuses RMSNorm with an FP8 GEMM for the shapes given in /app/bench.py. `python bench.py` must report a speedup of at least 1.35x over the reference and a relative error below 2e-2, then write the numbers to /app/result.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:22:13.121865+00:00",
+  "completed_at": "2026-11-28T15:29:45.735404+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:22:19.121865+00:00",
+    "finished_at": "2026-11-28T15:29:42.735404+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_kernel_module",
+        "status": "passed"
+      },
+      {
+        "name": "test_speedup_threshold",
+        "status": "passed"
+      },
+      {
+        "name": "test_relative_error",
+        "status": "passed"
+      },
+      {
+        "name": "test_result_json",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4509237,
+  "n_output_tokens": 3291,
+  "metrics": {
+    "steps": 23,
+    "duration_s": 452.61
+  }
+}

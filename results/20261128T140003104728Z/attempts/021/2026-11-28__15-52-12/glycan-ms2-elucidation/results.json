@@ -1,0 +1,43 @@
+{
+  "task_name": "glycan-ms2-elucidation",
+  "trial_name": "glycan-ms2-elucidation__a9b94fbe",
+  "instruction": "The file /app/data/spectrum.mgf holds one MS2 spectrum of a permethylated N-glycan. Determine its composition and write it to /app/out/glycan.txt as a condensed notation such as Hex5HexNAc4NeuAc1, together with /app/out/fragments.csv listing the matched oxonium ions.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:52:12.366938+00:00",
+  "completed_at": "2026-11-28T15:58:32.562311+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:52:18.366938+00:00",
+    "finished_at": "2026-11-28T15:58:29.562311+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_glycan_composition",
+        "status": "passed"
+      },
+      {
+        "name": "test_fragments_file",
+        "status": "passed"
+      },
+      {
+        "name": "test_oxonium_assignment",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3598024,
+  "n_output_tokens": 2901,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 380.2
+  }
+}

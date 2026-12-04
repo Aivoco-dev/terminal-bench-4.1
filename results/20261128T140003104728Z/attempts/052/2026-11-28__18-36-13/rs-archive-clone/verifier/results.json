@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_manifest_history",
+      "status": "passed"
+    },
+    {
+      "name": "test_content_addressed",
+      "status": "passed"
+    },
+    {
+      "name": "test_dedup",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.7
+}

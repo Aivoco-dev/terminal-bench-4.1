@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_shards_consistent",
+      "status": "failed"
+    },
+    {
+      "name": "test_index_repaired",
+      "status": "failed"
+    },
+    {
+      "name": "test_stream_deterministic",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.68
+}

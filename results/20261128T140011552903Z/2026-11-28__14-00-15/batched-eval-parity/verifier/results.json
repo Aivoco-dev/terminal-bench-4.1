@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_kernel_compiles",
+      "status": "passed"
+    },
+    {
+      "name": "test_parity_within_tolerance",
+      "status": "passed"
+    },
+    {
+      "name": "test_report_fields",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 2.03
+}

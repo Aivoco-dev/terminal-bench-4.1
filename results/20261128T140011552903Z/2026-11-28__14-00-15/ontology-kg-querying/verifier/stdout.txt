@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_all_questions_answered                    [ 25%] PASSED
+tests/test_outputs.py::test_q1_devices                                [ 25%] PASSED
+tests/test_outputs.py::test_q4_no_reading_devices                     [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_q4_no_reading_devices __________________________________
+    def test_q4_no_reading_devices():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in q4 no reading devices
+
+========================= 1 failed, 2 passed in 1.30s =========================

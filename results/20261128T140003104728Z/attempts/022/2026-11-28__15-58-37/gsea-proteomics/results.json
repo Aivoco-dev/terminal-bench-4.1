@@ -1,0 +1,47 @@
+{
+  "task_name": "gsea-proteomics",
+  "trial_name": "gsea-proteomics__43321716",
+  "instruction": "Run a GSEA style enrichment on the protein differential expression table in /app/data/de.tsv against the gene sets in /app/data/sets.gmt. Write the top 15 enriched sets to /app/out/gsea.tsv with NES, p-value and FDR, using 1000 permutations and the set size limits 15-500.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:58:37.562311+00:00",
+  "completed_at": "2026-11-28T16:04:03.444059+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:58:43.562311+00:00",
+    "finished_at": "2026-11-28T16:04:00.444059+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_output_columns",
+        "status": "passed"
+      },
+      {
+        "name": "test_top15_sets",
+        "status": "passed"
+      },
+      {
+        "name": "test_running_sum",
+        "status": "passed"
+      },
+      {
+        "name": "test_fdr_monotone",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3187917,
+  "n_output_tokens": 2408,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 325.88
+  }
+}

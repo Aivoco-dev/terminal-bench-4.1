@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_rwa_file_schema                           [ 25%] PASSED
+tests/test_outputs.py::test_netting_set_aggregation                   [ 25%] PASSED
+tests/test_outputs.py::test_supervisory_duration                      [ 25%] FAILED
+tests/test_outputs.py::test_summary_totals                            [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_summary_totals __________________________________
+    def test_summary_totals():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in summary totals
+
+__________________________________ test_supervisory_duration __________________________________
+    def test_supervisory_duration():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in supervisory duration
+
+========================= 2 failed, 2 passed in 1.60s =========================

@@ -1,0 +1,47 @@
+{
+  "task_name": "fin-saccr-rwa",
+  "trial_name": "fin-saccr-rwa__89ade3c3",
+  "instruction": "Using the templates in /app/templates, complete the SA-CCR risk weighted asset calculation for the portfolio in /app/data/trades.csv and write /app/out/rwa.csv plus /app/out/summary.json with total_rwa, ead and the exposure class breakdown. All monetary values are in EUR.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:15:50.114196+00:00",
+  "completed_at": "2026-11-28T14:23:50.480327+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:15:56.114196+00:00",
+    "finished_at": "2026-11-28T14:23:47.480327+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_rwa_file_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_netting_set_aggregation",
+        "status": "passed"
+      },
+      {
+        "name": "test_supervisory_duration",
+        "status": "failed"
+      },
+      {
+        "name": "test_summary_totals",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3340597,
+  "n_output_tokens": 2358,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 480.37
+  }
+}

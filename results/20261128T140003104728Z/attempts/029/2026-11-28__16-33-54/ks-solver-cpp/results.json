@@ -1,0 +1,43 @@
+{
+  "task_name": "ks-solver-cpp",
+  "trial_name": "ks-solver-cpp__314910ee",
+  "instruction": "The C++ solver in /app solves the Kuramoto-Sivashinsky equation with an explicit scheme. Make `make && ./solver --check` pass, and keep the binary output /app/out/u_final.bin identical in shape to the reference (256 doubles, little endian). Reduce the reported L2 error below 1e-3.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:33:54.584590+00:00",
+  "completed_at": "2026-11-28T16:40:50.989046+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:34:00.584590+00:00",
+    "finished_at": "2026-11-28T16:40:47.989046+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_build",
+        "status": "passed"
+      },
+      {
+        "name": "test_l2_error",
+        "status": "passed"
+      },
+      {
+        "name": "test_output_shape",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4525664,
+  "n_output_tokens": 3011,
+  "metrics": {
+    "steps": 23,
+    "duration_s": 416.4
+  }
+}

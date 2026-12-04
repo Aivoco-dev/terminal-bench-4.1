@@ -1,0 +1,43 @@
+{
+  "task_name": "distributed-dedup",
+  "trial_name": "distributed-dedup__90a2f042",
+  "instruction": "A distributed dedup service in /app has a race that duplicates records when two shards agree on a hash. Make /app/test_duplicates.py pass reliably (run it 20 times) and keep the shard assignment stable, so moving one record never rehashes others.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:53:44.399499+00:00",
+  "completed_at": "2026-11-28T14:58:52.176706+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:53:50.399499+00:00",
+    "finished_at": "2026-11-28T14:58:49.176706+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_suite_passes",
+        "status": "passed"
+      },
+      {
+        "name": "test_repeated_runs_stable",
+        "status": "passed"
+      },
+      {
+        "name": "test_shard_assignment_stable",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3587331,
+  "n_output_tokens": 2329,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 307.78
+  }
+}

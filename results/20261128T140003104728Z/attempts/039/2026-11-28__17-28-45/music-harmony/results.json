@@ -1,0 +1,43 @@
+{
+  "task_name": "music-harmony",
+  "trial_name": "music-harmony__dc242930",
+  "instruction": "Analyse the chorale in /app/data/chorale.mid: write /app/out/chords.csv with one row per beat containing the sounding pitch classes and the Roman numeral in the key of the piece, and /app/out/cadences.json listing every authentic and half cadence with its measure number.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T17:28:45.297530+00:00",
+  "completed_at": "2026-11-28T17:34:11.179278+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T17:28:51.297530+00:00",
+    "finished_at": "2026-11-28T17:34:08.179278+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_chords_rows",
+        "status": "passed"
+      },
+      {
+        "name": "test_roman_numerals",
+        "status": "passed"
+      },
+      {
+        "name": "test_cadences",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3348957,
+  "n_output_tokens": 2773,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 325.88
+  }
+}

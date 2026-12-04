@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_build_succeeds",
+      "status": "passed"
+    },
+    {
+      "name": "test_no_sorry",
+      "status": "failed"
+    },
+    {
+      "name": "test_statement_unchanged",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.56
+}

@@ -1,0 +1,43 @@
+{
+  "task_name": "interleaved-vigenere",
+  "trial_name": "interleaved-vigenere__b1ee2975",
+  "instruction": "Decrypt /app/cipher.txt, produced by an interleaved Vigenere cipher with key length 5, and write the plaintext to /app/plain.txt. Then recover the key and write it to /app/key.txt. The plaintext is English with spaces preserved.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:37:59.099685+00:00",
+  "completed_at": "2026-11-28T14:42:09.725492+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:38:05.099685+00:00",
+    "finished_at": "2026-11-28T14:42:06.725492+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_plaintext_english",
+        "status": "passed"
+      },
+      {
+        "name": "test_key_recovered",
+        "status": "passed"
+      },
+      {
+        "name": "test_length_preserved",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2599265,
+  "n_output_tokens": 1824,
+  "metrics": {
+    "steps": 13,
+    "duration_s": 250.63
+  }
+}

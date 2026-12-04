@@ -1,0 +1,47 @@
+{
+  "task_name": "heat-pump-warranty",
+  "trial_name": "heat-pump-warranty__9b10f303",
+  "instruction": "The warranty claim export in /app/data/claims.csv must be scored against the policy in /app/docs/warranty_policy.md. Produce /app/out/claims_scored.csv adding decision, coverage_years and reason columns, and /app/out/summary.json with counts per decision.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:33:31.673878+00:00",
+  "completed_at": "2026-11-28T14:38:44.956137+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:33:37.673878+00:00",
+    "finished_at": "2026-11-28T14:38:41.956137+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_columns_present",
+        "status": "passed"
+      },
+      {
+        "name": "test_late_claim_rejection",
+        "status": "passed"
+      },
+      {
+        "name": "test_service_record_cap",
+        "status": "passed"
+      },
+      {
+        "name": "test_summary_counts",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 2089963,
+  "n_output_tokens": 1716,
+  "metrics": {
+    "steps": 10,
+    "duration_s": 313.28
+  }
+}

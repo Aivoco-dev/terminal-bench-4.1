@@ -1,0 +1,6 @@
+2026-11-28T14:00:17.552903+00:00 INFO trial start task=atrx-vep-crispr
+2026-11-28T14:00:18.552903+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/atrx-vep-crispr:4.1.0
+2026-11-28T14:00:21.552903+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:04:44.064194+00:00 INFO agent finished steps=21
+2026-11-28T14:04:47.064194+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T14:04:47.064194+00:00 INFO trial end duration=271.5s

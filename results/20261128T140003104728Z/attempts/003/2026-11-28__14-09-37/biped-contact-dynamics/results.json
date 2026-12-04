@@ -1,0 +1,47 @@
+{
+  "task_name": "biped-contact-dynamics",
+  "trial_name": "biped-contact-dynamics__b58ab38b",
+  "instruction": "A planar biped contact model is provided in /app/model.py. Simulate 2 seconds at 1 kHz under the provided gait input and write the state trajectory to /app/trajectory.npz with arrays t, q, qd and a scalar metadata entry energy_drift. The simulation must remain finite and the contact impulses must be non-negative.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:09:37.345516+00:00",
+  "completed_at": "2026-11-28T14:16:15.645430+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:09:43.345516+00:00",
+    "finished_at": "2026-11-28T14:16:12.645430+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_trajectory_arrays",
+        "status": "passed"
+      },
+      {
+        "name": "test_trajectory_finite",
+        "status": "passed"
+      },
+      {
+        "name": "test_contact_impulses_non_negative",
+        "status": "passed"
+      },
+      {
+        "name": "test_energy_drift_bounded",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4158036,
+  "n_output_tokens": 3002,
+  "metrics": {
+    "steps": 21,
+    "duration_s": 398.3
+  }
+}

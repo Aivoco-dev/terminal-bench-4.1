@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_output_loadable                           [ 25%] PASSED
+tests/test_outputs.py::test_tensor_count                              [ 25%] PASSED
+tests/test_outputs.py::test_mlp_shard_concat                          [ 25%] FAILED
+tests/test_outputs.py::test_embed_unsharded                           [ 25%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_mlp_shard_concat __________________________________
+    def test_mlp_shard_concat():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in mlp shard concat
+
+========================= 1 failed, 3 passed in 1.60s =========================

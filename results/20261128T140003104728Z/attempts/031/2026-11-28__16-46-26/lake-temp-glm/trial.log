@@ -1,0 +1,6 @@
+2026-11-28T16:46:28.870794+00:00 INFO trial start task=lake-temp-glm
+2026-11-28T16:46:29.870794+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/lake-temp-glm:4.1.0
+2026-11-28T16:46:32.870794+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T16:51:13.543459+00:00 INFO agent finished steps=15
+2026-11-28T16:51:16.543459+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T16:51:16.543459+00:00 INFO trial end duration=289.7s

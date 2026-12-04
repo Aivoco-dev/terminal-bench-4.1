@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_step_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_stl_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_diameter",
+      "status": "passed"
+    },
+    {
+      "name": "test_blade_count",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.7
+}

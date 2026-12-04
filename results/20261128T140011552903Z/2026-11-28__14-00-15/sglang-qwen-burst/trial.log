@@ -1,0 +1,6 @@
+2026-11-28T15:20:55.528726+00:00 INFO trial start task=sglang-qwen-burst
+2026-11-28T15:20:56.528726+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/sglang-qwen-burst:4.1.0
+2026-11-28T15:20:59.528726+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:26:24.696469+00:00 INFO agent finished steps=12
+2026-11-28T15:26:27.696469+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:26:27.696469+00:00 INFO trial end duration=334.2s

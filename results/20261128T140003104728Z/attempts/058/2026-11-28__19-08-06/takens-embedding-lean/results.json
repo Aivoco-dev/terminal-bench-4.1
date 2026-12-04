@@ -1,0 +1,43 @@
+{
+  "task_name": "takens-embedding-lean",
+  "trial_name": "takens-embedding-lean__85b4dbc3",
+  "instruction": "Formalise and prove the Takens delay embedding lemma in /app/Lean/Takens.lean. The file currently contains the statement plus two sorries. `lake build` must succeed with no sorries, and the theorem Takens.embedding_injective must keep its exact statement.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T19:08:06.168996+00:00",
+  "completed_at": "2026-11-28T19:14:44.468910+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T19:08:12.168996+00:00",
+    "finished_at": "2026-11-28T19:14:41.468910+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_build",
+        "status": "passed"
+      },
+      {
+        "name": "test_no_sorry",
+        "status": "passed"
+      },
+      {
+        "name": "test_statement_preserved",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 2289609,
+  "n_output_tokens": 1512,
+  "metrics": {
+    "steps": 11,
+    "duration_s": 398.3
+  }
+}

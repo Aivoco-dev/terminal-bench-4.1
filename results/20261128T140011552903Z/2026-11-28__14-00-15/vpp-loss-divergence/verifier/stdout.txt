@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_no_nan                                    [ 25%] PASSED
+tests/test_outputs.py::test_final_return                              [ 25%] FAILED
+tests/test_outputs.py::test_fix_documented                            [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_final_return __________________________________
+    def test_final_return():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in final return
+
+__________________________________ test_fix_documented __________________________________
+    def test_fix_documented():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in fix documented
+
+========================= 2 failed, 1 passed in 1.30s =========================

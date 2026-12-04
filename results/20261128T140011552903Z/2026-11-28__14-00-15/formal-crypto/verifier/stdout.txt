@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_build_succeeds                            [ 25%] PASSED
+tests/test_outputs.py::test_no_sorry                                  [ 25%] FAILED
+tests/test_outputs.py::test_statement_unchanged                       [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_no_sorry __________________________________
+    def test_no_sorry():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in no sorry
+
+__________________________________ test_statement_unchanged __________________________________
+    def test_statement_unchanged():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in statement unchanged
+
+========================= 2 failed, 1 passed in 1.30s =========================

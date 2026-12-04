@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_shards_consistent                         [ 25%] FAILED
+tests/test_outputs.py::test_index_repaired                            [ 25%] FAILED
+tests/test_outputs.py::test_stream_deterministic                      [ 25%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_index_repaired __________________________________
+    def test_index_repaired():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in index repaired
+
+__________________________________ test_shards_consistent __________________________________
+    def test_shards_consistent():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in shards consistent
+
+========================= 2 failed, 1 passed in 1.30s =========================

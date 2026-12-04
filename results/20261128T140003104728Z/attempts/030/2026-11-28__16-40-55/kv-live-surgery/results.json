@@ -1,0 +1,43 @@
+{
+  "task_name": "kv-live-surgery",
+  "trial_name": "kv-live-surgery__81d877cd",
+  "instruction": "A key value store in /app has to keep serving reads while /app/rebalance.py rewrites the segment files. Make `python test_live.py` pass by fixing the locking in store.py, without stopping the writer thread and without losing any acknowledged write.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:40:55.989046+00:00",
+  "completed_at": "2026-11-28T16:46:21.870794+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:41:01.989046+00:00",
+    "finished_at": "2026-11-28T16:46:18.870794+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_no_lost_writes",
+        "status": "passed"
+      },
+      {
+        "name": "test_read_consistency",
+        "status": "passed"
+      },
+      {
+        "name": "test_writer_not_blocked",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3510256,
+  "n_output_tokens": 2410,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 325.88
+  }
+}

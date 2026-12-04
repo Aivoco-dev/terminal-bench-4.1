@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_report_keys                               [ 25%] PASSED
+tests/test_outputs.py::test_interpenetration_flag                     [ 25%] FAILED
+tests/test_outputs.py::test_void_fraction_range                       [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_interpenetration_flag __________________________________
+    def test_interpenetration_flag():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in interpenetration flag
+
+__________________________________ test_void_fraction_range __________________________________
+    def test_void_fraction_range():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in void fraction range
+
+========================= 2 failed, 1 passed in 1.30s =========================

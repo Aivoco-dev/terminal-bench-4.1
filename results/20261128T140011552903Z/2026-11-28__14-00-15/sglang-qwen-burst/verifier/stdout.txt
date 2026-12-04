@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_throughput                                [ 25%] PASSED
+tests/test_outputs.py::test_p99                                       [ 25%] FAILED
+tests/test_outputs.py::test_bench_json                                [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_bench_json __________________________________
+    def test_bench_json():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in bench json
+
+__________________________________ test_p99 __________________________________
+    def test_p99():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in p99
+
+========================= 2 failed, 1 passed in 1.30s =========================

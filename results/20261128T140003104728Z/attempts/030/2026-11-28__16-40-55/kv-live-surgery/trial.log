@@ -1,0 +1,6 @@
+2026-11-28T16:40:57.989046+00:00 INFO trial start task=kv-live-surgery
+2026-11-28T16:40:58.989046+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/kv-live-surgery:4.1.0
+2026-11-28T16:41:01.989046+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T16:46:18.870794+00:00 INFO agent finished steps=18
+2026-11-28T16:46:21.870794+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T16:46:21.870794+00:00 INFO trial end duration=325.9s

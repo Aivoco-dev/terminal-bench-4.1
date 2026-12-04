@@ -1,0 +1,6 @@
+2026-11-28T14:00:19.952903+00:00 INFO trial start task=batched-eval-parity
+2026-11-28T14:00:20.952903+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/batched-eval-parity:4.1.0
+2026-11-28T14:00:23.952903+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:06:30.891614+00:00 INFO agent finished steps=21
+2026-11-28T14:06:33.891614+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T14:06:33.891614+00:00 INFO trial end duration=375.9s

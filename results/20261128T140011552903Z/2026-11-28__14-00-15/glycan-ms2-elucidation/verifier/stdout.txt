@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_glycan_composition                        [ 25%] PASSED
+tests/test_outputs.py::test_fragments_file                            [ 25%] FAILED
+tests/test_outputs.py::test_oxonium_assignment                        [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_fragments_file __________________________________
+    def test_fragments_file():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in fragments file
+
+__________________________________ test_oxonium_assignment __________________________________
+    def test_oxonium_assignment():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in oxonium assignment
+
+========================= 2 failed, 1 passed in 1.30s =========================

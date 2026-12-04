@@ -1,0 +1,23 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_meldung_columns",
+      "status": "passed"
+    },
+    {
+      "name": "test_services_excluded",
+      "status": "failed"
+    },
+    {
+      "name": "test_control_file",
+      "status": "passed"
+    },
+    {
+      "name": "test_separator",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.45
+}

@@ -1,0 +1,6 @@
+2026-11-28T15:37:30.346471+00:00 INFO trial start task=wdm-design
+2026-11-28T15:37:31.346471+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/wdm-design:4.1.0
+2026-11-28T15:37:34.346471+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:44:43.941634+00:00 INFO agent finished steps=14
+2026-11-28T15:44:46.941634+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:44:46.941634+00:00 INFO trial end duration=438.6s

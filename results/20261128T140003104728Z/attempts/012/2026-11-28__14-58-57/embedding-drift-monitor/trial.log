@@ -1,0 +1,6 @@
+2026-11-28T14:58:59.176706+00:00 INFO trial start task=embedding-drift-monitor
+2026-11-28T14:59:00.176706+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/embedding-drift-monitor:4.1.0
+2026-11-28T14:59:03.176706+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:04:20.058454+00:00 INFO agent finished steps=12
+2026-11-28T15:04:23.058454+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T15:04:23.058454+00:00 INFO trial end duration=325.9s

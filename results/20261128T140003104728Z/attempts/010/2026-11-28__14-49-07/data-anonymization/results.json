@@ -1,0 +1,47 @@
+{
+  "task_name": "data-anonymization",
+  "trial_name": "data-anonymization__6db6fc40",
+  "instruction": "The CSV in /app/input/customers.csv contains direct identifiers. Produce /app/output/customers.csv with pseudonymised ids and no re-identifiable free text, and /app/output/mapping.json that maps each original id to its pseudonym. The output must keep k=5 anonymity on (postcode, birth_year) and preserve row count and column order.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:49:07.831376+00:00",
+  "completed_at": "2026-11-28T14:53:39.399499+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:49:13.831376+00:00",
+    "finished_at": "2026-11-28T14:53:36.399499+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_row_and_column_contract",
+        "status": "passed"
+      },
+      {
+        "name": "test_identifiers_removed",
+        "status": "passed"
+      },
+      {
+        "name": "test_k_anonymity",
+        "status": "passed"
+      },
+      {
+        "name": "test_mapping_bijection",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2801771,
+  "n_output_tokens": 2157,
+  "metrics": {
+    "steps": 14,
+    "duration_s": 271.57
+  }
+}

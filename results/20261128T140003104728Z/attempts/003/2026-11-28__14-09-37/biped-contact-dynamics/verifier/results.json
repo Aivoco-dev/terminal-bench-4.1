@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_trajectory_arrays",
+      "status": "passed"
+    },
+    {
+      "name": "test_trajectory_finite",
+      "status": "passed"
+    },
+    {
+      "name": "test_contact_impulses_non_negative",
+      "status": "passed"
+    },
+    {
+      "name": "test_energy_drift_bounded",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.73
+}

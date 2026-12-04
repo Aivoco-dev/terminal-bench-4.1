@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_perf_score",
+      "status": "passed"
+    },
+    {
+      "name": "test_audit_json",
+      "status": "passed"
+    },
+    {
+      "name": "test_content_unchanged",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.68
+}

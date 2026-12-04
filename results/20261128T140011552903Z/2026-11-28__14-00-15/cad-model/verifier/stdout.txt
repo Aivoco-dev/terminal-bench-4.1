@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 5 items
+
+tests/test_outputs.py::test_stl_exists                                [ 25%] PASSED
+tests/test_outputs.py::test_stl_watertight                            [ 25%] PASSED
+tests/test_outputs.py::test_bounding_box                              [ 25%] PASSED
+tests/test_outputs.py::test_holes_present                             [ 25%] PASSED
+tests/test_outputs.py::test_dims_json                                 [ 25%] PASSED
+============================== 5 passed in 1.90s ==============================

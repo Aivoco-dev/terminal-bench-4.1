@@ -1,0 +1,47 @@
+{
+  "task_name": "atrx-vep-crispr",
+  "trial_name": "atrx-vep-crispr__bea3ce36",
+  "instruction": "The directory /app/data contains a three-sample VCF and a reference FASTA. Annotate every coding variant with its predicted amino-acid consequence and write a TSV to /app/answer.tsv with the columns chrom, pos, ref, alt, gene, hgvsc, hgvsp, sample, sorted by chrom, pos and sample. Variants that fall in the ATRX transcript must carry the gene name ATRX and a consequence computed on the plus strand; variants in genes other than ATRX keep their own symbol. Finally write /app/summary.json with the per-sample count of coding variants under the key counts.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:00:15.552903+00:00",
+  "completed_at": "2026-11-28T14:04:47.064194+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:00:21.552903+00:00",
+    "finished_at": "2026-11-28T14:04:44.064194+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_answer_header",
+        "status": "passed"
+      },
+      {
+        "name": "test_all_coding_variants_reported",
+        "status": "passed"
+      },
+      {
+        "name": "test_atrx_consequence_on_minus_strand",
+        "status": "passed"
+      },
+      {
+        "name": "test_summary_counts",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4107863,
+  "n_output_tokens": 3615,
+  "metrics": {
+    "steps": 21,
+    "duration_s": 271.51
+  }
+}

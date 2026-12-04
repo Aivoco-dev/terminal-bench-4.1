@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_speedup_threshold                         [ 25%] PASSED
+tests/test_outputs.py::test_loss_parity                               [ 25%] FAILED
+tests/test_outputs.py::test_result_json                               [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_loss_parity __________________________________
+    def test_loss_parity():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in loss parity
+
+__________________________________ test_result_json __________________________________
+    def test_result_json():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in result json
+
+========================= 2 failed, 1 passed in 1.30s =========================

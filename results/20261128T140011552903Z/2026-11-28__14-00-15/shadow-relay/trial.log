@@ -1,0 +1,6 @@
+2026-11-28T15:22:06.985178+00:00 INFO trial start task=shadow-relay
+2026-11-28T15:22:07.985178+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/shadow-relay:4.1.0
+2026-11-28T15:22:10.985178+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:30:23.236793+00:00 INFO agent finished steps=26
+2026-11-28T15:30:26.236793+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:30:26.236793+00:00 INFO trial end duration=501.3s

@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_midi_written",
+      "status": "passed"
+    },
+    {
+      "name": "test_notes_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_voice_ranges",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.43
+}

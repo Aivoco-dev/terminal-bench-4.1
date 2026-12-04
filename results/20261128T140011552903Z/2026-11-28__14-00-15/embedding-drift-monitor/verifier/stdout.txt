@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_module_entrypoint                         [ 25%] PASSED
+tests/test_outputs.py::test_report_schema                             [ 25%] PASSED
+tests/test_outputs.py::test_drift_exit_code                           [ 25%] FAILED
+tests/test_outputs.py::test_added_tests_pass                          [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_added_tests_pass __________________________________
+    def test_added_tests_pass():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in added tests pass
+
+__________________________________ test_drift_exit_code __________________________________
+    def test_drift_exit_code():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in drift exit code
+
+========================= 2 failed, 2 passed in 1.60s =========================

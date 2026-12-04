@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_pdf_exists                                [ 25%] PASSED
+tests/test_outputs.py::test_svg_exists                                [ 25%] PASSED
+tests/test_outputs.py::test_two_views                                 [ 25%] FAILED
+tests/test_outputs.py::test_all_dimensions                            [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_all_dimensions __________________________________
+    def test_all_dimensions():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in all dimensions
+
+__________________________________ test_two_views __________________________________
+    def test_two_views():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in two views
+
+========================= 2 failed, 2 passed in 1.60s =========================

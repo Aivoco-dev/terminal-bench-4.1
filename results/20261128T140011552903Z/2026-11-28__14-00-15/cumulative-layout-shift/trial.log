@@ -1,0 +1,6 @@
+2026-11-28T14:11:16.202905+00:00 INFO trial start task=cumulative-layout-shift
+2026-11-28T14:11:17.202905+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/cumulative-layout-shift:4.1.0
+2026-11-28T14:11:20.202905+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:15:42.714196+00:00 INFO agent finished steps=14
+2026-11-28T14:15:45.714196+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T14:15:45.714196+00:00 INFO trial end duration=271.5s

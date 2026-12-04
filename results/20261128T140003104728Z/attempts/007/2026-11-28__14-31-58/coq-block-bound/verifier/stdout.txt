@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_no_admitted                               [ 25%] PASSED
+tests/test_outputs.py::test_coqc_compiles                             [ 25%] PASSED
+tests/test_outputs.py::test_vo_present                                [ 25%] PASSED
+tests/test_outputs.py::test_no_extra_axioms                           [ 25%] PASSED
+============================== 4 passed in 1.60s ==============================

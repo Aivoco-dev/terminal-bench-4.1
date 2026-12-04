@@ -1,0 +1,6 @@
+2026-11-28T18:31:56.833092+00:00 INFO trial start task=roy-polymorph-cn
+2026-11-28T18:31:57.833092+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/roy-polymorph-cn:4.1.0
+2026-11-28T18:32:00.833092+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T18:36:05.296674+00:00 INFO agent finished steps=12
+2026-11-28T18:36:08.296674+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T18:36:08.296674+00:00 INFO trial end duration=253.5s

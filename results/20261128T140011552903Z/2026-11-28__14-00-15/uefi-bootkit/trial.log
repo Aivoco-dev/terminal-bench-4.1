@@ -1,0 +1,6 @@
+2026-11-28T15:30:28.236792+00:00 INFO trial start task=uefi-bootkit
+2026-11-28T15:30:29.236792+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/uefi-bootkit:4.1.0
+2026-11-28T15:30:32.236792+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:37:20.946471+00:00 INFO agent finished steps=16
+2026-11-28T15:37:23.946471+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:37:23.946471+00:00 INFO trial end duration=417.7s

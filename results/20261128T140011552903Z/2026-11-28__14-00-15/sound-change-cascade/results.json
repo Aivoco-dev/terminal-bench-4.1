@@ -1,0 +1,43 @@
+{
+  "task_name": "sound-change-cascade",
+  "trial_name": "sound-change-cascade__4868c951",
+  "instruction": "Apply the sound change cascade defined in /app/rules.py to the proto forms in /app/data/proto.txt and write the derived forms to /app/out/derived.txt in the same order. The cascade must apply rules in order and respect the feeding and bleeding relations described in the docs.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:24:47.669049+00:00",
+  "completed_at": "2026-11-28T15:30:21.836792+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:24:53.669049+00:00",
+    "finished_at": "2026-11-28T15:30:18.836792+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_output_lines",
+        "status": "passed"
+      },
+      {
+        "name": "test_rule_order",
+        "status": "passed"
+      },
+      {
+        "name": "test_final_vowel_rule",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3018941,
+  "n_output_tokens": 2056,
+  "metrics": {
+    "steps": 15,
+    "duration_s": 334.17
+  }
+}

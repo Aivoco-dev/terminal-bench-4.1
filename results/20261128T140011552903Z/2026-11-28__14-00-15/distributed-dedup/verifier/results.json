@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_suite_passes",
+      "status": "passed"
+    },
+    {
+      "name": "test_repeated_runs_stable",
+      "status": "passed"
+    },
+    {
+      "name": "test_shard_assignment_stable",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.56
+}

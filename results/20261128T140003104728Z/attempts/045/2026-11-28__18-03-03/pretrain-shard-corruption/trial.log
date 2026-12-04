@@ -1,0 +1,6 @@
+2026-11-28T18:03:05.006185+00:00 INFO trial start task=pretrain-shard-corruption
+2026-11-28T18:03:06.006185+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/pretrain-shard-corruption:4.1.0
+2026-11-28T18:03:09.006185+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T18:08:25.887933+00:00 INFO agent finished steps=13
+2026-11-28T18:08:28.887933+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T18:08:28.887933+00:00 INFO trial end duration=325.9s

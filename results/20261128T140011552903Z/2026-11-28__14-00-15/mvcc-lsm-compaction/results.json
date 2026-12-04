@@ -1,0 +1,43 @@
+{
+  "task_name": "mvcc-lsm-compaction",
+  "trial_name": "mvcc-lsm-compaction__a92b3cfd",
+  "instruction": "Implement compaction for the LSM tree in /app/lsm so that obsolete versions are dropped while read snapshots still resolve. `python test_compaction.py` must pass and `python bench.py` must report a space amplification below 1.4.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:00:28.970657+00:00",
+  "completed_at": "2026-11-28T15:07:47.565820+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:00:34.970657+00:00",
+    "finished_at": "2026-11-28T15:07:44.565820+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_compaction_suite",
+        "status": "passed"
+      },
+      {
+        "name": "test_snapshot_isolation",
+        "status": "passed"
+      },
+      {
+        "name": "test_space_amplification",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2675330,
+  "n_output_tokens": 2418,
+  "metrics": {
+    "steps": 13,
+    "duration_s": 438.6
+  }
+}

@@ -1,0 +1,6 @@
+2026-11-28T14:06:40.291614+00:00 INFO trial start task=coq-block-bound
+2026-11-28T14:06:41.291614+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/coq-block-bound:4.1.0
+2026-11-28T14:06:44.291614+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:14:56.543229+00:00 INFO agent finished steps=16
+2026-11-28T14:14:59.543229+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T14:14:59.543229+00:00 INFO trial end duration=501.3s

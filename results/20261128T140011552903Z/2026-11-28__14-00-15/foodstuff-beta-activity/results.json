@@ -1,0 +1,43 @@
+{
+  "task_name": "foodstuff-beta-activity",
+  "trial_name": "foodstuff-beta-activity__d48cd80f",
+  "instruction": "Estimate beta-carotene activity for the foods listed in /app/data/foods.csv using the conversion table in /app/data/conversion.json and the retention factors in /app/docs. Write /app/out/activity.csv with the columns food, beta_carotene_ug, retinol_equivalent_ug and activity_pct, using 6 ug beta-carotene = 1 ug retinol equivalent.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:17:04.056132+00:00",
+  "completed_at": "2026-11-28T14:20:12.025487+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:17:10.056132+00:00",
+    "finished_at": "2026-11-28T14:20:09.025487+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_output_columns",
+        "status": "passed"
+      },
+      {
+        "name": "test_retention_factors_applied",
+        "status": "passed"
+      },
+      {
+        "name": "test_all_foods_present",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2068651,
+  "n_output_tokens": 1492,
+  "metrics": {
+    "steps": 10,
+    "duration_s": 187.97
+  }
+}

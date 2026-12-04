@@ -1,0 +1,6 @@
+2026-11-28T14:20:16.025488+00:00 INFO trial start task=formal-crypto
+2026-11-28T14:20:17.025488+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/formal-crypto:4.1.0
+2026-11-28T14:20:20.025488+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:29:14.048071+00:00 INFO agent finished steps=18
+2026-11-28T14:29:17.048071+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T14:29:17.048071+00:00 INFO trial end duration=543.0s

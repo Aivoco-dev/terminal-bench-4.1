@@ -1,0 +1,6 @@
+2026-11-28T15:19:52.872274+00:00 INFO trial start task=session-window-debug
+2026-11-28T15:19:53.872274+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/session-window-debug:4.1.0
+2026-11-28T15:19:56.872274+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:24:40.269049+00:00 INFO agent finished steps=15
+2026-11-28T15:24:43.269049+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T15:24:43.269049+00:00 INFO trial end duration=292.4s

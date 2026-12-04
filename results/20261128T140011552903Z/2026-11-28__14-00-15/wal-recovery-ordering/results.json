@@ -1,0 +1,43 @@
+{
+  "task_name": "wal-recovery-ordering",
+  "trial_name": "wal-recovery-ordering__a68434d1",
+  "instruction": "The WAL recovery module in /app/recovery.py replays records out of order after a crash. Make `python test_recovery.py` pass for all three crash scenarios and keep the replayed state identical to the pre crash state.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:37:14.831955+00:00",
+  "completed_at": "2026-11-28T15:44:12.541634+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:37:20.831955+00:00",
+    "finished_at": "2026-11-28T15:44:09.541634+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_clean_replay",
+        "status": "passed"
+      },
+      {
+        "name": "test_torn_tail",
+        "status": "failed"
+      },
+      {
+        "name": "test_duplicate_lsn",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4173971,
+  "n_output_tokens": 2570,
+  "metrics": {
+    "steps": 21,
+    "duration_s": 417.71
+  }
+}

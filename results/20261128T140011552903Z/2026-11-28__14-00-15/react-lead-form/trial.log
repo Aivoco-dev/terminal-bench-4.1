@@ -1,0 +1,6 @@
+2026-11-28T15:13:16.048079+00:00 INFO trial start task=react-lead-form
+2026-11-28T15:13:17.048079+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/react-lead-form:4.1.0
+2026-11-28T15:13:20.048079+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:17:21.673886+00:00 INFO agent finished steps=10
+2026-11-28T15:17:24.673886+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T15:17:24.673886+00:00 INFO trial end duration=250.6s

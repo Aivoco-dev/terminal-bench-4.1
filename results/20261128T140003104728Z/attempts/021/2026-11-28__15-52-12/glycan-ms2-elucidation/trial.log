@@ -1,0 +1,6 @@
+2026-11-28T15:52:14.366938+00:00 INFO trial start task=glycan-ms2-elucidation
+2026-11-28T15:52:15.366938+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/glycan-ms2-elucidation:4.1.0
+2026-11-28T15:52:18.366938+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:58:29.562311+00:00 INFO agent finished steps=18
+2026-11-28T15:58:32.562311+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T15:58:32.562311+00:00 INFO trial end duration=380.2s

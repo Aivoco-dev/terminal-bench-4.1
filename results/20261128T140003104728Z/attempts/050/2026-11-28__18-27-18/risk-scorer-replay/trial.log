@@ -1,0 +1,6 @@
+2026-11-28T18:27:20.264969+00:00 INFO trial start task=risk-scorer-replay
+2026-11-28T18:27:21.264969+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/risk-scorer-replay:4.1.0
+2026-11-28T18:27:24.264969+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T18:31:46.833092+00:00 INFO agent finished steps=16
+2026-11-28T18:31:49.833092+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T18:31:49.833092+00:00 INFO trial end duration=271.6s

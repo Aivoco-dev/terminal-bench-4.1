@@ -1,0 +1,6 @@
+2026-11-28T14:54:56.802914+00:00 INFO trial start task=medical-claims-processing
+2026-11-28T14:54:57.802914+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/medical-claims-processing:4.1.0
+2026-11-28T14:55:00.802914+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:01:28.627109+00:00 INFO agent finished steps=13
+2026-11-28T15:01:31.627109+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:01:31.627109+00:00 INFO trial end duration=396.8s

@@ -1,0 +1,43 @@
+{
+  "task_name": "satb-audio-transcription",
+  "trial_name": "satb-audio-transcription__d96d19d1",
+  "instruction": "Transcribe the four part chorale recording /app/data/chorale.wav into SATB voices and write /app/out/transcription.mid plus /app/out/notes.json with the onset, duration and midi pitch of every note per voice. The reference score MIDI is /app/data/reference.mid.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:19:44.557758+00:00",
+  "completed_at": "2026-11-28T15:27:03.152921+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:19:50.557758+00:00",
+    "finished_at": "2026-11-28T15:27:00.152921+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_midi_written",
+        "status": "passed"
+      },
+      {
+        "name": "test_notes_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_voice_ranges",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3189625,
+  "n_output_tokens": 2340,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 438.6
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_output_lines",
+      "status": "passed"
+    },
+    {
+      "name": "test_rule_order",
+      "status": "passed"
+    },
+    {
+      "name": "test_final_vowel_rule",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.44
+}

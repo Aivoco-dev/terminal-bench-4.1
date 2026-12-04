@@ -1,0 +1,23 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_output_loadable",
+      "status": "passed"
+    },
+    {
+      "name": "test_tensor_count",
+      "status": "passed"
+    },
+    {
+      "name": "test_mlp_shard_concat",
+      "status": "failed"
+    },
+    {
+      "name": "test_embed_unsharded",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.4
+}

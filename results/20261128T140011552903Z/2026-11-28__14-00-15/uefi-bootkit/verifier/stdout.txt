@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_report_schema                             [ 25%] PASSED
+tests/test_outputs.py::test_driver_extracted                          [ 25%] PASSED
+tests/test_outputs.py::test_protocols                                 [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_protocols __________________________________
+    def test_protocols():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in protocols
+
+========================= 1 failed, 2 passed in 1.30s =========================

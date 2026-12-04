@@ -1,0 +1,6 @@
+2026-11-28T17:40:43.374651+00:00 INFO trial start task=nextjs-performance
+2026-11-28T17:40:44.374651+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/nextjs-performance:4.1.0
+2026-11-28T17:40:47.374651+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T17:46:40.465482+00:00 INFO agent finished steps=21
+2026-11-28T17:46:43.465482+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T17:46:43.465482+00:00 INFO trial end duration=362.1s

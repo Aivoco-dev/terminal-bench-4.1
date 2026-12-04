@@ -1,0 +1,6 @@
+2026-11-28T14:08:03.833550+00:00 INFO trial start task=ctr-optimization
+2026-11-28T14:08:04.833550+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/ctr-optimization:4.1.0
+2026-11-28T14:08:07.833550+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:14:35.657745+00:00 INFO agent finished steps=15
+2026-11-28T14:14:38.657745+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T14:14:38.657745+00:00 INFO trial end duration=396.8s

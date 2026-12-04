@@ -1,0 +1,43 @@
+{
+  "task_name": "vllm-deepseek-streaming",
+  "trial_name": "vllm-deepseek-streaming__47bfabdb",
+  "instruction": "Fix the streaming bug in /app/serve.py: tokens repeat every 32 chunks when the reasoning parser meets the assistant marker. Make /app/test_stream.py pass and keep the OpenAI compatible response shape unchanged.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T19:35:40.577736+00:00",
+  "completed_at": "2026-11-28T19:39:35.936776+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T19:35:46.577736+00:00",
+    "finished_at": "2026-11-28T19:39:32.936776+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_no_repeat",
+        "status": "passed"
+      },
+      {
+        "name": "test_reasoning_split",
+        "status": "passed"
+      },
+      {
+        "name": "test_response_shape",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2953009,
+  "n_output_tokens": 2031,
+  "metrics": {
+    "steps": 15,
+    "duration_s": 235.36
+  }
+}

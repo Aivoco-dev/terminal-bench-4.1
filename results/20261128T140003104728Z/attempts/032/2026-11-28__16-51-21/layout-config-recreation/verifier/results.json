@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_layout_valid",
+      "status": "passed"
+    },
+    {
+      "name": "test_widget_count",
+      "status": "passed"
+    },
+    {
+      "name": "test_notes_present",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.45
+}

@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_chords_rows",
+      "status": "passed"
+    },
+    {
+      "name": "test_roman_numerals",
+      "status": "passed"
+    },
+    {
+      "name": "test_cadences",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.66
+}

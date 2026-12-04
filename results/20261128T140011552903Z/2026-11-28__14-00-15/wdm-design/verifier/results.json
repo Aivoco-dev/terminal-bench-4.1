@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_design_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_channel_centres",
+      "status": "passed"
+    },
+    {
+      "name": "test_rejection",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.48
+}

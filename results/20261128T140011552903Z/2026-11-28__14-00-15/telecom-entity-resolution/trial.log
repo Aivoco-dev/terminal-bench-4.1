@@ -1,0 +1,6 @@
+2026-11-28T15:27:07.152921+00:00 INFO trial start task=telecom-entity-resolution
+2026-11-28T15:27:08.152921+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/telecom-entity-resolution:4.1.0
+2026-11-28T15:27:11.152921+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:33:18.091632+00:00 INFO agent finished steps=14
+2026-11-28T15:33:21.091632+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:33:21.091632+00:00 INFO trial end duration=375.9s

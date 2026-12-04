@@ -1,0 +1,51 @@
+{
+  "task_name": "cad-model",
+  "trial_name": "cad-model__0ee6de94",
+  "instruction": "Using OpenSCAD (installed as openscad) build the bracket described in /app/spec.md into /app/out/bracket.stl. The part must have 4 M4 through holes, a 6 mm fillet on the outer vertical edges and an overall bounding box of 80 x 60 x 12 mm within 0.2 mm. Also write /app/out/dims.json with the measured bounding box.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:20:57.213553+00:00",
+  "completed_at": "2026-11-28T14:26:59.304384+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:21:03.213553+00:00",
+    "finished_at": "2026-11-28T14:26:56.304384+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_stl_exists",
+        "status": "passed"
+      },
+      {
+        "name": "test_stl_watertight",
+        "status": "passed"
+      },
+      {
+        "name": "test_bounding_box",
+        "status": "passed"
+      },
+      {
+        "name": "test_holes_present",
+        "status": "passed"
+      },
+      {
+        "name": "test_dims_json",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4321438,
+  "n_output_tokens": 2940,
+  "metrics": {
+    "steps": 22,
+    "duration_s": 362.09
+  }
+}

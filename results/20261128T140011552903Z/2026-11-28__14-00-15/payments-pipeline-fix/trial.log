@@ -1,0 +1,6 @@
+2026-11-28T15:02:58.054529+00:00 INFO trial start task=payments-pipeline-fix
+2026-11-28T15:02:59.054529+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/payments-pipeline-fix:4.1.0
+2026-11-28T15:03:02.054529+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:08:48.107756+00:00 INFO agent finished steps=17
+2026-11-28T15:08:51.107756+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:08:51.107756+00:00 INFO trial end duration=355.1s

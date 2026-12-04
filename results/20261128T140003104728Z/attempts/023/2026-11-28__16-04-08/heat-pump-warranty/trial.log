@@ -1,0 +1,6 @@
+2026-11-28T16:04:10.444059+00:00 INFO trial start task=heat-pump-warranty
+2026-11-28T16:04:11.444059+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/heat-pump-warranty:4.1.0
+2026-11-28T16:04:14.444059+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T16:08:37.012182+00:00 INFO agent finished steps=12
+2026-11-28T16:08:40.012182+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T16:08:40.012182+00:00 INFO trial end duration=271.6s

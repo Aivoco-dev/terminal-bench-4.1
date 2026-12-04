@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_stl_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_stl_watertight",
+      "status": "passed"
+    },
+    {
+      "name": "test_bounding_box",
+      "status": "passed"
+    },
+    {
+      "name": "test_holes_present",
+      "status": "passed"
+    },
+    {
+      "name": "test_dims_json",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.74
+}

@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_no_admitted",
+      "status": "passed"
+    },
+    {
+      "name": "test_coqc_compiles",
+      "status": "passed"
+    },
+    {
+      "name": "test_vo_present",
+      "status": "passed"
+    },
+    {
+      "name": "test_no_extra_axioms",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.47
+}

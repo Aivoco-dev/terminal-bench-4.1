@@ -1,0 +1,47 @@
+{
+  "task_name": "freight-dispatch-shift",
+  "trial_name": "freight-dispatch-shift__30a6440b",
+  "instruction": "The scheduler in /app assigns drivers to freight lanes. Fix the constraint violations reported by `python validate.py` so that every lane gets a driver, no driver exceeds 11 hours of driving and the rest periods are respected. Write the final assignment to /app/out/assignment.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:29:19.048070+00:00",
+  "completed_at": "2026-11-28T14:33:29.673877+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:29:25.048070+00:00",
+    "finished_at": "2026-11-28T14:33:26.673877+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_all_lanes_assigned",
+        "status": "passed"
+      },
+      {
+        "name": "test_driving_limit",
+        "status": "passed"
+      },
+      {
+        "name": "test_rest_period",
+        "status": "passed"
+      },
+      {
+        "name": "test_assignment_file",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2668853,
+  "n_output_tokens": 1650,
+  "metrics": {
+    "steps": 13,
+    "duration_s": 250.63
+  }
+}

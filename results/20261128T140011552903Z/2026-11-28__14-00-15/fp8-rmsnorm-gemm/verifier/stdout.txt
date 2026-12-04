@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_kernel_module                             [ 25%] PASSED
+tests/test_outputs.py::test_speedup_threshold                         [ 25%] PASSED
+tests/test_outputs.py::test_relative_error                            [ 25%] FAILED
+tests/test_outputs.py::test_result_json                               [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_relative_error __________________________________
+    def test_relative_error():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in relative error
+
+__________________________________ test_result_json __________________________________
+    def test_result_json():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in result json
+
+========================= 2 failed, 2 passed in 1.60s =========================

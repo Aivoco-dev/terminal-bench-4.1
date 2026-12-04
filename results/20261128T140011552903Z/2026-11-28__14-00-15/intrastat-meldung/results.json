@@ -1,0 +1,47 @@
+{
+  "task_name": "intrastat-meldung",
+  "trial_name": "intrastat-meldung__a9cfc5ed",
+  "instruction": "Prepare the German Intrastat meldung for November 2026 from the invoice export in /app/data/invoices.csv. Write /app/out/meldung.csv with the Intrastat columns and a control file /app/out/control.txt containing the number of positions and the total value.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:38:46.956137+00:00",
+  "completed_at": "2026-11-28T14:43:39.352912+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:38:52.956137+00:00",
+    "finished_at": "2026-11-28T14:43:36.352912+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_meldung_columns",
+        "status": "passed"
+      },
+      {
+        "name": "test_services_excluded",
+        "status": "failed"
+      },
+      {
+        "name": "test_control_file",
+        "status": "passed"
+      },
+      {
+        "name": "test_separator",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2622049,
+  "n_output_tokens": 1838,
+  "metrics": {
+    "steps": 13,
+    "duration_s": 292.4
+  }
+}

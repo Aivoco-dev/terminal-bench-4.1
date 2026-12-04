@@ -1,0 +1,6 @@
+2026-11-28T14:49:55.606139+00:00 INFO trial start task=legacy-utility-triage
+2026-11-28T14:49:56.606139+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/legacy-utility-triage:4.1.0
+2026-11-28T14:49:59.606139+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:55:24.773882+00:00 INFO agent finished steps=17
+2026-11-28T14:55:27.773882+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T14:55:27.773882+00:00 INFO trial end duration=334.2s

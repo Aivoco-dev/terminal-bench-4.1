@@ -1,0 +1,43 @@
+{
+  "task_name": "batched-eval-parity",
+  "trial_name": "batched-eval-parity__408b4ce9",
+  "instruction": "The reference implementation in /app/reference.py evaluates a batch of weighted logits with a Python loop. A GPU kernel in /app/kernel.cu must produce bitwise-comparable results for float32. Fix the kernel so that /app/check.py passes, and record the max absolute error in /app/report.json as {\"max_abs_err\": <float>, \"batch\": 512}.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:00:17.952903+00:00",
+  "completed_at": "2026-11-28T14:06:33.891614+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:00:23.952903+00:00",
+    "finished_at": "2026-11-28T14:06:30.891614+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_kernel_compiles",
+        "status": "passed"
+      },
+      {
+        "name": "test_parity_within_tolerance",
+        "status": "passed"
+      },
+      {
+        "name": "test_report_fields",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4145185,
+  "n_output_tokens": 2505,
+  "metrics": {
+    "steps": 21,
+    "duration_s": 375.94
+  }
+}

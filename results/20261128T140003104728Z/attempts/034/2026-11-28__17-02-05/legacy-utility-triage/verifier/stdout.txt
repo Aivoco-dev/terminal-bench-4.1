@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_triage_complete                           [ 25%] FAILED
+tests/test_outputs.py::test_reachable_set                             [ 25%] PASSED
+tests/test_outputs.py::test_modern_util_importable                    [ 25%] PASSED
+tests/test_outputs.py::test_no_dead_code                              [ 25%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_triage_complete __________________________________
+    def test_triage_complete():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in triage complete
+
+========================= 1 failed, 3 passed in 1.60s =========================

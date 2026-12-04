@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_report_auc_threshold",
+      "status": "passed"
+    },
+    {
+      "name": "test_training_time",
+      "status": "failed"
+    },
+    {
+      "name": "test_feature_contract",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.8
+}

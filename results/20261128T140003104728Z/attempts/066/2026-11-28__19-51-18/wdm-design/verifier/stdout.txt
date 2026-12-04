@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_design_schema                             [ 25%] PASSED
+tests/test_outputs.py::test_channel_centres                           [ 25%] PASSED
+tests/test_outputs.py::test_rejection                                 [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_rejection __________________________________
+    def test_rejection():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in rejection
+
+========================= 1 failed, 2 passed in 1.30s =========================

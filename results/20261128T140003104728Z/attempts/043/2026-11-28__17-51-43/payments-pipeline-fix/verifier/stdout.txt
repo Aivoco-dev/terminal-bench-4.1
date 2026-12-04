@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_totals                                    [ 25%] FAILED
+tests/test_outputs.py::test_idempotency                               [ 25%] PASSED
+tests/test_outputs.py::test_quarantine                                [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_quarantine __________________________________
+    def test_quarantine():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in quarantine
+
+__________________________________ test_totals __________________________________
+    def test_totals():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in totals
+
+========================= 2 failed, 1 passed in 1.30s =========================

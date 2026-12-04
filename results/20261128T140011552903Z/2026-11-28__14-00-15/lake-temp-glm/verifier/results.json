@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_forecast_shape",
+      "status": "passed"
+    },
+    {
+      "name": "test_metrics_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_rmse_threshold",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.67
+}

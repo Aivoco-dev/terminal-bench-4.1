@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_build                                     [ 25%] PASSED
+tests/test_outputs.py::test_l2_error                                  [ 25%] FAILED
+tests/test_outputs.py::test_output_shape                              [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_l2_error __________________________________
+    def test_l2_error():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in l2 error
+
+__________________________________ test_output_shape __________________________________
+    def test_output_shape():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in output shape
+
+========================= 2 failed, 1 passed in 1.30s =========================

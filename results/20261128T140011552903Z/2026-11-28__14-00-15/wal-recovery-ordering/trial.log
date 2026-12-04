@@ -1,0 +1,6 @@
+2026-11-28T15:37:16.831955+00:00 INFO trial start task=wal-recovery-ordering
+2026-11-28T15:37:17.831955+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/wal-recovery-ordering:4.1.0
+2026-11-28T15:37:20.831955+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:44:09.541634+00:00 INFO agent finished steps=21
+2026-11-28T15:44:12.541634+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:44:12.541634+00:00 INFO trial end duration=417.7s

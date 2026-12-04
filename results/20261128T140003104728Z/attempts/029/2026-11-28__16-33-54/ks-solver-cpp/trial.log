@@ -1,0 +1,6 @@
+2026-11-28T16:33:56.584590+00:00 INFO trial start task=ks-solver-cpp
+2026-11-28T16:33:57.584590+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/ks-solver-cpp:4.1.0
+2026-11-28T16:34:00.584590+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T16:40:47.989046+00:00 INFO agent finished steps=23
+2026-11-28T16:40:50.989046+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T16:40:50.989046+00:00 INFO trial end duration=416.4s

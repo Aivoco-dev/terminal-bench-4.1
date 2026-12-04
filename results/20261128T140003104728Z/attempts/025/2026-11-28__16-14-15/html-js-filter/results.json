@@ -1,0 +1,47 @@
+{
+  "task_name": "html-js-filter",
+  "trial_name": "html-js-filter__0efd44f1",
+  "instruction": "The static report in /app/report.html loads /app/data/rows.json and filters it client side. Add a filter bar that supports a free-text search, a category multi-select and a numeric range on the amount column, without any external dependencies. /app/test_filter.js drives the page with puppeteer and must pass.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:14:15.893930+00:00",
+  "completed_at": "2026-11-28T16:18:29.357512+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:14:21.893930+00:00",
+    "finished_at": "2026-11-28T16:18:26.357512+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_search_filter",
+        "status": "passed"
+      },
+      {
+        "name": "test_category_multiselect",
+        "status": "passed"
+      },
+      {
+        "name": "test_amount_range",
+        "status": "passed"
+      },
+      {
+        "name": "test_no_external_dependencies",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3205578,
+  "n_output_tokens": 2852,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 253.46
+  }
+}

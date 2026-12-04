@@ -1,0 +1,43 @@
+{
+  "task_name": "nextjs-performance",
+  "trial_name": "nextjs-performance__62199ac3",
+  "instruction": "The Next.js app in /app renders a product list slowly. Improve the measured Lighthouse performance score above 90 with `node audit.js` and keep the rendered HTML unchanged in content. Report the final metrics in /app/out/audit.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:01:36.027109+00:00",
+  "completed_at": "2026-11-28T15:08:33.736788+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:01:42.027109+00:00",
+    "finished_at": "2026-11-28T15:08:30.736788+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_perf_score",
+        "status": "passed"
+      },
+      {
+        "name": "test_audit_json",
+        "status": "passed"
+      },
+      {
+        "name": "test_content_unchanged",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3680267,
+  "n_output_tokens": 2135,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 417.71
+  }
+}

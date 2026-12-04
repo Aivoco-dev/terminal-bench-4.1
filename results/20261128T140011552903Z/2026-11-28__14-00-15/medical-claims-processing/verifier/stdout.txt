@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_decisions_schema                          [ 25%] PASSED
+tests/test_outputs.py::test_rejection_order                           [ 25%] PASSED
+tests/test_outputs.py::test_payable_amounts                           [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_payable_amounts __________________________________
+    def test_payable_amounts():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in payable amounts
+
+========================= 1 failed, 2 passed in 1.30s =========================

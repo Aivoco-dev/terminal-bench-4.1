@@ -1,0 +1,6 @@
+2026-11-28T14:49:09.831376+00:00 INFO trial start task=data-anonymization
+2026-11-28T14:49:10.831376+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/data-anonymization:4.1.0
+2026-11-28T14:49:13.831376+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T14:53:36.399499+00:00 INFO agent finished steps=14
+2026-11-28T14:53:39.399499+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T14:53:39.399499+00:00 INFO trial end duration=271.6s

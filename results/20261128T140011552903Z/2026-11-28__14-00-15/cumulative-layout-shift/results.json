@@ -1,0 +1,47 @@
+{
+  "task_name": "cumulative-layout-shift",
+  "trial_name": "cumulative-layout-shift__864edf1a",
+  "instruction": "The static site in /app/site renders with a cumulative layout shift of 0.31, measured by /app/measure.js. Reduce the measured CLS below 0.1 without changing the visible text or the image URLs. Record the final measurement in /app/cls.json as {\"cls\": <float>}.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:11:14.202905+00:00",
+  "completed_at": "2026-11-28T14:15:45.714196+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:11:20.202905+00:00",
+    "finished_at": "2026-11-28T14:15:42.714196+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_cls_below_threshold",
+        "status": "passed"
+      },
+      {
+        "name": "test_cls_json_matches",
+        "status": "passed"
+      },
+      {
+        "name": "test_visible_text_unchanged",
+        "status": "passed"
+      },
+      {
+        "name": "test_image_urls_unchanged",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2825901,
+  "n_output_tokens": 1609,
+  "metrics": {
+    "steps": 14,
+    "duration_s": 271.51
+  }
+}

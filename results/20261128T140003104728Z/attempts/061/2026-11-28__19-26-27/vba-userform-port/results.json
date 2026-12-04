@@ -1,0 +1,43 @@
+{
+  "task_name": "vba-userform-port",
+  "trial_name": "vba-userform-port__af005804",
+  "instruction": "Port the legacy VBA user form described in /app/legacy/form.txt to a Python tkinter dialog in /app/ui.py, preserving the field validation rules and the tab order. /app/test_ui.py drives the dialog headlessly and must pass.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T19:26:27.441489+00:00",
+  "completed_at": "2026-11-28T19:32:11.427779+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T19:26:33.441489+00:00",
+    "finished_at": "2026-11-28T19:32:08.427779+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_dialog_validation",
+        "status": "passed"
+      },
+      {
+        "name": "test_tab_order",
+        "status": "failed"
+      },
+      {
+        "name": "test_submit_state",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3168293,
+  "n_output_tokens": 2409,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 343.99
+  }
+}

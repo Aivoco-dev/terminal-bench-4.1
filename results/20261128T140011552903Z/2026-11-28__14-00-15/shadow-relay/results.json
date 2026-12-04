@@ -1,0 +1,43 @@
+{
+  "task_name": "shadow-relay",
+  "trial_name": "shadow-relay__5d32f283",
+  "instruction": "The shadow relay in /app/replay.py mirrors live traffic to a candidate service but drops messages under load. Fix the backpressure handling so that /app/test_relay.py passes and no shadow message is lost when the candidate is slower than live.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:22:04.985178+00:00",
+  "completed_at": "2026-11-28T15:30:26.236793+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:22:10.985178+00:00",
+    "finished_at": "2026-11-28T15:30:23.236793+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_shadow_drops",
+        "status": "passed"
+      },
+      {
+        "name": "test_live_latency",
+        "status": "failed"
+      },
+      {
+        "name": "test_order_preserved",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 5081062,
+  "n_output_tokens": 4444,
+  "metrics": {
+    "steps": 26,
+    "duration_s": 501.25
+  }
+}

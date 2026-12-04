@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_no_admitted                               [ 25%] PASSED
+tests/test_outputs.py::test_coqc_compiles                             [ 25%] PASSED
+tests/test_outputs.py::test_vo_present                                [ 25%] FAILED
+tests/test_outputs.py::test_no_extra_axioms                           [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_no_extra_axioms __________________________________
+    def test_no_extra_axioms():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in no extra axioms
+
+__________________________________ test_vo_present __________________________________
+    def test_vo_present():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in vo present
+
+========================= 2 failed, 2 passed in 1.60s =========================

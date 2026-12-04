@@ -1,0 +1,6 @@
+2026-11-28T15:35:41.721694+00:00 INFO trial start task=freecad-platform-drawing
+2026-11-28T15:35:42.721694+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/freecad-platform-drawing:4.1.0
+2026-11-28T15:35:45.721694+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:42:15.021608+00:00 INFO agent finished steps=24
+2026-11-28T15:42:18.021608+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T15:42:18.021608+00:00 INFO trial end duration=398.3s

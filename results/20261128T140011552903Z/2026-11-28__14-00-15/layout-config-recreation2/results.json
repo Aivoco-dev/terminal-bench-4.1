@@ -1,0 +1,43 @@
+{
+  "task_name": "layout-config-recreation2",
+  "trial_name": "layout-config-recreation2__6b017625",
+  "instruction": "Recreate the console layout visible in /app/assets/console.png as a JSON config, this time with nested panels described in /app/docs/schema2.md. Panels may nest one level deep. Write /app/out/layout.json and make /app/validate_layout.py pass.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:49:17.520655+00:00",
+  "completed_at": "2026-11-28T14:55:12.573882+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:49:23.520655+00:00",
+    "finished_at": "2026-11-28T14:55:09.573882+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_layout_valid",
+        "status": "passed"
+      },
+      {
+        "name": "test_child_ids_unique",
+        "status": "passed"
+      },
+      {
+        "name": "test_row_usage_within_grid",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2381477,
+  "n_output_tokens": 1578,
+  "metrics": {
+    "steps": 12,
+    "duration_s": 355.05
+  }
+}

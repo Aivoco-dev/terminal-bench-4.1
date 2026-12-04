@@ -1,0 +1,6 @@
+2026-11-28T19:08:08.168996+00:00 INFO trial start task=takens-embedding-lean
+2026-11-28T19:08:09.168996+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/takens-embedding-lean:4.1.0
+2026-11-28T19:08:12.168996+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T19:14:41.468910+00:00 INFO agent finished steps=11
+2026-11-28T19:14:44.468910+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T19:14:44.468910+00:00 INFO trial end duration=398.3s

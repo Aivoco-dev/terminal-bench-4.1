@@ -1,0 +1,6 @@
+2026-11-28T16:56:54.425207+00:00 INFO trial start task=layout-config-recreation2
+2026-11-28T16:56:55.425207+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/layout-config-recreation2:4.1.0
+2026-11-28T16:56:58.425207+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T17:01:57.202414+00:00 INFO agent finished steps=13
+2026-11-28T17:02:00.202414+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T17:02:00.202414+00:00 INFO trial end duration=307.8s

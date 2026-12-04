@@ -1,0 +1,6 @@
+2026-11-28T15:37:13.860987+00:00 INFO trial start task=vpp-loss-divergence
+2026-11-28T15:37:14.860987+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/vpp-loss-divergence:4.1.0
+2026-11-28T15:37:17.860987+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:43:24.799698+00:00 INFO agent finished steps=12
+2026-11-28T15:43:27.799698+00:00 INFO verifier exit_code=1 resolved=false
+2026-11-28T15:43:27.799698+00:00 INFO trial end duration=375.9s

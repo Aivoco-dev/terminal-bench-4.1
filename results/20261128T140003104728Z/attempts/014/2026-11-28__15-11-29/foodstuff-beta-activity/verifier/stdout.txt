@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_output_columns                            [ 25%] PASSED
+tests/test_outputs.py::test_retention_factors_applied                 [ 25%] PASSED
+tests/test_outputs.py::test_all_foods_present                         [ 25%] PASSED
+============================== 3 passed in 1.30s ==============================

@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_pdf_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_svg_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_two_views",
+      "status": "passed"
+    },
+    {
+      "name": "test_all_dimensions",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.32
+}

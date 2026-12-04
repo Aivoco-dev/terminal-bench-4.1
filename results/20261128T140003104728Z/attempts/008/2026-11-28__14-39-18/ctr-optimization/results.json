@@ -1,0 +1,43 @@
+{
+  "task_name": "ctr-optimization",
+  "trial_name": "ctr-optimization__3dc41b56",
+  "instruction": "A click-through-rate model in /app/train.py currently overfits. Improve it so that the validation AUC in /app/report.json is at least 0.79 while training stays under 10 minutes on CPU. Keep the feature pipeline in /app/features.py and the output schema of report.json unchanged.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:39:18.486046+00:00",
+  "completed_at": "2026-11-28T14:45:02.472336+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:39:24.486046+00:00",
+    "finished_at": "2026-11-28T14:44:59.472336+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_report_auc_threshold",
+        "status": "passed"
+      },
+      {
+        "name": "test_training_time",
+        "status": "passed"
+      },
+      {
+        "name": "test_feature_contract",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3331453,
+  "n_output_tokens": 2354,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 343.99
+  }
+}

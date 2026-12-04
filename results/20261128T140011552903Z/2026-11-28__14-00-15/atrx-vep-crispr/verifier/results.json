@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_answer_header",
+      "status": "passed"
+    },
+    {
+      "name": "test_all_coding_variants_reported",
+      "status": "passed"
+    },
+    {
+      "name": "test_atrx_consequence_on_minus_strand",
+      "status": "passed"
+    },
+    {
+      "name": "test_summary_counts",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.6
+}

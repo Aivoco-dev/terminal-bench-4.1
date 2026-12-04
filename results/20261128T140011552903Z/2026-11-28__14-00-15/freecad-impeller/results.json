@@ -1,0 +1,47 @@
+{
+  "task_name": "freecad-impeller",
+  "trial_name": "freecad-impeller__6e87d2d7",
+  "instruction": "Parametrically rebuild the impeller described in /app/spec/impeller.md using FreeCAD's Python API and export /app/out/impeller.step plus /app/out/impeller.stl. The part must have 7 blades, a 42 mm outer diameter and a hub bore of 8 mm. `python /app/check_geometry.py` must pass.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:21:24.281940+00:00",
+  "completed_at": "2026-11-28T14:28:01.106135+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:21:30.281940+00:00",
+    "finished_at": "2026-11-28T14:27:58.106135+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_step_exists",
+        "status": "passed"
+      },
+      {
+        "name": "test_stl_exists",
+        "status": "passed"
+      },
+      {
+        "name": "test_diameter",
+        "status": "passed"
+      },
+      {
+        "name": "test_blade_count",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2246604,
+  "n_output_tokens": 1643,
+  "metrics": {
+    "steps": 11,
+    "duration_s": 396.82
+  }
+}

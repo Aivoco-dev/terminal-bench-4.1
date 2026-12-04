@@ -1,0 +1,43 @@
+{
+  "task_name": "protein-autointerp-disulfide",
+  "trial_name": "protein-autointerp-disulfide__21e0654f",
+  "instruction": "The structure prediction pipeline in /app is meant to flag disulfide bonds automatically. It currently misses most bonds. Fix the geometry checks in /app/analyse.py so that `python test_bonds.py` passes and write the bonds for /app/data/2hhd.pdb to /app/out/bonds.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:12:34.246973+00:00",
+  "completed_at": "2026-11-28T18:17:42.024180+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:12:40.246973+00:00",
+    "finished_at": "2026-11-28T18:17:39.024180+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_bond_count",
+        "status": "failed"
+      },
+      {
+        "name": "test_bond_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_chain_grouping",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3217237,
+  "n_output_tokens": 2324,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 307.78
+  }
+}

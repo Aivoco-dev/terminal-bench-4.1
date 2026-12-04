@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_no_nan",
+      "status": "passed"
+    },
+    {
+      "name": "test_final_return",
+      "status": "failed"
+    },
+    {
+      "name": "test_fix_documented",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.56
+}

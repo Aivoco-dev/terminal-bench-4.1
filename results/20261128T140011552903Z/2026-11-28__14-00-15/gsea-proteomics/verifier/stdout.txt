@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_output_columns                            [ 25%] PASSED
+tests/test_outputs.py::test_top15_sets                                [ 25%] PASSED
+tests/test_outputs.py::test_running_sum                               [ 25%] FAILED
+tests/test_outputs.py::test_fdr_monotone                              [ 25%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_fdr_monotone __________________________________
+    def test_fdr_monotone():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in fdr monotone
+
+__________________________________ test_running_sum __________________________________
+    def test_running_sum():
+        expected = load_expected()
+>       assert produced == expected
+E       AssertionError: mismatch in running sum
+
+========================= 2 failed, 2 passed in 1.60s =========================

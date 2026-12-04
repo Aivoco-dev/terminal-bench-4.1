@@ -1,0 +1,6 @@
+2026-11-28T14:09:39.345516+00:00 INFO trial start task=biped-contact-dynamics
+2026-11-28T14:09:40.345516+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/biped-contact-dynamics:4.1.0
+2026-11-28T14:09:43.345516+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T14:16:12.645430+00:00 INFO agent finished steps=21
+2026-11-28T14:16:15.645430+00:00 INFO verifier exit_code=0 resolved=true
+2026-11-28T14:16:15.645430+00:00 INFO trial end duration=398.3s
