@@ -11,10 +11,10 @@
 ```sh
 ./start --plan                 # List the full set without API calls
 ./start --task music-harmony   # Run one task
-./start --workers 4            # Run the full set with four workers
+./start --no-continual-learning --workers 4
 ```
 
-Set `BENCH_WORKERS` in `.env` to change the default for double-click runs. Harbor's official verifier grades each sandbox. With continual learning enabled, Vision's learning weights carry forward within a trial and reset before the next trial.
+Set `BENCH_WORKERS` in `.env` to change default concurrency when continual learning is off. Harbor's official verifier grades each sandbox.
 
 ## Continual learning
 
@@ -26,9 +26,13 @@ Set `CONTINUAL_LEARNING=on` or `CONTINUAL_LEARNING=off` in this repo’s `.env` 
 ./start --plan --no-continual-learning
 ```
 
-Both modes use the same tasks, harness, and conversation history within each task. Turning continual learning off skips the additional learning call and the use of learning weights. `run.json` records the selected mode.
+With continual learning on, each benchmark run starts with empty weights. Each task starts with a fresh conversation and inherits the latest weights from the run. Tasks run sequentially with `--workers 1`. Repeat `--task` in the order you want, including any task you want to revisit. A revisit inherits the latest weights, including learning from intervening tasks. Weights are discarded when the run ends.
+
+With continual learning off, tasks can run in parallel. `run.json` records the selected mode and task list.
 
 ## Results
+
+With continual learning on, each attempt’s harness output is under `results/<run>/attempts/<number>/`, in execution order.
 
 Open `results/<run>/run.json` to see the release, settings, and task IDs. The same directory contains Harbor’s job output. The agent logs contain the per-trial Vision usage and tool trace.
 

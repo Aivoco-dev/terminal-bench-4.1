@@ -5,7 +5,10 @@ import subprocess
 import sys
 
 from bootstrap import REPO, ensure_env, require_tools, result_directory
-from cl_adapter import load_key, read_env, add_continual_learning_argument, resolve_continual_learning
+from cl_adapter import (
+    WEIGHTS_PATH_ENV, add_continual_learning_argument, load_key, read_env,
+    resolve_continual_learning, run_weights, validate_workers,
+)
 
 
 def main():
@@ -20,11 +23,12 @@ def main():
         continual_learning = resolve_continual_learning(args.continual_learning, settings)
     except ValueError as error:
         parser.error(str(error))
-    if args.workers < 1:
-        parser.error("--workers must be positive")
+    validate_workers(parser, args.workers, continual_learning)
     known = set((REPO / "tasks.txt").read_text().splitlines())
-    if args.task and (len(args.task) != len(set(args.task)) or not set(args.task) <= known):
+    if args.task and not set(args.task) <= known:
         parser.error("Unknown Terminal-Bench task")
+    if not continual_learning and args.task and len(set(args.task)) != len(args.task):
+        parser.error("Revisiting a task requires --continual-learning")
     if len(known) != 66:
         raise RuntimeError("Expected the 66-task Terminal-Bench release")
     selected = args.task or sorted(known)
@@ -47,15 +51,29 @@ def main():
     command = [
         "uvx", "--from", "harbor==0.26.0", "harbor", "run",
         "--dataset", "terminal-bench/terminal-bench@4.1.0", "--agent", "agent:VisionAgent",
-        "--model", "vision-large", "--n-concurrent", str(args.workers), "--jobs-dir", str(output),
+        "--model", "vision-large", "--n-concurrent", str(args.workers),
     ]
-    for task in args.task or []:
-        command.extend(["--include-task-name", task])
     env = os.environ | {
         "PYTHONPATH": str(REPO),
         "VISION_CONTINUAL_LEARNING": "on" if continual_learning else "off",
     }
-    return subprocess.run(command, cwd=REPO, env=env).returncode
+    env.pop(WEIGHTS_PATH_ENV, None)
+
+    def run_job(task_ids, jobs_dir):
+        flags = ["--jobs-dir", str(jobs_dir)]
+        for task in task_ids:
+            flags.extend(["--include-task-name", task])
+        return subprocess.run([*command, *flags], cwd=REPO, env=env).returncode
+
+    if not continual_learning:
+        return run_job(args.task or [], output)
+    with run_weights(continual_learning) as weights_path:
+        env[WEIGHTS_PATH_ENV] = str(weights_path)
+        for index, task in enumerate(selected, 1):
+            status = run_job([task], output / "attempts" / f"{index:03d}")
+            if status:
+                return status
+    return 0
 
 
 if __name__ == "__main__":

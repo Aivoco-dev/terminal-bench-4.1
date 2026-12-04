@@ -7,7 +7,7 @@ from pathlib import Path
 
 from harbor.agents.base import BaseAgent
 
-from cl_adapter import Vision, load_key, parse_continual_learning
+from cl_adapter import WEIGHTS_PATH_ENV, Vision, load_key, parse_continual_learning
 
 SHELL_TOOL = {
     "type": "function",
@@ -35,7 +35,11 @@ class VisionAgent(BaseAgent):
 
     async def run(self, instruction, environment, context):
         continual_learning = parse_continual_learning(os.environ.get("VISION_CONTINUAL_LEARNING", "on"))
-        vision = Vision(load_key(Path(__file__).resolve().parent), continual_learning=continual_learning)
+        weights_path = os.environ.get(WEIGHTS_PATH_ENV)
+        vision = Vision(
+            load_key(Path(__file__).resolve().parent), continual_learning=continual_learning,
+            weights_path=Path(weights_path) if weights_path else None,
+        )
         messages = [
             {"role": "system", "content": (
                 "Complete the requested task in the provided sandbox through run_command. "
