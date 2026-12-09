@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_output_columns                            [ 25%] PASSED
+tests/test_outputs.py::test_top15_sets                                [ 50%] PASSED
+tests/test_outputs.py::test_running_sum                               [ 75%] FAILED
+tests/test_outputs.py::test_fdr_monotone                              [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_fdr_monotone __________________________________
+    def test_fdr_monotone():
+        rows = load_rows()
+>       assert len(rows) >= 5
+E       AssertionError: expected at least 5 rows for fdr monotone, found 4
+
+__________________________________ test_running_sum __________________________________
+    def test_running_sum():
+        produced = load_output()
+>       assert produced == expected, "running sum"
+E       AssertionError: running sum
+E       assert 6.508 == 7.508
+
+========================= 2 failed, 2 passed in 3.06s =========================

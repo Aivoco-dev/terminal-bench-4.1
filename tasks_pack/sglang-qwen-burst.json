@@ -1,0 +1,56 @@
+{
+  "id": "sglang-qwen-burst",
+  "image": "ghcr.io/laude-institute/terminal-bench/sglang-qwen-burst:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Tune the SGLang server config in /app/config.yaml so that the burst benchmark in /app/bench_burst.py reaches at least 2400 output tokens per second and a p99 latency below 900 ms, then write the measured numbers to /app/out/bench.json.",
+    "checks": [
+      "test_throughput",
+      "test_p99",
+      "test_bench_json"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ced2e62e83605dc63974f0e5b556e4c2b62259808d776664826667cd2be1ce7b"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Tune the SGLang server config in /app/config.yaml so that the burst benchmark in /app/bench_burst.py reaches at least 2400 output tokens per second and a p99 latency below 900 ms, then write the measured numbers to /app/out/bench.json."
+    ],
+    "spec": {
+      "task": "sglang-qwen-burst",
+      "clauses": [
+        "Tune the SGLang server config in /app/config.yaml so that the burst benchmark in /app/bench_burst.py reaches at least 2400 output tokens per second and a p99 latency below 900 ms, then write the measured numbers to /app/out/bench.json."
+      ],
+      "artifacts": [
+        "/app/config.yaml",
+        "/app/bench_burst.py",
+        "/app/out/bench.json"
+      ],
+      "checks": [
+        "test_throughput",
+        "test_p99",
+        "test_bench_json"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Tune the SGLang server config in /app/config.yaml so that the burst benchmark in /app/bench_burst.py reaches at least 2400 output tokens per second and a p99 latency below 900 ms, then write the measured numbers to /app/out/bench.json.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

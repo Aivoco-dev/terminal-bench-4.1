@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_cargo_test_release",
+      "status": "passed"
+    },
+    {
+      "name": "test_ignored_tests_run",
+      "status": "passed"
+    },
+    {
+      "name": "test_public_api_unchanged",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.68
+}

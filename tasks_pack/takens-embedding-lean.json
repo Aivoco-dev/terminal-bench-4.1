@@ -1,0 +1,58 @@
+{
+  "id": "takens-embedding-lean",
+  "image": "ghcr.io/laude-institute/terminal-bench/takens-embedding-lean:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Formalise and prove the Takens delay embedding lemma in /app/Lean/Takens.lean. The file currently contains the statement plus two sorries. `lake build` must succeed with no sorries, and the theorem Takens.embedding_injective must keep its exact statement.",
+    "checks": [
+      "test_build",
+      "test_no_sorry",
+      "test_statement_preserved"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:7271fdf69f18430447b2213c5fdfd5771a923476676eb0e3c0f45585ddb4db5e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Formalise and prove the Takens delay embedding lemma in /app/Lean/Takens.lean.",
+      "The file currently contains the statement plus two sorries.",
+      "`lake build` must succeed with no sorries, and the theorem Takens.embedding_injective must keep its exact statement."
+    ],
+    "spec": {
+      "task": "takens-embedding-lean",
+      "clauses": [
+        "Formalise and prove the Takens delay embedding lemma in /app/Lean/Takens.lean.",
+        "The file currently contains the statement plus two sorries.",
+        "`lake build` must succeed with no sorries, and the theorem Takens.embedding_injective must keep its exact statement."
+      ],
+      "artifacts": [
+        "/app/Lean/Takens.lean"
+      ],
+      "checks": [
+        "test_build",
+        "test_no_sorry",
+        "test_statement_preserved"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Formalise and prove the Takens delay embedding lemma in /app/Lean/Takens.lean. The file currently contains the statement plus two sorries. `lake build` must succeed with no sorries, and the theorem Takens.embedding_injective must keep its exact statement.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

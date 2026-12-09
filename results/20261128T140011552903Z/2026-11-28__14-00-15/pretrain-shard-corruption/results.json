@@ -1,0 +1,50 @@
+{
+  "task_name": "pretrain-shard-corruption",
+  "trial_name": "pretrain-shard-corruption__4d92ddec",
+  "instruction": "The pretraining corpus in /app/shards has one corrupted shard that silently truncates samples. Detect the corrupt shard, repair the corpus index and make `python verify_shards.py` pass while keeping the token stream deterministic.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:07:44.473115+00:00",
+  "completed_at": "2026-11-28T15:13:56.944430+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:07:50.473115+00:00",
+    "finished_at": "2026-11-28T15:13:53.944430+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_shards_consistent",
+        "status": "failed"
+      },
+      {
+        "name": "test_index_repaired",
+        "status": "failed"
+      },
+      {
+        "name": "test_stream_deterministic",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3142215,
+  "n_output_tokens": 2159,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 372.47,
+    "partial_credit": 0.3333,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_glycan_composition                        [ 33%] PASSED
+tests/test_outputs.py::test_fragments_file                            [ 67%] FAILED
+tests/test_outputs.py::test_oxonium_assignment                        [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_fragments_file __________________________________
+    def test_fragments_file():
+        rows = load_rows()
+>       assert len(rows) >= 4
+E       AssertionError: expected at least 4 rows for fragments file, found 3
+
+__________________________________ test_oxonium_assignment __________________________________
+    def test_oxonium_assignment():
+        value = load_value("oxonium assignment")
+>       assert value is not None, "oxonium assignment missing from the output"
+E       AssertionError: oxonium assignment missing from the output
+
+========================= 2 failed, 1 passed in 1.44s =========================

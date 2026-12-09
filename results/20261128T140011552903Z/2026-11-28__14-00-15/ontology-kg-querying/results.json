@@ -1,0 +1,50 @@
+{
+  "task_name": "ontology-kg-querying",
+  "trial_name": "ontology-kg-querying__354a266d",
+  "instruction": "Load the ontology in /app/data/ontology.ttl and the instance data in /app/data/facts.ttl into a triple store, run the 8 competency questions in /app/data/questions.rq and write the answers to /app/out/answers.json keyed by query name.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:02:08.987501+00:00",
+  "completed_at": "2026-11-28T15:07:40.073114+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:02:14.987501+00:00",
+    "finished_at": "2026-11-28T15:07:37.073114+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_all_questions_answered",
+        "status": "passed"
+      },
+      {
+        "name": "test_q1_devices",
+        "status": "passed"
+      },
+      {
+        "name": "test_q4_no_reading_devices",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3417823,
+  "n_output_tokens": 2335,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 331.09,
+    "partial_credit": 0.6667,
+    "task_normalise": {
+      "clauses": 1,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

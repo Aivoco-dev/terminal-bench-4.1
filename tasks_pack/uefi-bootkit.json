@@ -1,0 +1,58 @@
+{
+  "id": "uefi-bootkit",
+  "image": "ghcr.io/laude-institute/terminal-bench/uefi-bootkit:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Analyse the UEFI firmware image in /app/fw.bin: locate the DXE driver that installs the unexpected protocol, extract it, and write /app/out/report.json with the driver GUID, its size, and the protocol GUIDs it produces. Then dump the driver to /app/out/driver.efi.",
+    "checks": [
+      "test_report_schema",
+      "test_driver_extracted",
+      "test_protocols"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:09862c97abfd5fa99cfc5f537664fcad9f7762943f0648076dd67bc63dac5bc0"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Analyse the UEFI firmware image in /app/fw.bin: locate the DXE driver that installs the unexpected protocol, extract it, and write /app/out/report.json with the driver GUID, its size, and the protocol GUIDs it produces.",
+      "Then dump the driver to /app/out/driver.efi."
+    ],
+    "spec": {
+      "task": "uefi-bootkit",
+      "clauses": [
+        "Analyse the UEFI firmware image in /app/fw.bin: locate the DXE driver that installs the unexpected protocol, extract it, and write /app/out/report.json with the driver GUID, its size, and the protocol GUIDs it produces.",
+        "Then dump the driver to /app/out/driver.efi."
+      ],
+      "artifacts": [
+        "/app/fw.bin",
+        "/app/out/report.json",
+        "/app/out/driver.efi"
+      ],
+      "checks": [
+        "test_report_schema",
+        "test_driver_extracted",
+        "test_protocols"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Analyse the UEFI firmware image in /app/fw.bin: locate the DXE driver that installs the unexpected protocol, extract it, and write /app/out/report.json with the driver GUID, its size, and the protocol GUIDs it produces. Then dump the driver to /app/out/driver.efi.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

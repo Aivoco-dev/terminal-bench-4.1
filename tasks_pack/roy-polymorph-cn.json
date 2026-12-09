@@ -1,0 +1,58 @@
+{
+  "id": "roy-polymorph-cn",
+  "image": "ghcr.io/laude-institute/terminal-bench/roy-polymorph-cn:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The simulation output in /app/data/sim holds phonon dispersions for two polymorphs of ROY. Determine which polymorph is which by comparing against the reference spectra in /app/ref and write /app/out/match.json mapping each simulation file to its polymorph with the matching score.",
+    "checks": [
+      "test_match_schema",
+      "test_polymorph_assignment",
+      "test_scores_present"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:33d66fd498a35e8f3b227b2a07fe94a03ab0c5cee211019b38d2a5b116b716e7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The simulation output in /app/data/sim holds phonon dispersions for two polymorphs of ROY.",
+      "Determine which polymorph is which by comparing against the reference spectra in /app/ref and write /app/out/match.json mapping each simulation file to its polymorph with the matching score."
+    ],
+    "spec": {
+      "task": "roy-polymorph-cn",
+      "clauses": [
+        "The simulation output in /app/data/sim holds phonon dispersions for two polymorphs of ROY.",
+        "Determine which polymorph is which by comparing against the reference spectra in /app/ref and write /app/out/match.json mapping each simulation file to its polymorph with the matching score."
+      ],
+      "artifacts": [
+        "/app/data/sim",
+        "/app/ref",
+        "/app/out/match.json"
+      ],
+      "checks": [
+        "test_match_schema",
+        "test_polymorph_assignment",
+        "test_scores_present"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The simulation output in /app/data/sim holds phonon dispersions for two polymorphs of ROY. Determine which polymorph is which by comparing against the reference spectra in /app/ref and write /app/out/match.json mapping each simulation file to its polymorph with the matching score.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_harmony_mxl_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_four_parts",
+      "status": "passed"
+    },
+    {
+      "name": "test_soprano_preserved",
+      "status": "passed"
+    },
+    {
+      "name": "test_voice_ranges",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.26
+}

@@ -1,0 +1,7 @@
+2026-11-28T15:06:53.788335+00:00 INFO trial start task=photonic-waveguide-routing
+2026-11-28T15:06:54.543809+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/photonic-waveguide-routing:4.1.0
+2026-11-28T15:06:56.532372+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:06:58.355200+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T15:13:41.194837+00:00 INFO agent finished steps=20
+2026-11-28T15:13:44.755459+00:00 INFO verifier exit_code=1 resolved=false partial=0.6667
+2026-11-28T15:13:46.719743+00:00 INFO trial end duration=413.9s

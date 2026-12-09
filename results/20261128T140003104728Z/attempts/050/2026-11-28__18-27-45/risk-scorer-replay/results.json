@@ -1,0 +1,55 @@
+{
+  "task_name": "risk-scorer-replay",
+  "trial_name": "risk-scorer-replay__e2ed883e",
+  "instruction": "Replay the stored scoring requests in /app/data/requests.jsonl through /app/scorer and verify the scores match the recorded responses in /app/data/responses.jsonl. Fix any mismatch without changing the model coefficients, then write a diff report to /app/out/replay.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:27:45.583845+00:00",
+  "completed_at": "2026-11-28T18:32:15.762873+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:27:51.583845+00:00",
+    "finished_at": "2026-11-28T18:32:12.762873+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_replay_mismatches",
+        "status": "passed"
+      },
+      {
+        "name": "test_scorer_unchanged_coefficients",
+        "status": "passed"
+      },
+      {
+        "name": "test_band_assignment",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3829046,
+  "n_output_tokens": 3447,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 270.18,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "16f28c07e2778792eff5be5e9d700799df4b5823c29a73102dfcc410ec298ddb",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

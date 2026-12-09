@@ -1,0 +1,60 @@
+{
+  "id": "coq-block-bound",
+  "image": "ghcr.io/laude-institute/terminal-bench/coq-block-bound:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Prove the block bound lemma in /app/theories/Bound.v. The file admits the main theorem with Admitted; replace every Admitted and admit with a real proof. `coqc theories/Bound.v` must succeed with no axioms beyond the standard library, and the compiled Bound.vo must be left in place.",
+    "checks": [
+      "test_no_admitted",
+      "test_coqc_compiles",
+      "test_vo_present",
+      "test_no_extra_axioms"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:43204ff20d7fc66fafc953f4b329f7eb980967a056b5fd545448dbf7cd93e3e1"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Prove the block bound lemma in /app/theories/Bound.v.",
+      "The file admits the main theorem with Admitted; replace every Admitted and admit with a real proof.",
+      "`coqc theories/Bound.v` must succeed with no axioms beyond the standard library, and the compiled Bound.vo must be left in place."
+    ],
+    "spec": {
+      "task": "coq-block-bound",
+      "clauses": [
+        "Prove the block bound lemma in /app/theories/Bound.v.",
+        "The file admits the main theorem with Admitted; replace every Admitted and admit with a real proof.",
+        "`coqc theories/Bound.v` must succeed with no axioms beyond the standard library, and the compiled Bound.vo must be left in place."
+      ],
+      "artifacts": [
+        "/app/theories/Bound.v"
+      ],
+      "checks": [
+        "test_no_admitted",
+        "test_coqc_compiles",
+        "test_vo_present",
+        "test_no_extra_axioms"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Prove the block bound lemma in /app/theories/Bound.v. The file admits the main theorem with Admitted; replace every Admitted and admit with a real proof. `coqc theories/Bound.v` must succeed with no axioms beyond the standard library, and the compiled Bound.vo must be left in place.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

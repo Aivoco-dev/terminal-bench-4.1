@@ -1,0 +1,55 @@
+{
+  "task_name": "hof-topology-interpenetration",
+  "trial_name": "hof-topology-interpenetration__b06c75d5",
+  "instruction": "A metal organic framework topology has been provided as CIF in /app/data/mof.cif. Determine whether the framework is interpenetrated, and write /app/out/report.json with the keys interpenetrated (bool), nets (int) and void_fraction (float). Use zeo++ or the Python code in /app/tools.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:07:30.093647+00:00",
+  "completed_at": "2026-11-28T16:12:54.308481+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:07:36.093647+00:00",
+    "finished_at": "2026-11-28T16:12:51.308481+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_report_keys",
+        "status": "passed"
+      },
+      {
+        "name": "test_interpenetration_flag",
+        "status": "passed"
+      },
+      {
+        "name": "test_void_fraction_range",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3917231,
+  "n_output_tokens": 3165,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 324.21,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "80041aefdb43b56c535e8ba4149d3f78636d5a62a823806e727ff2721856662a",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "task_name": "session-window-debug",
+  "trial_name": "session-window-debug__63752582",
+  "instruction": "Users report that sessions expire early after a deploy. Reproduce the bug from the request log in /app/logs/gateway.log, fix /app/session.py and write /app/out/root_cause.md plus a regression test in /app/tests. `python -m pytest` must pass.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:20:21.601447+00:00",
+  "completed_at": "2026-11-28T15:25:11.301359+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:20:27.601447+00:00",
+    "finished_at": "2026-11-28T15:25:08.301359+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_regression_suite",
+        "status": "passed"
+      },
+      {
+        "name": "test_ttl_numeric",
+        "status": "passed"
+      },
+      {
+        "name": "test_root_cause_doc",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3211413,
+  "n_output_tokens": 2798,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 289.7,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

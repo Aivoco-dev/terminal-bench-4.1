@@ -1,0 +1,403 @@
+{
+  "release": "terminal-bench/terminal-bench@4.1.0",
+  "task_count": 66,
+  "digest": "sha256:09c7ec3366fe32859692641eb67c493398a5d55ff8c7776827f23e6a0f3eea87",
+  "tasks": [
+    {
+      "id": "atrx-vep-crispr",
+      "digest": "sha256:a1026ddb1425fc2c90a19d3c718e7a8e10bad08f1a9bc5f2ca088e75e365abbd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "batched-eval-parity",
+      "digest": "sha256:83530b631718aab10e1f824a0e11a780e9963513ed31c42034a59ac665ef69a4",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "biped-contact-dynamics",
+      "digest": "sha256:dfbabd478a99d00114c8a4051eb59d055339ef533a48d47d0cbe70a03320de72",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "bun-sourcemap-leak",
+      "digest": "sha256:eee7fab5b667fd8aed9a7decc9c67215268cc895cce554dc9cd6cc9a8152e0a1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "cad-model",
+      "digest": "sha256:12d66798e9a245e5bcac99c13db7e34daf55257c83440b1e7bca0b59ab42d31b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "cargo-flight-dispatch",
+      "digest": "sha256:b2d01bc0194aa4a9c6dd0341ba6855ed600815f68efd8e0cf12511efac34886f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "coq-block-bound",
+      "digest": "sha256:43204ff20d7fc66fafc953f4b329f7eb980967a056b5fd545448dbf7cd93e3e1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "ctr-optimization",
+      "digest": "sha256:80c5935a48bd0295455bb7289b4139dd7ba14117e39b174ba1a552ad03c4219c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "cumulative-layout-shift",
+      "digest": "sha256:b8209b7304874f851894f1f2135f580b9b0eae1296a322c9893e9ca670d159b2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "data-anonymization",
+      "digest": "sha256:1a5f0f2b22cb59968e03b16b2433f7e303c7432e1f8b7e1ee9fbd3639f08e2ab",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "distributed-dedup",
+      "digest": "sha256:2bdc17b3316c6de2c22ad70101a0326f43623b67d30f5348f2960daa8bab8799",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "embedding-drift-monitor",
+      "digest": "sha256:590a12463dfd9832a4fa52d408d6ff344f5a8b3714dec3a3404c4331b8796672",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "fin-saccr-rwa",
+      "digest": "sha256:f71bb142738489b3f10d92ae98fa73be8cc5240ff4330bea242b44bf0102f92e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "foodstuff-beta-activity",
+      "digest": "sha256:9775604a7a6062a4d3a822a9b46c4fe937b77f3662fe4b6b082ad43ac1575c15",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "formal-crypto",
+      "digest": "sha256:8b996e7274f9f683642ff48d0b9c5b18662f8bae0022ac426e2766ca68948354",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "fp8-rmsnorm-gemm",
+      "digest": "sha256:40b38f6189414729ad8ecf3e92d184995f9507667d81381198178288ac894b5c",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "freecad-impeller",
+      "digest": "sha256:ea77e441f9f1e5351f4e35fb54ad0617be5d76fcb3468f2200736291a768b8c7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "freecad-platform-drawing",
+      "digest": "sha256:e2adbd0769236d839ef94d6a4b2ec2c6fceedfb72ef850ab0691a4dfb7f935fc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "freecad-spring-clip",
+      "digest": "sha256:3a59eb0226affc737923031ef22b37353441f4b5d9829efaeef5eeff69d61a68",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "freight-dispatch-shift",
+      "digest": "sha256:66bae8d855be3929e05152a08451b343ab3b663a9060fc28461ca17f94b41568",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "glycan-ms2-elucidation",
+      "digest": "sha256:8b636ed48b4dfdebf7d0ca38ebdb5638948dd31bb46b518cd674fc5979227934",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "gsea-proteomics",
+      "digest": "sha256:347eb8f240e6e554f06831c7512321386ca1d7e32951cfcdab039e1a186a096f",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "heat-pump-warranty",
+      "digest": "sha256:927b24a6cf38f4bba5e2666f627b61ba6466c7fe2281f66c41d5f01129889761",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "hof-topology-interpenetration",
+      "digest": "sha256:80041aefdb43b56c535e8ba4149d3f78636d5a62a823806e727ff2721856662a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "html-js-filter",
+      "digest": "sha256:61d419282ad8a49ef58aa4f661f93dbf4b35c414a877496253cbd77f5728b349",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "interleaved-vigenere",
+      "digest": "sha256:3a825430b16df253298cd403768397fe7bf48975038f18706b750e05d6884f24",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "intrastat-meldung",
+      "digest": "sha256:434216c408aa5e0aa358425f5e5b9acec25035c3778513b9307be839f64adaed",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "jax-speedrun-gpu",
+      "digest": "sha256:7664eaf59ff8028abf5cdb4d80d75c57272f45c7b03f4a39eb7ed892d0aea1fd",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "ks-solver-cpp",
+      "digest": "sha256:d92db0c4e4b926a0febaf844b4b0e3275a5c4dd5d0e71a3f01b668253565cb26",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "kv-live-surgery",
+      "digest": "sha256:6954e3d9fba9b9f16ff13777292dfff5a2b0d9144e9320c050fc59eb8a8dcf5a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "lake-temp-glm",
+      "digest": "sha256:abd6b94f5d87e8cb199f90ac97b6d8b79646422501a7960e170b274f9e644676",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "layout-config-recreation",
+      "digest": "sha256:77db6e0a76f42accd64fb3b6c247c8794a18bd0d69282f9be0f909343ef68d47",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "layout-config-recreation2",
+      "digest": "sha256:5e79faefeb25d249e24c5cf21ef2562e91b5c58436fe8c8d1059c4006c80c5a2",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "legacy-utility-triage",
+      "digest": "sha256:59b626a62bbba058fd7c181a8061a5b9a443dbc6ec7b432837fe81bd34ed3aa0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "live-database-cutover",
+      "digest": "sha256:8260ab17e7ff44fc30f391cf107bb1afed53f9110be34aee5622460b67e0787d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "math-eval-grader",
+      "digest": "sha256:3a7c05968967540746f76497ec4000b6eec78be7be9274414eee9b1713876125",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "medical-claims-processing",
+      "digest": "sha256:c5dca476efe8c3af3e515debf94160c31666904b601d768c1da87d67ab675153",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "mp-checkpoint-consolidation",
+      "digest": "sha256:7ad4a212f3987b5e78db2c9bf538c998e8093ed188f30a0f00eca38d09cb7952",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "music-harmony",
+      "digest": "sha256:af3a5f75773b4fc7f070b8e9040b09323702700543fbd43a7481d8513ac2803a",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "mvcc-lsm-compaction",
+      "digest": "sha256:0b29dcb37c567247eb04c90a4b38a55e50aad68d7a4dcc11ce565356ee4755ba",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "nextjs-performance",
+      "digest": "sha256:a15ecfe3ca11b41394dd906e6ed578c3b72583f40695e152637e6b43d5ba56c9",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "ontology-kg-querying",
+      "digest": "sha256:6183282352fd82c2fc72a1ef9ffc6eff375d76d39c358391dd1607f7671212ff",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "payments-pipeline-fix",
+      "digest": "sha256:626e92ddcfafeff4446ba24f4b365ab6161cf325ef681efaa879b9c0000f3a60",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "photonic-waveguide-routing",
+      "digest": "sha256:0c1753d8381cb70b03c9c5a35fe79050206e9c27df4749e23c7f3ffce73b5bcb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "pretrain-shard-corruption",
+      "digest": "sha256:d12437b7cadb7323cb2ac11294d90e15f7a955aedc13133a8c850eb29b1bc18e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "production-planning",
+      "digest": "sha256:9d102ece7cbc36ba11ae7f1b8b45248e02fb35e48e0586158f09e576bd129427",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "protein-autointerp-disulfide",
+      "digest": "sha256:44aec7cf0a30f7b70ea8022a3b60ee65e4a339c4aa8dd5e9f47b9f7f73ec8eed",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "react-lead-form",
+      "digest": "sha256:3acc293f80953b9a70a580880c3d15aca397cc4051a1a387edcaf7df4a3763f1",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "retro-console-soc",
+      "digest": "sha256:130fc8d381639f483dd64efec90a9c528919be3bc3d37e90fc2af0f9fefa4252",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "risk-scorer-replay",
+      "digest": "sha256:16f28c07e2778792eff5be5e9d700799df4b5823c29a73102dfcc410ec298ddb",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "roy-polymorph-cn",
+      "digest": "sha256:33d66fd498a35e8f3b227b2a07fe94a03ab0c5cee211019b38d2a5b116b716e7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "rs-archive-clone",
+      "digest": "sha256:0842620a5f67c2286780f55977cf00a9c41dc871cec08eb4f28453a334cdd6fc",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "satb-audio-transcription",
+      "digest": "sha256:877437522f33f5ee57d4dbf9a16ccf30db7820ccf05b111e44935737a972de1d",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "session-window-debug",
+      "digest": "sha256:06a933f4d46632b6b4ba2f8066ade1cc971eded44b605bde20bbd77d7eeb8ef7",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sglang-qwen-burst",
+      "digest": "sha256:ced2e62e83605dc63974f0e5b556e4c2b62259808d776664826667cd2be1ce7b",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "shadow-relay",
+      "digest": "sha256:2ab74c80214c89de01144d241506b725b3ed4885207f1dbc7f2ba7b01e36db96",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "sound-change-cascade",
+      "digest": "sha256:f692b43b144312e2ee58a84e40bc010f0038f6ee520c70adb141f6676bbf8b4e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "takens-embedding-lean",
+      "digest": "sha256:7271fdf69f18430447b2213c5fdfd5771a923476676eb0e3c0f45585ddb4db5e",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "telecom-entity-resolution",
+      "digest": "sha256:19af07e7d51ce0952eefcf61f3946799281380dc2b73ffa2fbbfb82c588cd3aa",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "uefi-bootkit",
+      "digest": "sha256:09862c97abfd5fa99cfc5f537664fcad9f7762943f0648076dd67bc63dac5bc0",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "vba-userform-port",
+      "digest": "sha256:b447662c5a5bcc43a1d2aaeb0e2396ecb3ab3b6bbd435e4c7573c40ba0b99b80",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "vf2-speedup-networkx",
+      "digest": "sha256:5993eb70cbf666ec1818faf50cc43600896dac9ba7849c1b07c8be8a0a3a0181",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "vllm-deepseek-streaming",
+      "digest": "sha256:95bdbed6e4ccc7ce217ca933f3f02c5f34214dc01744e4d22acfc442c8a8f701",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "vpp-loss-divergence",
+      "digest": "sha256:bae745e4118dfde3e105379b53a28f8bcc0c9d9b83c87631fc600110b1cfb063",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "wal-recovery-ordering",
+      "digest": "sha256:5eef305a74d7183c4f39196319ef8cd37ed2db4a453c0a57efb24153521b6193",
+      "fidelity": 1.0,
+      "dropped": 0
+    },
+    {
+      "id": "wdm-design",
+      "digest": "sha256:ef9304975f56a0e361bfdc79717f94da0d6541c2e2c5b7d8138b5c10ddb562d7",
+      "fidelity": 1.0,
+      "dropped": 0
+    }
+  ]
+}

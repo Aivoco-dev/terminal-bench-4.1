@@ -1,0 +1,7 @@
+2026-11-28T14:15:35.491027+00:00 INFO trial start task=fin-saccr-rwa
+2026-11-28T14:15:37.281343+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/fin-saccr-rwa:4.1.0
+2026-11-28T14:15:38.194311+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:15:39.987939+00:00 INFO normalise clauses=2 artifacts=4 dropped=0 fidelity=1.00
+2026-11-28T14:23:25.607602+00:00 INFO agent finished steps=18
+2026-11-28T14:23:27.858392+00:00 INFO verifier exit_code=1 resolved=false partial=0.5000
+2026-11-28T14:23:29.858258+00:00 INFO trial end duration=475.9s

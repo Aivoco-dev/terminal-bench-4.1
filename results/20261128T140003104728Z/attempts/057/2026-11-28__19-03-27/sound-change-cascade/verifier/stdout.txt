@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_output_lines                              [ 33%] PASSED
+tests/test_outputs.py::test_rule_order                                [ 67%] PASSED
+tests/test_outputs.py::test_final_vowel_rule                          [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_final_vowel_rule __________________________________
+    def test_final_vowel_rule():
+        produced = load_output()
+>       assert produced == expected, "final vowel rule"
+E       AssertionError: final vowel rule
+E       assert 3.907 == 4.907
+
+========================= 1 failed, 2 passed in 2.36s =========================

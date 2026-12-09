@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_bond_count",
+      "status": "failed"
+    },
+    {
+      "name": "test_bond_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_chain_grouping",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.73
+}

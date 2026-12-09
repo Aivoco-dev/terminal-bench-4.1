@@ -1,0 +1,60 @@
+{
+  "id": "medical-claims-processing",
+  "image": "ghcr.io/laude-institute/terminal-bench/medical-claims-processing:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Process the claims batch in /app/data/batch.jsonl with the rules in /app/rules/. For every claim write a decision record to /app/out/decisions.jsonl with fields claim_id, decision, payable_cents and rule_ids that fired. Rejected claims must state the first failing rule.",
+    "checks": [
+      "test_decisions_schema",
+      "test_rejection_order",
+      "test_payable_amounts"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:c5dca476efe8c3af3e515debf94160c31666904b601d768c1da87d67ab675153"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Process the claims batch in /app/data/batch.jsonl with the rules in /app/rules/.",
+      "For every claim write a decision record to /app/out/decisions.jsonl with fields claim_id, decision, payable_cents and rule_ids that fired.",
+      "Rejected claims must state the first failing rule."
+    ],
+    "spec": {
+      "task": "medical-claims-processing",
+      "clauses": [
+        "Process the claims batch in /app/data/batch.jsonl with the rules in /app/rules/.",
+        "For every claim write a decision record to /app/out/decisions.jsonl with fields claim_id, decision, payable_cents and rule_ids that fired.",
+        "Rejected claims must state the first failing rule."
+      ],
+      "artifacts": [
+        "/app/data/batch.jsonl",
+        "/app/rules/",
+        "/app/out/decisions.jsonl"
+      ],
+      "checks": [
+        "test_decisions_schema",
+        "test_rejection_order",
+        "test_payable_amounts"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Process the claims batch in /app/data/batch.jsonl with the rules in /app/rules/. For every claim write a decision record to /app/out/decisions.jsonl with fields claim_id, decision, payable_cents and rule_ids that fired. Rejected claims must state the first failing rule.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

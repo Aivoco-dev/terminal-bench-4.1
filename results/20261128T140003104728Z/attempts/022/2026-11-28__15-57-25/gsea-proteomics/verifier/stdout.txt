@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_output_columns                            [ 25%] PASSED
+tests/test_outputs.py::test_top15_sets                                [ 50%] PASSED
+tests/test_outputs.py::test_running_sum                               [ 75%] PASSED
+tests/test_outputs.py::test_fdr_monotone                              [100%] PASSED
+============================== 4 passed in 2.76s ==============================

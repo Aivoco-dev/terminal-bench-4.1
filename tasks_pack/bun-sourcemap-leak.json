@@ -1,0 +1,63 @@
+{
+  "id": "bun-sourcemap-leak",
+  "image": "ghcr.io/laude-institute/terminal-bench/bun-sourcemap-leak:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "A Bun build in /app emits javascript bundles plus sourcemaps. A packaging audit fails because the bundles embed absolute build paths. Rebuild the project so that /app/dist contains bundles with relative source paths and no 'sourcesContent', while keeping the build reproducible. Update /app/build.ts and commit nothing outside /app/dist.",
+    "checks": [
+      "test_no_absolute_sources",
+      "test_no_sources_content",
+      "test_build_reproducible",
+      "test_bundle_runs"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:eee7fab5b667fd8aed9a7decc9c67215268cc895cce554dc9cd6cc9a8152e0a1"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "A Bun build in /app emits javascript bundles plus sourcemaps.",
+      "A packaging audit fails because the bundles embed absolute build paths.",
+      "Rebuild the project so that /app/dist contains bundles with relative source paths and no 'sourcesContent', while keeping the build reproducible.",
+      "Update /app/build.ts and commit nothing outside /app/dist."
+    ],
+    "spec": {
+      "task": "bun-sourcemap-leak",
+      "clauses": [
+        "A Bun build in /app emits javascript bundles plus sourcemaps.",
+        "A packaging audit fails because the bundles embed absolute build paths.",
+        "Rebuild the project so that /app/dist contains bundles with relative source paths and no 'sourcesContent', while keeping the build reproducible.",
+        "Update /app/build.ts and commit nothing outside /app/dist."
+      ],
+      "artifacts": [
+        "/app/dist",
+        "/app/build.ts"
+      ],
+      "checks": [
+        "test_no_absolute_sources",
+        "test_no_sources_content",
+        "test_build_reproducible",
+        "test_bundle_runs"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "A Bun build in /app emits javascript bundles plus sourcemaps. A packaging audit fails because the bundles embed absolute build paths. Rebuild the project so that /app/dist contains bundles with relative source paths and no 'sourcesContent', while keeping the build reproducible. Update /app/build.ts and commit nothing outside /app/dist.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

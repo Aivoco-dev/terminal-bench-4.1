@@ -1,0 +1,7 @@
+2026-11-28T14:04:48.486023+00:00 INFO trial start task=cad-model
+2026-11-28T14:04:51.226836+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/cad-model:4.1.0
+2026-11-28T14:04:53.353678+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:04:54.958653+00:00 INFO normalise clauses=2 artifacts=2 dropped=0 fidelity=1.00
+2026-11-28T14:10:57.069604+00:00 INFO agent finished steps=11
+2026-11-28T14:10:59.497657+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T14:10:59.698157+00:00 INFO trial end duration=372.5s

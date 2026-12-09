@@ -1,0 +1,7 @@
+2026-11-28T18:13:07.947971+00:00 INFO trial start task=protein-autointerp-disulfide
+2026-11-28T18:13:10.693173+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/protein-autointerp-disulfide:4.1.0
+2026-11-28T18:13:13.309152+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T18:13:14.172238+00:00 INFO normalise clauses=3 artifacts=4 dropped=0 fidelity=1.00
+2026-11-28T18:18:10.277957+00:00 INFO agent finished steps=19
+2026-11-28T18:18:11.735674+00:00 INFO verifier exit_code=1 resolved=false partial=0.3333
+2026-11-28T18:18:13.947397+00:00 INFO trial end duration=306.2s

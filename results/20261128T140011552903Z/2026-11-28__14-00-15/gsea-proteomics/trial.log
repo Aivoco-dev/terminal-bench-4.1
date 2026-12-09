@@ -1,0 +1,7 @@
+2026-11-28T14:31:09.762880+00:00 INFO trial start task=gsea-proteomics
+2026-11-28T14:31:12.636447+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/gsea-proteomics:4.1.0
+2026-11-28T14:31:14.569534+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:31:15.862906+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T14:37:15.652726+00:00 INFO agent finished steps=16
+2026-11-28T14:37:19.230993+00:00 INFO verifier exit_code=1 resolved=false partial=0.5000
+2026-11-28T14:37:21.258087+00:00 INFO trial end duration=372.5s

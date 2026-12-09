@@ -1,0 +1,59 @@
+{
+  "id": "music-harmony",
+  "image": "ghcr.io/laude-institute/terminal-bench/music-harmony:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Harmonise the four-part chorale written in /app/Harmony.pdf. Keep the soprano line as given, add alto, tenor and bass, and write the result as MusicXML to /app/harmony.mxl.",
+    "checks": [
+      "test_harmony_mxl_exists",
+      "test_four_parts",
+      "test_soprano_preserved",
+      "test_voice_ranges"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:af3a5f75773b4fc7f070b8e9040b09323702700543fbd43a7481d8513ac2803a"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Harmonise the four-part chorale written in /app/Harmony.pdf.",
+      "Keep the soprano line as given, add alto, tenor and bass, and write the result as MusicXML to /app/harmony.mxl."
+    ],
+    "spec": {
+      "task": "music-harmony",
+      "clauses": [
+        "Harmonise the four-part chorale written in /app/Harmony.pdf.",
+        "Keep the soprano line as given, add alto, tenor and bass, and write the result as MusicXML to /app/harmony.mxl."
+      ],
+      "artifacts": [
+        "/app/Harmony.pdf",
+        "/app/harmony.mxl"
+      ],
+      "checks": [
+        "test_harmony_mxl_exists",
+        "test_four_parts",
+        "test_soprano_preserved",
+        "test_voice_ranges"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Harmonise the four-part chorale written in /app/Harmony.pdf. Keep the soprano line as given, add alto, tenor and bass, and write the result as MusicXML to /app/harmony.mxl.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

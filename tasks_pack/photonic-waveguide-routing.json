@@ -1,0 +1,58 @@
+{
+  "id": "photonic-waveguide-routing",
+  "image": "ghcr.io/laude-institute/terminal-bench/photonic-waveguide-routing:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Route 6 waveguides across the photonic interposer defined in /app/data/layout.json so that no two paths cross and every path respects the 2 um bend radius. Write /app/out/paths.json with the polyline for each net and the total length, then run /app/verify_paths.py.",
+    "checks": [
+      "test_no_conflicts",
+      "test_all_nets_routed",
+      "test_manhattan_moves"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0c1753d8381cb70b03c9c5a35fe79050206e9c27df4749e23c7f3ffce73b5bcb"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Route 6 waveguides across the photonic interposer defined in /app/data/layout.json so that no two paths cross and every path respects the 2 um bend radius.",
+      "Write /app/out/paths.json with the polyline for each net and the total length, then run /app/verify_paths.py."
+    ],
+    "spec": {
+      "task": "photonic-waveguide-routing",
+      "clauses": [
+        "Route 6 waveguides across the photonic interposer defined in /app/data/layout.json so that no two paths cross and every path respects the 2 um bend radius.",
+        "Write /app/out/paths.json with the polyline for each net and the total length, then run /app/verify_paths.py."
+      ],
+      "artifacts": [
+        "/app/data/layout.json",
+        "/app/out/paths.json",
+        "/app/verify_paths.py"
+      ],
+      "checks": [
+        "test_no_conflicts",
+        "test_all_nets_routed",
+        "test_manhattan_moves"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Route 6 waveguides across the photonic interposer defined in /app/data/layout.json so that no two paths cross and every path respects the 2 um bend radius. Write /app/out/paths.json with the polyline for each net and the total length, then run /app/verify_paths.py.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

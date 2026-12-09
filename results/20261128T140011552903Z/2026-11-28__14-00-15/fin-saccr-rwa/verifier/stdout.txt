@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_rwa_file_schema                           [ 25%] PASSED
+tests/test_outputs.py::test_netting_set_aggregation                   [ 50%] PASSED
+tests/test_outputs.py::test_supervisory_duration                      [ 75%] FAILED
+tests/test_outputs.py::test_summary_totals                            [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_summary_totals __________________________________
+    def test_summary_totals():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: summary totals
+E       assert 9.015 != 9.515
+
+__________________________________ test_supervisory_duration __________________________________
+    def test_supervisory_duration():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: supervisory duration
+E       assert 9.015 != 9.515
+
+========================= 2 failed, 2 passed in 1.81s =========================

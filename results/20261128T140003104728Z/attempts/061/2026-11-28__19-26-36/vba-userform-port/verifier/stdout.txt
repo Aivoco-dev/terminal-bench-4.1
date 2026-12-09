@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_dialog_validation                         [ 33%] PASSED
+tests/test_outputs.py::test_tab_order                                 [ 67%] FAILED
+tests/test_outputs.py::test_submit_state                              [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_tab_order __________________________________
+    def test_tab_order():
+        rows = load_rows()
+>       assert len(rows) >= 4
+E       AssertionError: expected at least 4 rows for tab order, found 3
+
+========================= 1 failed, 2 passed in 2.27s =========================

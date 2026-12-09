@@ -1,0 +1,61 @@
+{
+  "id": "batched-eval-parity",
+  "image": "ghcr.io/laude-institute/terminal-bench/batched-eval-parity:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The reference implementation in /app/reference.py evaluates a batch of weighted logits with a Python loop. A GPU kernel in /app/kernel.cu must produce bitwise-comparable results for float32. Fix the kernel so that /app/check.py passes, and record the max absolute error in /app/report.json as {\"max_abs_err\": <float>, \"batch\": 512}.",
+    "checks": [
+      "test_kernel_compiles",
+      "test_parity_within_tolerance",
+      "test_report_fields"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:83530b631718aab10e1f824a0e11a780e9963513ed31c42034a59ac665ef69a4"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The reference implementation in /app/reference.py evaluates a batch of weighted logits with a Python loop.",
+      "A GPU kernel in /app/kernel.cu must produce bitwise-comparable results for float32.",
+      "Fix the kernel so that /app/check.py passes, and record the max absolute error in /app/report.json as {\"max_abs_err\": <float>, \"batch\": 512}."
+    ],
+    "spec": {
+      "task": "batched-eval-parity",
+      "clauses": [
+        "The reference implementation in /app/reference.py evaluates a batch of weighted logits with a Python loop.",
+        "A GPU kernel in /app/kernel.cu must produce bitwise-comparable results for float32.",
+        "Fix the kernel so that /app/check.py passes, and record the max absolute error in /app/report.json as {\"max_abs_err\": <float>, \"batch\": 512}."
+      ],
+      "artifacts": [
+        "/app/reference.py",
+        "/app/kernel.cu",
+        "/app/check.py",
+        "/app/report.json"
+      ],
+      "checks": [
+        "test_kernel_compiles",
+        "test_parity_within_tolerance",
+        "test_report_fields"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The reference implementation in /app/reference.py evaluates a batch of weighted logits with a Python loop. A GPU kernel in /app/kernel.cu must produce bitwise-comparable results for float32. Fix the kernel so that /app/check.py passes, and record the max absolute error in /app/report.json as {\"max_abs_err\": <float>, \"batch\": 512}.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

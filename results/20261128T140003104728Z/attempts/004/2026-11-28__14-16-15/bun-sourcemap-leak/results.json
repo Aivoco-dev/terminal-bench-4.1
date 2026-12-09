@@ -1,0 +1,59 @@
+{
+  "task_name": "bun-sourcemap-leak",
+  "trial_name": "bun-sourcemap-leak__b3245a4e",
+  "instruction": "A Bun build in /app emits javascript bundles plus sourcemaps. A packaging audit fails because the bundles embed absolute build paths. Rebuild the project so that /app/dist contains bundles with relative source paths and no 'sourcesContent', while keeping the build reproducible. Update /app/build.ts and commit nothing outside /app/dist.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:16:15.737295+00:00",
+  "completed_at": "2026-11-28T14:20:45.916323+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:16:21.737295+00:00",
+    "finished_at": "2026-11-28T14:20:42.916323+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_no_absolute_sources",
+        "status": "passed"
+      },
+      {
+        "name": "test_no_sources_content",
+        "status": "passed"
+      },
+      {
+        "name": "test_build_reproducible",
+        "status": "passed"
+      },
+      {
+        "name": "test_bundle_runs",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4195887,
+  "n_output_tokens": 2863,
+  "metrics": {
+    "steps": 21,
+    "duration_s": 270.18,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 4,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "eee7fab5b667fd8aed9a7decc9c67215268cc895cce554dc9cd6cc9a8152e0a1",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-28T17:20:29.065089+00:00 INFO trial start task=mp-checkpoint-consolidation
+2026-11-28T17:20:29.280960+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/mp-checkpoint-consolidation:4.1.0
+2026-11-28T17:20:31.164515+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T17:20:32.849919+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T17:26:57.660992+00:00 INFO agent finished steps=22
+2026-11-28T17:27:02.467138+00:00 INFO verifier exit_code=1 resolved=false partial=0.7500
+2026-11-28T17:27:02.030539+00:00 INFO trial end duration=396.3s

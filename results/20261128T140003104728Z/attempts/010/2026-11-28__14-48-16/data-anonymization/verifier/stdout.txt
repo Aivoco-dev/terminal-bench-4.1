@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_row_and_column_contract                   [ 25%] PASSED
+tests/test_outputs.py::test_identifiers_removed                       [ 50%] PASSED
+tests/test_outputs.py::test_k_anonymity                               [ 75%] PASSED
+tests/test_outputs.py::test_mapping_bijection                         [100%] PASSED
+============================== 4 passed in 2.90s ==============================

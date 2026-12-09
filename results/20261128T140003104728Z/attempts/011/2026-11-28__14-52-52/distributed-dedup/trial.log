@@ -1,0 +1,7 @@
+2026-11-28T14:52:55.566365+00:00 INFO trial start task=distributed-dedup
+2026-11-28T14:52:56.296546+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/distributed-dedup:4.1.0
+2026-11-28T14:52:57.709301+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T14:53:00.260892+00:00 INFO normalise clauses=2 artifacts=1 dropped=0 fidelity=1.00
+2026-11-28T14:57:56.468066+00:00 INFO agent finished steps=19
+2026-11-28T14:57:57.574085+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T14:57:58.798707+00:00 INFO trial end duration=306.2s

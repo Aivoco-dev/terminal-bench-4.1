@@ -1,0 +1,55 @@
+{
+  "task_name": "cargo-flight-dispatch",
+  "trial_name": "cargo-flight-dispatch__9431d056",
+  "instruction": "The Rust crate in /app is a flight dispatcher that currently fails its test suite. Fix the dispatcher so that `cargo test --release` passes, including the two ignored tests that check the fuel reserve and the diversion ordering. Do not change the public API in src/lib.rs.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:26:20.131157+00:00",
+  "completed_at": "2026-11-28T14:31:08.322120+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:26:26.131157+00:00",
+    "finished_at": "2026-11-28T14:31:05.322120+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_cargo_test_release",
+        "status": "passed"
+      },
+      {
+        "name": "test_ignored_tests_run",
+        "status": "passed"
+      },
+      {
+        "name": "test_public_api_unchanged",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3200188,
+  "n_output_tokens": 2404,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 288.19,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 0,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "b2d01bc0194aa4a9c6dd0341ba6855ed600815f68efd8e0cf12511efac34886f",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

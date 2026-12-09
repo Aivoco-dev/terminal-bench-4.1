@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_trajectory_arrays                         [ 25%] PASSED
+tests/test_outputs.py::test_trajectory_finite                         [ 50%] PASSED
+tests/test_outputs.py::test_contact_impulses_non_negative             [ 75%] FAILED
+tests/test_outputs.py::test_energy_drift_bounded                      [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_contact_impulses_non_negative __________________________________
+    def test_contact_impulses_non_negative():
+        produced = load_output()
+>       assert produced == expected, "contact impulses non negative"
+E       AssertionError: contact impulses non negative
+E       assert 8.254 == 9.254
+
+__________________________________ test_energy_drift_bounded __________________________________
+    def test_energy_drift_bounded():
+        rows = load_rows()
+>       assert len(rows) >= 5
+E       AssertionError: expected at least 5 rows for energy drift bounded, found 4
+
+========================= 2 failed, 2 passed in 1.97s =========================

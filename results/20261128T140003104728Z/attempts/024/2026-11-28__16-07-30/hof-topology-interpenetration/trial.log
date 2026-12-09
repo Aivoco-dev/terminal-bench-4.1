@@ -1,0 +1,7 @@
+2026-11-28T16:07:32.399152+00:00 INFO trial start task=hof-topology-interpenetration
+2026-11-28T16:07:35.088412+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/hof-topology-interpenetration:4.1.0
+2026-11-28T16:07:37.812206+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T16:07:39.240048+00:00 INFO normalise clauses=3 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T16:12:50.491826+00:00 INFO agent finished steps=20
+2026-11-28T16:12:53.985452+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T16:12:54.670183+00:00 INFO trial end duration=324.2s

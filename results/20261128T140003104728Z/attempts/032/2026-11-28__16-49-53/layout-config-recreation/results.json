@@ -1,0 +1,55 @@
+{
+  "task_name": "layout-config-recreation",
+  "trial_name": "layout-config-recreation__508d3e20",
+  "instruction": "The screenshot /app/assets/dashboard.png shows a dashboard built with a JSON layout config. Recreate an equivalent config in /app/out/layout.json using the schema in /app/docs/schema.md, and add /app/out/notes.md explaining each deviation. /app/validate_layout.py must pass.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:49:53.752642+00:00",
+  "completed_at": "2026-11-28T16:55:17.967476+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:49:59.752642+00:00",
+    "finished_at": "2026-11-28T16:55:14.967476+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_layout_valid",
+        "status": "passed"
+      },
+      {
+        "name": "test_widget_count",
+        "status": "passed"
+      },
+      {
+        "name": "test_notes_present",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3410870,
+  "n_output_tokens": 2857,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 324.21,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 5,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "77db6e0a76f42accd64fb3b6c247c8794a18bd0d69282f9be0f909343ef68d47",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

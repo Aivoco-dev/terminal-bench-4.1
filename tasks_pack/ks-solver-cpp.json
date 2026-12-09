@@ -1,0 +1,58 @@
+{
+  "id": "ks-solver-cpp",
+  "image": "ghcr.io/laude-institute/terminal-bench/ks-solver-cpp:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The C++ solver in /app solves the Kuramoto-Sivashinsky equation with an explicit scheme. Make `make && ./solver --check` pass, and keep the binary output /app/out/u_final.bin identical in shape to the reference (256 doubles, little endian). Reduce the reported L2 error below 1e-3.",
+    "checks": [
+      "test_build",
+      "test_l2_error",
+      "test_output_shape"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d92db0c4e4b926a0febaf844b4b0e3275a5c4dd5d0e71a3f01b668253565cb26"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The C++ solver in /app solves the Kuramoto-Sivashinsky equation with an explicit scheme.",
+      "Make `make && ./solver --check` pass, and keep the binary output /app/out/u_final.bin identical in shape to the reference (256 doubles, little endian).",
+      "Reduce the reported L2 error below 1e-3."
+    ],
+    "spec": {
+      "task": "ks-solver-cpp",
+      "clauses": [
+        "The C++ solver in /app solves the Kuramoto-Sivashinsky equation with an explicit scheme.",
+        "Make `make && ./solver --check` pass, and keep the binary output /app/out/u_final.bin identical in shape to the reference (256 doubles, little endian).",
+        "Reduce the reported L2 error below 1e-3."
+      ],
+      "artifacts": [
+        "/app/out/u_final.bin"
+      ],
+      "checks": [
+        "test_build",
+        "test_l2_error",
+        "test_output_shape"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The C++ solver in /app solves the Kuramoto-Sivashinsky equation with an explicit scheme. Make `make && ./solver --check` pass, and keep the binary output /app/out/u_final.bin identical in shape to the reference (256 doubles, little endian). Reduce the reported L2 error below 1e-3.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

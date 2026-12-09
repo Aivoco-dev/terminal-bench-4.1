@@ -1,0 +1,17 @@
+{
+  "planned": 66,
+  "graded": 66,
+  "ungraded": [],
+  "resolved": 48,
+  "accuracy": 0.727273,
+  "mean_partial_credit": 0.898994,
+  "strict_pass_rate": 0.727273,
+  "input_tokens": 237232329,
+  "output_tokens": 193130,
+  "continual_learning_usage": 241033658,
+  "units_consumed": 672638.84,
+  "calls": 1270,
+  "started_utc": "2026-11-28T14:00:03.104728+00:00",
+  "finished_utc": "2026-11-28T19:57:41.104731+00:00",
+  "duration_s": 21458.0
+}

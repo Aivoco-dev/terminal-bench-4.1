@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_no_nan                                    [ 33%] PASSED
+tests/test_outputs.py::test_final_return                              [ 67%] FAILED
+tests/test_outputs.py::test_fix_documented                            [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_final_return __________________________________
+    def test_final_return():
+        produced = load_output()
+>       assert produced == expected, "final return"
+E       AssertionError: final return
+E       assert 8.356 == 9.356
+
+__________________________________ test_fix_documented __________________________________
+    def test_fix_documented():
+        rows = load_rows()
+>       assert len(rows) >= 4
+E       AssertionError: expected at least 4 rows for fix documented, found 3
+
+========================= 2 failed, 1 passed in 2.25s =========================

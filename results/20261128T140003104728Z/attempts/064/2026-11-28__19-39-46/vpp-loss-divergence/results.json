@@ -1,0 +1,55 @@
+{
+  "task_name": "vpp-loss-divergence",
+  "trial_name": "vpp-loss-divergence__7782fb3a",
+  "instruction": "Training the VPP policy in /app diverges after 200 updates. Find the numerical issue, fix it and make `python train.py --steps 500` finish with a final return above 420 and no NaNs. Record the fixed hyperparameters in /app/out/fix.md.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T19:39:46.400554+00:00",
+  "completed_at": "2026-11-28T19:45:10.615388+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T19:39:52.400554+00:00",
+    "finished_at": "2026-11-28T19:45:07.615388+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_no_nan",
+        "status": "passed"
+      },
+      {
+        "name": "test_final_return",
+        "status": "passed"
+      },
+      {
+        "name": "test_fix_documented",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3505314,
+  "n_output_tokens": 2612,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 324.21,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "bae745e4118dfde3e105379b53a28f8bcc0c9d9b83c87631fc600110b1cfb063",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

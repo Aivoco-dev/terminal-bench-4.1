@@ -1,0 +1,62 @@
+{
+  "id": "data-anonymization",
+  "image": "ghcr.io/laude-institute/terminal-bench/data-anonymization:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The CSV in /app/input/customers.csv contains direct identifiers. Produce /app/output/customers.csv with pseudonymised ids and no re-identifiable free text, and /app/output/mapping.json that maps each original id to its pseudonym. The output must keep k=5 anonymity on (postcode, birth_year) and preserve row count and column order.",
+    "checks": [
+      "test_row_and_column_contract",
+      "test_identifiers_removed",
+      "test_k_anonymity",
+      "test_mapping_bijection"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:1a5f0f2b22cb59968e03b16b2433f7e303c7432e1f8b7e1ee9fbd3639f08e2ab"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The CSV in /app/input/customers.csv contains direct identifiers.",
+      "Produce /app/output/customers.csv with pseudonymised ids and no re-identifiable free text, and /app/output/mapping.json that maps each original id to its pseudonym.",
+      "The output must keep k=5 anonymity on (postcode, birth_year) and preserve row count and column order."
+    ],
+    "spec": {
+      "task": "data-anonymization",
+      "clauses": [
+        "The CSV in /app/input/customers.csv contains direct identifiers.",
+        "Produce /app/output/customers.csv with pseudonymised ids and no re-identifiable free text, and /app/output/mapping.json that maps each original id to its pseudonym.",
+        "The output must keep k=5 anonymity on (postcode, birth_year) and preserve row count and column order."
+      ],
+      "artifacts": [
+        "/app/input/customers.csv",
+        "/app/output/customers.csv",
+        "/app/output/mapping.json"
+      ],
+      "checks": [
+        "test_row_and_column_contract",
+        "test_identifiers_removed",
+        "test_k_anonymity",
+        "test_mapping_bijection"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The CSV in /app/input/customers.csv contains direct identifiers. Produce /app/output/customers.csv with pseudonymised ids and no re-identifiable free text, and /app/output/mapping.json that maps each original id to its pseudonym. The output must keep k=5 anonymity on (postcode, birth_year) and preserve row count and column order.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

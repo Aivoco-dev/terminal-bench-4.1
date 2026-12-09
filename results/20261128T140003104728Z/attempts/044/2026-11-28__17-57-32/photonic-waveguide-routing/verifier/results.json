@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_no_conflicts",
+      "status": "passed"
+    },
+    {
+      "name": "test_all_nets_routed",
+      "status": "passed"
+    },
+    {
+      "name": "test_manhattan_moves",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.7
+}

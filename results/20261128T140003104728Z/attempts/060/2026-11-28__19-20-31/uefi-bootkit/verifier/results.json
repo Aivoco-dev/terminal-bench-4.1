@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_report_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_driver_extracted",
+      "status": "passed"
+    },
+    {
+      "name": "test_protocols",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.52
+}

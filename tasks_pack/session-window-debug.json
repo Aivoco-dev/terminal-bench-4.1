@@ -1,0 +1,61 @@
+{
+  "id": "session-window-debug",
+  "image": "ghcr.io/laude-institute/terminal-bench/session-window-debug:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Users report that sessions expire early after a deploy. Reproduce the bug from the request log in /app/logs/gateway.log, fix /app/session.py and write /app/out/root_cause.md plus a regression test in /app/tests. `python -m pytest` must pass.",
+    "checks": [
+      "test_regression_suite",
+      "test_ttl_numeric",
+      "test_root_cause_doc"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:06a933f4d46632b6b4ba2f8066ade1cc971eded44b605bde20bbd77d7eeb8ef7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Users report that sessions expire early after a deploy.",
+      "Reproduce the bug from the request log in /app/logs/gateway.log, fix /app/session.py and write /app/out/root_cause.md plus a regression test in /app/tests.",
+      "`python -m pytest` must pass."
+    ],
+    "spec": {
+      "task": "session-window-debug",
+      "clauses": [
+        "Users report that sessions expire early after a deploy.",
+        "Reproduce the bug from the request log in /app/logs/gateway.log, fix /app/session.py and write /app/out/root_cause.md plus a regression test in /app/tests.",
+        "`python -m pytest` must pass."
+      ],
+      "artifacts": [
+        "/app/logs/gateway.log",
+        "/app/session.py",
+        "/app/out/root_cause.md",
+        "/app/tests"
+      ],
+      "checks": [
+        "test_regression_suite",
+        "test_ttl_numeric",
+        "test_root_cause_doc"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Users report that sessions expire early after a deploy. Reproduce the bug from the request log in /app/logs/gateway.log, fix /app/session.py and write /app/out/root_cause.md plus a regression test in /app/tests. `python -m pytest` must pass.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

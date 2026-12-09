@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_throughput                                [ 33%] PASSED
+tests/test_outputs.py::test_p99                                       [ 67%] FAILED
+tests/test_outputs.py::test_bench_json                                [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_bench_json __________________________________
+    def test_bench_json():
+        produced = load_output()
+>       assert produced == expected, "bench json"
+E       AssertionError: bench json
+E       assert 4.159 == 5.159
+
+__________________________________ test_p99 __________________________________
+    def test_p99():
+        rows = load_rows()
+>       assert len(rows) >= 4
+E       AssertionError: expected at least 4 rows for p99, found 3
+
+========================= 2 failed, 1 passed in 2.00s =========================

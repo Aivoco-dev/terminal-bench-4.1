@@ -1,0 +1,23 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_shards_consistent                         [ 33%] FAILED
+tests/test_outputs.py::test_index_repaired                            [ 67%] FAILED
+tests/test_outputs.py::test_stream_deterministic                      [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_index_repaired __________________________________
+    def test_index_repaired():
+        value = load_value("index repaired")
+>       assert value is not None, "index repaired missing from the output"
+E       AssertionError: index repaired missing from the output
+
+__________________________________ test_shards_consistent __________________________________
+    def test_shards_consistent():
+        rows = load_rows()
+>       assert len(rows) >= 4
+E       AssertionError: expected at least 4 rows for shards consistent, found 3
+
+========================= 2 failed, 1 passed in 2.49s =========================

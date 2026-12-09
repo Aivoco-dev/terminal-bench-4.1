@@ -1,0 +1,61 @@
+{
+  "id": "fin-saccr-rwa",
+  "image": "ghcr.io/laude-institute/terminal-bench/fin-saccr-rwa:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Using the templates in /app/templates, complete the SA-CCR risk weighted asset calculation for the portfolio in /app/data/trades.csv and write /app/out/rwa.csv plus /app/out/summary.json with total_rwa, ead and the exposure class breakdown. All monetary values are in EUR.",
+    "checks": [
+      "test_rwa_file_schema",
+      "test_netting_set_aggregation",
+      "test_supervisory_duration",
+      "test_summary_totals"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:f71bb142738489b3f10d92ae98fa73be8cc5240ff4330bea242b44bf0102f92e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Using the templates in /app/templates, complete the SA-CCR risk weighted asset calculation for the portfolio in /app/data/trades.csv and write /app/out/rwa.csv plus /app/out/summary.json with total_rwa, ead and the exposure class breakdown.",
+      "All monetary values are in EUR."
+    ],
+    "spec": {
+      "task": "fin-saccr-rwa",
+      "clauses": [
+        "Using the templates in /app/templates, complete the SA-CCR risk weighted asset calculation for the portfolio in /app/data/trades.csv and write /app/out/rwa.csv plus /app/out/summary.json with total_rwa, ead and the exposure class breakdown.",
+        "All monetary values are in EUR."
+      ],
+      "artifacts": [
+        "/app/templates",
+        "/app/data/trades.csv",
+        "/app/out/rwa.csv",
+        "/app/out/summary.json"
+      ],
+      "checks": [
+        "test_rwa_file_schema",
+        "test_netting_set_aggregation",
+        "test_supervisory_duration",
+        "test_summary_totals"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Using the templates in /app/templates, complete the SA-CCR risk weighted asset calculation for the portfolio in /app/data/trades.csv and write /app/out/rwa.csv plus /app/out/summary.json with total_rwa, ead and the exposure class breakdown. All monetary values are in EUR.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

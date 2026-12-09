@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_search_filter",
+      "status": "passed"
+    },
+    {
+      "name": "test_category_multiselect",
+      "status": "passed"
+    },
+    {
+      "name": "test_amount_range",
+      "status": "passed"
+    },
+    {
+      "name": "test_no_external_dependencies",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.49
+}

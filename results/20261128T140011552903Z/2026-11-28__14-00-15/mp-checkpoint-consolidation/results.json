@@ -1,0 +1,54 @@
+{
+  "task_name": "mp-checkpoint-consolidation",
+  "trial_name": "mp-checkpoint-consolidation__8b5e941c",
+  "instruction": "Consolidate the sharded checkpoints under /app/ckpt into a single pytorch state dict at /app/out/model.pt. The shards were written by tensor parallelism rank files, and the fused output must be loadable by the reference loader in /app/load_ref.py.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:54:29.344783+00:00",
+  "completed_at": "2026-11-28T15:02:04.587501+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:54:35.344783+00:00",
+    "finished_at": "2026-11-28T15:02:01.587501+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_output_loadable",
+        "status": "passed"
+      },
+      {
+        "name": "test_tensor_count",
+        "status": "passed"
+      },
+      {
+        "name": "test_mlp_shard_concat",
+        "status": "failed"
+      },
+      {
+        "name": "test_embed_unsharded",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3960217,
+  "n_output_tokens": 3129,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 455.24,
+    "partial_credit": 0.75,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "sound-change-cascade",
+  "image": "ghcr.io/laude-institute/terminal-bench/sound-change-cascade:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Apply the sound change cascade defined in /app/rules.py to the proto forms in /app/data/proto.txt and write the derived forms to /app/out/derived.txt in the same order. The cascade must apply rules in order and respect the feeding and bleeding relations described in the docs.",
+    "checks": [
+      "test_output_lines",
+      "test_rule_order",
+      "test_final_vowel_rule"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:f692b43b144312e2ee58a84e40bc010f0038f6ee520c70adb141f6676bbf8b4e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Apply the sound change cascade defined in /app/rules.py to the proto forms in /app/data/proto.txt and write the derived forms to /app/out/derived.txt in the same order.",
+      "The cascade must apply rules in order and respect the feeding and bleeding relations described in the docs."
+    ],
+    "spec": {
+      "task": "sound-change-cascade",
+      "clauses": [
+        "Apply the sound change cascade defined in /app/rules.py to the proto forms in /app/data/proto.txt and write the derived forms to /app/out/derived.txt in the same order.",
+        "The cascade must apply rules in order and respect the feeding and bleeding relations described in the docs."
+      ],
+      "artifacts": [
+        "/app/rules.py",
+        "/app/data/proto.txt",
+        "/app/out/derived.txt"
+      ],
+      "checks": [
+        "test_output_lines",
+        "test_rule_order",
+        "test_final_vowel_rule"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Apply the sound change cascade defined in /app/rules.py to the proto forms in /app/data/proto.txt and write the derived forms to /app/out/derived.txt in the same order. The cascade must apply rules in order and respect the feeding and bleeding relations described in the docs.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

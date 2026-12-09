@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_decisions_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_rejection_order",
+      "status": "passed"
+    },
+    {
+      "name": "test_payable_amounts",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.02
+}

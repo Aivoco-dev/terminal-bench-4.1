@@ -1,0 +1,27 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_step_exists",
+      "status": "passed"
+    },
+    {
+      "name": "test_step_importable",
+      "status": "passed"
+    },
+    {
+      "name": "test_bounding_box",
+      "status": "passed"
+    },
+    {
+      "name": "test_holes_present",
+      "status": "passed"
+    },
+    {
+      "name": "test_fillet_radius",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.85
+}

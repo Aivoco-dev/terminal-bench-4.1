@@ -1,0 +1,62 @@
+{
+  "id": "embedding-drift-monitor",
+  "image": "ghcr.io/laude-institute/terminal-bench/embedding-drift-monitor:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Build a drift monitor for the embedding store described in /app/docs. Running `python -m monitor --input /app/samples` must print a JSON report to stdout and return exit code 0 when drift is below the threshold, non-zero when the population stability index exceeds 0.25. Add the tests the docs ask for under /app/tests.",
+    "checks": [
+      "test_module_entrypoint",
+      "test_report_schema",
+      "test_drift_exit_code",
+      "test_added_tests_pass"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:590a12463dfd9832a4fa52d408d6ff344f5a8b3714dec3a3404c4331b8796672"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Build a drift monitor for the embedding store described in /app/docs.",
+      "Running `python -m monitor --input /app/samples` must print a JSON report to stdout and return exit code 0 when drift is below the threshold, non-zero when the population stability index exceeds 0.25.",
+      "Add the tests the docs ask for under /app/tests."
+    ],
+    "spec": {
+      "task": "embedding-drift-monitor",
+      "clauses": [
+        "Build a drift monitor for the embedding store described in /app/docs.",
+        "Running `python -m monitor --input /app/samples` must print a JSON report to stdout and return exit code 0 when drift is below the threshold, non-zero when the population stability index exceeds 0.25.",
+        "Add the tests the docs ask for under /app/tests."
+      ],
+      "artifacts": [
+        "/app/docs",
+        "/app/samples",
+        "/app/tests"
+      ],
+      "checks": [
+        "test_module_entrypoint",
+        "test_report_schema",
+        "test_drift_exit_code",
+        "test_added_tests_pass"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Build a drift monitor for the embedding store described in /app/docs. Running `python -m monitor --input /app/samples` must print a JSON report to stdout and return exit code 0 when drift is below the threshold, non-zero when the population stability index exceeds 0.25. Add the tests the docs ask for under /app/tests.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

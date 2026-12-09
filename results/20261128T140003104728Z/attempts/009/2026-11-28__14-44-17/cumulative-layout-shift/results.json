@@ -1,0 +1,59 @@
+{
+  "task_name": "cumulative-layout-shift",
+  "trial_name": "cumulative-layout-shift__ba65d7fd",
+  "instruction": "The static site in /app/site renders with a cumulative layout shift of 0.31, measured by /app/measure.js. Reduce the measured CLS below 0.1 without changing the visible text or the image URLs. Record the final measurement in /app/cls.json as {\"cls\": <float>}.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:44:17.835334+00:00",
+  "completed_at": "2026-11-28T14:48:11.990492+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:44:23.835334+00:00",
+    "finished_at": "2026-11-28T14:48:08.990492+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_cls_below_threshold",
+        "status": "passed"
+      },
+      {
+        "name": "test_cls_json_matches",
+        "status": "passed"
+      },
+      {
+        "name": "test_visible_text_unchanged",
+        "status": "passed"
+      },
+      {
+        "name": "test_image_urls_unchanged",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3784749,
+  "n_output_tokens": 2404,
+  "metrics": {
+    "steps": 19,
+    "duration_s": 234.16,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "b8209b7304874f851894f1f2135f580b9b0eae1296a322c9893e9ca670d159b2",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

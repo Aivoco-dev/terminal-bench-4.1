@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_triage_complete                           [ 25%] FAILED
+tests/test_outputs.py::test_reachable_set                             [ 50%] PASSED
+tests/test_outputs.py::test_modern_util_importable                    [ 75%] PASSED
+tests/test_outputs.py::test_no_dead_code                              [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_triage_complete __________________________________
+    def test_triage_complete():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: triage complete
+E       assert 5.178 != 5.678
+
+========================= 1 failed, 3 passed in 2.17s =========================

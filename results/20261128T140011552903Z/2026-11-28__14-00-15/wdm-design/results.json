@@ -1,0 +1,50 @@
+{
+  "task_name": "wdm-design",
+  "trial_name": "wdm-design__041bfcd6",
+  "instruction": "Design a 4 channel CWDM wavelength division multiplexer for the band described in /app/spec/band.md using the thin film stack tool in /app/tools. Write /app/out/design.json with layer thicknesses and /app/out/spectrum.csv with the transmission between 1260 and 1360 nm.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:37:21.551138+00:00",
+  "completed_at": "2026-11-28T15:44:36.101006+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:37:27.551138+00:00",
+    "finished_at": "2026-11-28T15:44:33.101006+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_design_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_channel_centres",
+        "status": "passed"
+      },
+      {
+        "name": "test_rejection",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3231430,
+  "n_output_tokens": 2638,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 434.55,
+    "partial_credit": 0.6667,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

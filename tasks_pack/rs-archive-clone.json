@@ -1,0 +1,58 @@
+{
+  "id": "rs-archive-clone",
+  "image": "ghcr.io/laude-institute/terminal-bench/rs-archive-clone:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Clone the remote archive under /app/remote into /app/archive as a self contained mirror with content addressable storage, and make /app/check_clone.py pass. The clone must deduplicate identical blobs and keep the commit history byte identical.",
+    "checks": [
+      "test_manifest_history",
+      "test_content_addressed",
+      "test_dedup"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:0842620a5f67c2286780f55977cf00a9c41dc871cec08eb4f28453a334cdd6fc"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Clone the remote archive under /app/remote into /app/archive as a self contained mirror with content addressable storage, and make /app/check_clone.py pass.",
+      "The clone must deduplicate identical blobs and keep the commit history byte identical."
+    ],
+    "spec": {
+      "task": "rs-archive-clone",
+      "clauses": [
+        "Clone the remote archive under /app/remote into /app/archive as a self contained mirror with content addressable storage, and make /app/check_clone.py pass.",
+        "The clone must deduplicate identical blobs and keep the commit history byte identical."
+      ],
+      "artifacts": [
+        "/app/remote",
+        "/app/archive",
+        "/app/check_clone.py"
+      ],
+      "checks": [
+        "test_manifest_history",
+        "test_content_addressed",
+        "test_dedup"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Clone the remote archive under /app/remote into /app/archive as a self contained mirror with content addressable storage, and make /app/check_clone.py pass. The clone must deduplicate identical blobs and keep the commit history byte identical.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

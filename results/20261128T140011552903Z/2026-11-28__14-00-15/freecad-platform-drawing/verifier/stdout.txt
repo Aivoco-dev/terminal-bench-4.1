@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_pdf_exists                                [ 25%] PASSED
+tests/test_outputs.py::test_svg_exists                                [ 50%] PASSED
+tests/test_outputs.py::test_two_views                                 [ 75%] FAILED
+tests/test_outputs.py::test_all_dimensions                            [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_all_dimensions __________________________________
+    def test_all_dimensions():
+        produced = load_output()
+>       assert produced == expected, "all dimensions"
+E       AssertionError: all dimensions
+E       assert 3.421 == 4.421
+
+__________________________________ test_two_views __________________________________
+    def test_two_views():
+        value = load_value("two views")
+>       assert value is not None, "two views missing from the output"
+E       AssertionError: two views missing from the output
+
+========================= 2 failed, 2 passed in 2.75s =========================

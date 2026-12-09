@@ -1,0 +1,59 @@
+{
+  "task_name": "production-planning",
+  "trial_name": "production-planning__17142df2",
+  "instruction": "Solve the production planning MILP in /app/data/plan.json and write the optimal plan to /app/out/plan.csv with columns period, product, units, plus /app/out/objective.txt holding the objective value. The solver must run in under 120 seconds.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:09:06.855796+00:00",
+  "completed_at": "2026-11-28T18:13:01.010954+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:09:12.855796+00:00",
+    "finished_at": "2026-11-28T18:12:58.010954+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_plan_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_feasible",
+        "status": "passed"
+      },
+      {
+        "name": "test_objective_reported",
+        "status": "passed"
+      },
+      {
+        "name": "test_solve_time",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2634300,
+  "n_output_tokens": 2758,
+  "metrics": {
+    "steps": 13,
+    "duration_s": 234.16,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "9d102ece7cbc36ba11ae7f1b8b45248e02fb35e48e0586158f09e576bd129427",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

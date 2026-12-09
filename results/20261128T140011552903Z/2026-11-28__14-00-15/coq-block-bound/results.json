@@ -1,0 +1,54 @@
+{
+  "task_name": "coq-block-bound",
+  "trial_name": "coq-block-bound__48d3f196",
+  "instruction": "Prove the block bound lemma in /app/theories/Bound.v. The file admits the main theorem with Admitted; replace every Admitted and admit with a real proof. `coqc theories/Bound.v` must succeed with no axioms beyond the standard library, and the compiled Bound.vo must be left in place.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:06:34.824218+00:00",
+  "completed_at": "2026-11-28T14:14:51.452638+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:06:40.824218+00:00",
+    "finished_at": "2026-11-28T14:14:48.452638+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_no_admitted",
+        "status": "passed"
+      },
+      {
+        "name": "test_coqc_compiles",
+        "status": "passed"
+      },
+      {
+        "name": "test_vo_present",
+        "status": "failed"
+      },
+      {
+        "name": "test_no_extra_axioms",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3942883,
+  "n_output_tokens": 2746,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 496.63,
+    "partial_credit": 0.5,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 1,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

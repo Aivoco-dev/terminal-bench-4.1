@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_row_and_column_contract                   [ 25%] PASSED
+tests/test_outputs.py::test_identifiers_removed                       [ 50%] PASSED
+tests/test_outputs.py::test_k_anonymity                               [ 75%] FAILED
+tests/test_outputs.py::test_mapping_bijection                         [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_k_anonymity __________________________________
+    def test_k_anonymity():
+        rows = load_rows()
+>       assert len(rows) >= 5
+E       AssertionError: expected at least 5 rows for k anonymity, found 4
+
+__________________________________ test_mapping_bijection __________________________________
+    def test_mapping_bijection():
+        rows = load_rows()
+>       assert len(rows) >= 5
+E       AssertionError: expected at least 5 rows for mapping bijection, found 4
+
+========================= 2 failed, 2 passed in 1.25s =========================

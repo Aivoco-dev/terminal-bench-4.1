@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_cluster_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_all_records_covered",
+      "status": "failed"
+    },
+    {
+      "name": "test_metrics",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.84
+}

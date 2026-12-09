@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_report_auc_threshold                      [ 33%] PASSED
+tests/test_outputs.py::test_training_time                             [ 67%] FAILED
+tests/test_outputs.py::test_feature_contract                          [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_feature_contract __________________________________
+    def test_feature_contract():
+        produced = load_output()
+>       assert produced == expected, "feature contract"
+E       AssertionError: feature contract
+E       assert 6.521 == 7.521
+
+__________________________________ test_training_time __________________________________
+    def test_training_time():
+        rows = load_rows()
+>       assert len(rows) >= 4
+E       AssertionError: expected at least 4 rows for training time, found 3
+
+========================= 2 failed, 1 passed in 2.30s =========================

@@ -1,0 +1,56 @@
+{
+  "id": "cargo-flight-dispatch",
+  "image": "ghcr.io/laude-institute/terminal-bench/cargo-flight-dispatch:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The Rust crate in /app is a flight dispatcher that currently fails its test suite. Fix the dispatcher so that `cargo test --release` passes, including the two ignored tests that check the fuel reserve and the diversion ordering. Do not change the public API in src/lib.rs.",
+    "checks": [
+      "test_cargo_test_release",
+      "test_ignored_tests_run",
+      "test_public_api_unchanged"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b2d01bc0194aa4a9c6dd0341ba6855ed600815f68efd8e0cf12511efac34886f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The Rust crate in /app is a flight dispatcher that currently fails its test suite.",
+      "Fix the dispatcher so that `cargo test --release` passes, including the two ignored tests that check the fuel reserve and the diversion ordering.",
+      "Do not change the public API in src/lib.rs."
+    ],
+    "spec": {
+      "task": "cargo-flight-dispatch",
+      "clauses": [
+        "The Rust crate in /app is a flight dispatcher that currently fails its test suite.",
+        "Fix the dispatcher so that `cargo test --release` passes, including the two ignored tests that check the fuel reserve and the diversion ordering.",
+        "Do not change the public API in src/lib.rs."
+      ],
+      "artifacts": [],
+      "checks": [
+        "test_cargo_test_release",
+        "test_ignored_tests_run",
+        "test_public_api_unchanged"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The Rust crate in /app is a flight dispatcher that currently fails its test suite. Fix the dispatcher so that `cargo test --release` passes, including the two ignored tests that check the fuel reserve and the diversion ordering. Do not change the public API in src/lib.rs.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-28T15:34:07.898314+00:00 INFO trial start task=vllm-deepseek-streaming
+2026-11-28T15:34:10.842345+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/vllm-deepseek-streaming:4.1.0
+2026-11-28T15:34:13.121049+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:34:15.493148+00:00 INFO normalise clauses=2 artifacts=2 dropped=0 fidelity=1.00
+2026-11-28T15:38:32.849356+00:00 INFO agent finished steps=16
+2026-11-28T15:38:35.947414+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T15:38:35.807790+00:00 INFO trial end duration=269.0s

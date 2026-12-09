@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_build                                     [ 33%] PASSED
+tests/test_outputs.py::test_l2_error                                  [ 67%] FAILED
+tests/test_outputs.py::test_output_shape                              [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_l2_error __________________________________
+    def test_l2_error():
+        value = load_value("l2 error")
+>       assert value is not None, "l2 error missing from the output"
+E       AssertionError: l2 error missing from the output
+
+__________________________________ test_output_shape __________________________________
+    def test_output_shape():
+        produced = load_output()
+>       assert produced == expected, "output shape"
+E       AssertionError: output shape
+E       assert 0.886 == 1.886
+
+========================= 2 failed, 1 passed in 2.40s =========================

@@ -1,0 +1,7 @@
+2026-11-28T19:26:40.800591+00:00 INFO trial start task=vba-userform-port
+2026-11-28T19:26:42.308929+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/vba-userform-port:4.1.0
+2026-11-28T19:26:43.086717+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T19:26:45.609358+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T19:32:17.303422+00:00 INFO agent finished steps=17
+2026-11-28T19:32:18.398480+00:00 INFO verifier exit_code=1 resolved=false partial=0.6667
+2026-11-28T19:32:19.555430+00:00 INFO trial end duration=342.2s

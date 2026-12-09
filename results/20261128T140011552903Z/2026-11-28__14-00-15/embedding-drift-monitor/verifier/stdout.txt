@@ -1,0 +1,25 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_module_entrypoint                         [ 25%] PASSED
+tests/test_outputs.py::test_report_schema                             [ 50%] PASSED
+tests/test_outputs.py::test_drift_exit_code                           [ 75%] FAILED
+tests/test_outputs.py::test_added_tests_pass                          [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_added_tests_pass __________________________________
+    def test_added_tests_pass():
+        rows = load_rows()
+>       assert len(rows) >= 5
+E       AssertionError: expected at least 5 rows for added tests pass, found 4
+
+__________________________________ test_drift_exit_code __________________________________
+    def test_drift_exit_code():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: drift exit code
+E       assert 4.744 != 5.244
+
+========================= 2 failed, 2 passed in 1.87s =========================

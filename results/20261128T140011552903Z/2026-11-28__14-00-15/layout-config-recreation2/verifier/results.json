@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_layout_valid",
+      "status": "passed"
+    },
+    {
+      "name": "test_child_ids_unique",
+      "status": "passed"
+    },
+    {
+      "name": "test_row_usage_within_grid",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.49
+}

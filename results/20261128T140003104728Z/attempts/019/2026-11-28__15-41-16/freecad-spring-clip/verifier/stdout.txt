@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_stl_watertight                            [ 25%] PASSED
+tests/test_outputs.py::test_inner_diameter                            [ 50%] PASSED
+tests/test_outputs.py::test_gauge_thickness                           [ 75%] PASSED
+tests/test_outputs.py::test_length                                    [100%] PASSED
+============================== 4 passed in 2.00s ==============================

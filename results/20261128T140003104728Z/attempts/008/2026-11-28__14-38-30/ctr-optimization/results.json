@@ -1,0 +1,55 @@
+{
+  "task_name": "ctr-optimization",
+  "trial_name": "ctr-optimization__37a7e68f",
+  "instruction": "A click-through-rate model in /app/train.py currently overfits. Improve it so that the validation AUC in /app/report.json is at least 0.79 while training stays under 10 minutes on CPU. Keep the feature pipeline in /app/features.py and the output schema of report.json unchanged.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:38:30.608565+00:00",
+  "completed_at": "2026-11-28T14:44:12.835334+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:38:36.608565+00:00",
+    "finished_at": "2026-11-28T14:44:09.835334+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_report_auc_threshold",
+        "status": "passed"
+      },
+      {
+        "name": "test_training_time",
+        "status": "passed"
+      },
+      {
+        "name": "test_feature_contract",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3952274,
+  "n_output_tokens": 2984,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 342.23,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "80c5935a48bd0295455bb7289b4139dd7ba14117e39b174ba1a552ad03c4219c",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

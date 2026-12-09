@@ -1,0 +1,59 @@
+{
+  "task_name": "embedding-drift-monitor",
+  "trial_name": "embedding-drift-monitor__a1414f81",
+  "instruction": "Build a drift monitor for the embedding store described in /app/docs. Running `python -m monitor --input /app/samples` must print a JSON report to stdout and return exit code 0 when drift is below the threshold, non-zero when the population stability index exceeds 0.25. Add the tests the docs ask for under /app/tests.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:58:03.372419+00:00",
+  "completed_at": "2026-11-28T15:03:27.587253+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:58:09.372419+00:00",
+    "finished_at": "2026-11-28T15:03:24.587253+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_module_entrypoint",
+        "status": "passed"
+      },
+      {
+        "name": "test_report_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_drift_exit_code",
+        "status": "passed"
+      },
+      {
+        "name": "test_added_tests_pass",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2809182,
+  "n_output_tokens": 2852,
+  "metrics": {
+    "steps": 14,
+    "duration_s": 324.21,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "590a12463dfd9832a4fa52d408d6ff344f5a8b3714dec3a3404c4331b8796672",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

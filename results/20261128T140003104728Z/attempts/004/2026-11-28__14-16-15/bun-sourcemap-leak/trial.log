@@ -1,0 +1,7 @@
+2026-11-28T14:16:19.863312+00:00 INFO trial start task=bun-sourcemap-leak
+2026-11-28T14:16:19.366490+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/bun-sourcemap-leak:4.1.0
+2026-11-28T14:16:22.993044+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T14:16:25.337668+00:00 INFO normalise clauses=4 artifacts=2 dropped=0 fidelity=1.00
+2026-11-28T14:20:44.021218+00:00 INFO agent finished steps=21
+2026-11-28T14:20:45.266643+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T14:20:46.679877+00:00 INFO trial end duration=270.2s

@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_clean_replay                              [ 33%] PASSED
+tests/test_outputs.py::test_torn_tail                                 [ 67%] FAILED
+tests/test_outputs.py::test_duplicate_lsn                             [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_torn_tail __________________________________
+    def test_torn_tail():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: torn tail
+E       assert 1.302 != 1.802
+
+========================= 1 failed, 2 passed in 1.79s =========================

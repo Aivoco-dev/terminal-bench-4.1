@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_all_questions_answered",
+      "status": "passed"
+    },
+    {
+      "name": "test_q1_devices",
+      "status": "passed"
+    },
+    {
+      "name": "test_q4_no_reading_devices",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.53
+}

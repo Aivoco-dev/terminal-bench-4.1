@@ -1,0 +1,55 @@
+{
+  "task_name": "telecom-entity-resolution",
+  "trial_name": "telecom-entity-resolution__adb41de7",
+  "instruction": "Resolve duplicate subscriber records in /app/data/subscribers.csv. Write /app/out/clusters.json with one cluster per resolved subscriber (list of record ids) and /app/out/metrics.json with the number of clusters and pairs. Use the blocking and similarity guidance in /app/docs.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T19:15:02.433802+00:00",
+  "completed_at": "2026-11-28T19:20:26.648636+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T19:15:08.433802+00:00",
+    "finished_at": "2026-11-28T19:20:23.648636+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_cluster_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_all_records_covered",
+        "status": "passed"
+      },
+      {
+        "name": "test_metrics",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3738382,
+  "n_output_tokens": 3177,
+  "metrics": {
+    "steps": 19,
+    "duration_s": 324.21,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "19af07e7d51ce0952eefcf61f3946799281380dc2b73ffa2fbbfb82c588cd3aa",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

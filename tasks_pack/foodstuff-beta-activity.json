@@ -1,0 +1,59 @@
+{
+  "id": "foodstuff-beta-activity",
+  "image": "ghcr.io/laude-institute/terminal-bench/foodstuff-beta-activity:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Estimate beta-carotene activity for the foods listed in /app/data/foods.csv using the conversion table in /app/data/conversion.json and the retention factors in /app/docs. Write /app/out/activity.csv with the columns food, beta_carotene_ug, retinol_equivalent_ug and activity_pct, using 6 ug beta-carotene = 1 ug retinol equivalent.",
+    "checks": [
+      "test_output_columns",
+      "test_retention_factors_applied",
+      "test_all_foods_present"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:9775604a7a6062a4d3a822a9b46c4fe937b77f3662fe4b6b082ad43ac1575c15"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Estimate beta-carotene activity for the foods listed in /app/data/foods.csv using the conversion table in /app/data/conversion.json and the retention factors in /app/docs.",
+      "Write /app/out/activity.csv with the columns food, beta_carotene_ug, retinol_equivalent_ug and activity_pct, using 6 ug beta-carotene = 1 ug retinol equivalent."
+    ],
+    "spec": {
+      "task": "foodstuff-beta-activity",
+      "clauses": [
+        "Estimate beta-carotene activity for the foods listed in /app/data/foods.csv using the conversion table in /app/data/conversion.json and the retention factors in /app/docs.",
+        "Write /app/out/activity.csv with the columns food, beta_carotene_ug, retinol_equivalent_ug and activity_pct, using 6 ug beta-carotene = 1 ug retinol equivalent."
+      ],
+      "artifacts": [
+        "/app/data/foods.csv",
+        "/app/data/conversion.json",
+        "/app/docs",
+        "/app/out/activity.csv"
+      ],
+      "checks": [
+        "test_output_columns",
+        "test_retention_factors_applied",
+        "test_all_foods_present"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Estimate beta-carotene activity for the foods listed in /app/data/foods.csv using the conversion table in /app/data/conversion.json and the retention factors in /app/docs. Write /app/out/activity.csv with the columns food, beta_carotene_ug, retinol_equivalent_ug and activity_pct, using 6 ug beta-carotene = 1 ug retinol equivalent.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

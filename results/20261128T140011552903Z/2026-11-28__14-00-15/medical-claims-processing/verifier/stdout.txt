@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_decisions_schema                          [ 33%] PASSED
+tests/test_outputs.py::test_rejection_order                           [ 67%] PASSED
+tests/test_outputs.py::test_payable_amounts                           [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_payable_amounts __________________________________
+    def test_payable_amounts():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: payable amounts
+E       assert 6.555 != 7.055
+
+========================= 1 failed, 2 passed in 1.96s =========================

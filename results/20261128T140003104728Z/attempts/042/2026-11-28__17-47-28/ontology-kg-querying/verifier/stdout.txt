@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_all_questions_answered                    [ 33%] PASSED
+tests/test_outputs.py::test_q1_devices                                [ 67%] PASSED
+tests/test_outputs.py::test_q4_no_reading_devices                     [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_q4_no_reading_devices __________________________________
+    def test_q4_no_reading_devices():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: q4 no reading devices
+E       assert 5.905 != 6.405
+
+========================= 1 failed, 2 passed in 2.46s =========================

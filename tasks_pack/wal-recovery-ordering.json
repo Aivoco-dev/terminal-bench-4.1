@@ -1,0 +1,57 @@
+{
+  "id": "wal-recovery-ordering",
+  "image": "ghcr.io/laude-institute/terminal-bench/wal-recovery-ordering:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The WAL recovery module in /app/recovery.py replays records out of order after a crash. Make `python test_recovery.py` pass for all three crash scenarios and keep the replayed state identical to the pre crash state.",
+    "checks": [
+      "test_clean_replay",
+      "test_torn_tail",
+      "test_duplicate_lsn"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:5eef305a74d7183c4f39196319ef8cd37ed2db4a453c0a57efb24153521b6193"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The WAL recovery module in /app/recovery.py replays records out of order after a crash.",
+      "Make `python test_recovery.py` pass for all three crash scenarios and keep the replayed state identical to the pre crash state."
+    ],
+    "spec": {
+      "task": "wal-recovery-ordering",
+      "clauses": [
+        "The WAL recovery module in /app/recovery.py replays records out of order after a crash.",
+        "Make `python test_recovery.py` pass for all three crash scenarios and keep the replayed state identical to the pre crash state."
+      ],
+      "artifacts": [
+        "/app/recovery.py",
+        "test_recovery.py"
+      ],
+      "checks": [
+        "test_clean_replay",
+        "test_torn_tail",
+        "test_duplicate_lsn"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The WAL recovery module in /app/recovery.py replays records out of order after a crash. Make `python test_recovery.py` pass for all three crash scenarios and keep the replayed state identical to the pre crash state.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

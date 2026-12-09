@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_build_succeeds                            [ 33%] PASSED
+tests/test_outputs.py::test_no_sorry                                  [ 67%] FAILED
+tests/test_outputs.py::test_statement_unchanged                       [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_no_sorry __________________________________
+    def test_no_sorry():
+        value = load_value("no sorry")
+>       assert value is not None, "no sorry missing from the output"
+E       AssertionError: no sorry missing from the output
+
+__________________________________ test_statement_unchanged __________________________________
+    def test_statement_unchanged():
+        produced = load_output()
+>       assert produced == expected, "statement unchanged"
+E       AssertionError: statement unchanged
+E       assert 4.695 == 5.695
+
+========================= 2 failed, 1 passed in 1.20s =========================

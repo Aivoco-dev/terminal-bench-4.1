@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_no_admitted                               [ 25%] PASSED
+tests/test_outputs.py::test_coqc_compiles                             [ 50%] PASSED
+tests/test_outputs.py::test_vo_present                                [ 75%] FAILED
+tests/test_outputs.py::test_no_extra_axioms                           [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_no_extra_axioms __________________________________
+    def test_no_extra_axioms():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: no extra axioms
+E       assert 8.089 != 8.589
+
+__________________________________ test_vo_present __________________________________
+    def test_vo_present():
+        produced = load_output()
+>       assert produced == expected, "vo present"
+E       AssertionError: vo present
+E       assert 8.089 == 9.089
+
+========================= 2 failed, 2 passed in 2.57s =========================

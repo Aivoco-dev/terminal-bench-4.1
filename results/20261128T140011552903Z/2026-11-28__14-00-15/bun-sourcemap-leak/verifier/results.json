@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_no_absolute_sources",
+      "status": "passed"
+    },
+    {
+      "name": "test_no_sources_content",
+      "status": "passed"
+    },
+    {
+      "name": "test_build_reproducible",
+      "status": "passed"
+    },
+    {
+      "name": "test_bundle_runs",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.59
+}

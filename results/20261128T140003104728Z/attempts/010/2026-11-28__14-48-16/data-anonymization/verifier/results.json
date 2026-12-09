@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_row_and_column_contract",
+      "status": "passed"
+    },
+    {
+      "name": "test_identifiers_removed",
+      "status": "passed"
+    },
+    {
+      "name": "test_k_anonymity",
+      "status": "passed"
+    },
+    {
+      "name": "test_mapping_bijection",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.76
+}

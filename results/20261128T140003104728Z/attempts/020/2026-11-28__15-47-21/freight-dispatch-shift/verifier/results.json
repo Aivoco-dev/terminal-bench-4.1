@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_all_lanes_assigned",
+      "status": "passed"
+    },
+    {
+      "name": "test_driving_limit",
+      "status": "passed"
+    },
+    {
+      "name": "test_rest_period",
+      "status": "passed"
+    },
+    {
+      "name": "test_assignment_file",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.82
+}

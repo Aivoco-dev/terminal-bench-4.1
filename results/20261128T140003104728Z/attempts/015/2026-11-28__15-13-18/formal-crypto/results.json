@@ -1,0 +1,55 @@
+{
+  "task_name": "formal-crypto",
+  "trial_name": "formal-crypto__f0b9373a",
+  "instruction": "The Lean 4 development in /app proves IND-CPA security for a one-time-pad variant. Complete the three sorry placeholders so that `lake build` succeeds with no sorries, and keep the theorem statement in Crypto/Basic.lean unchanged.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:13:18.969180+00:00",
+  "completed_at": "2026-11-28T15:21:07.279495+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:13:24.969180+00:00",
+    "finished_at": "2026-11-28T15:21:04.279495+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_build_succeeds",
+        "status": "passed"
+      },
+      {
+        "name": "test_no_sorry",
+        "status": "passed"
+      },
+      {
+        "name": "test_statement_unchanged",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 4703027,
+  "n_output_tokens": 3973,
+  "metrics": {
+    "steps": 24,
+    "duration_s": 468.31,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 0,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "8b996e7274f9f683642ff48d0b9c5b18662f8bae0022ac426e2766ca68948354",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

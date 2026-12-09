@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_kernel_module",
+      "status": "passed"
+    },
+    {
+      "name": "test_speedup_threshold",
+      "status": "passed"
+    },
+    {
+      "name": "test_relative_error",
+      "status": "passed"
+    },
+    {
+      "name": "test_result_json",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.82
+}

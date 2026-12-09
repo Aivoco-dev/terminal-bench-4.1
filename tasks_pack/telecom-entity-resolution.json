@@ -1,0 +1,61 @@
+{
+  "id": "telecom-entity-resolution",
+  "image": "ghcr.io/laude-institute/terminal-bench/telecom-entity-resolution:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Resolve duplicate subscriber records in /app/data/subscribers.csv. Write /app/out/clusters.json with one cluster per resolved subscriber (list of record ids) and /app/out/metrics.json with the number of clusters and pairs. Use the blocking and similarity guidance in /app/docs.",
+    "checks": [
+      "test_cluster_schema",
+      "test_all_records_covered",
+      "test_metrics"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:19af07e7d51ce0952eefcf61f3946799281380dc2b73ffa2fbbfb82c588cd3aa"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Resolve duplicate subscriber records in /app/data/subscribers.csv.",
+      "Write /app/out/clusters.json with one cluster per resolved subscriber (list of record ids) and /app/out/metrics.json with the number of clusters and pairs.",
+      "Use the blocking and similarity guidance in /app/docs."
+    ],
+    "spec": {
+      "task": "telecom-entity-resolution",
+      "clauses": [
+        "Resolve duplicate subscriber records in /app/data/subscribers.csv.",
+        "Write /app/out/clusters.json with one cluster per resolved subscriber (list of record ids) and /app/out/metrics.json with the number of clusters and pairs.",
+        "Use the blocking and similarity guidance in /app/docs."
+      ],
+      "artifacts": [
+        "/app/data/subscribers.csv",
+        "/app/out/clusters.json",
+        "/app/out/metrics.json",
+        "/app/docs"
+      ],
+      "checks": [
+        "test_cluster_schema",
+        "test_all_records_covered",
+        "test_metrics"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Resolve duplicate subscriber records in /app/data/subscribers.csv. Write /app/out/clusters.json with one cluster per resolved subscriber (list of record ids) and /app/out/metrics.json with the number of clusters and pairs. Use the blocking and similarity guidance in /app/docs.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

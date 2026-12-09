@@ -1,0 +1,55 @@
+{
+  "task_name": "jax-speedrun-gpu",
+  "trial_name": "jax-speedrun-gpu__c0edcd7b",
+  "instruction": "Speed up the JAX training step in /app/train.py so that `python bench_step.py` reports at least 1.8x throughput on the same hardware while keeping loss parity within 1e-3 after 50 steps. Write the measured numbers to /app/result.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:25:14.785890+00:00",
+  "completed_at": "2026-11-28T16:32:27.072335+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:25:20.785890+00:00",
+    "finished_at": "2026-11-28T16:32:24.072335+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_speedup_threshold",
+        "status": "passed"
+      },
+      {
+        "name": "test_loss_parity",
+        "status": "passed"
+      },
+      {
+        "name": "test_result_json",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 5190078,
+  "n_output_tokens": 3871,
+  "metrics": {
+    "steps": 27,
+    "duration_s": 432.29,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "7664eaf59ff8028abf5cdb4d80d75c57272f45c7b03f4a39eb7ed892d0aea1fd",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

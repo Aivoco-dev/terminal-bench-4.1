@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_report_keys                               [ 33%] PASSED
+tests/test_outputs.py::test_interpenetration_flag                     [ 67%] FAILED
+tests/test_outputs.py::test_void_fraction_range                       [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_interpenetration_flag __________________________________
+    def test_interpenetration_flag():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: interpenetration flag
+E       assert 3.322 != 3.822
+
+__________________________________ test_void_fraction_range __________________________________
+    def test_void_fraction_range():
+        value = load_value("void fraction range")
+>       assert value is not None, "void fraction range missing from the output"
+E       AssertionError: void fraction range missing from the output
+
+========================= 2 failed, 1 passed in 1.76s =========================

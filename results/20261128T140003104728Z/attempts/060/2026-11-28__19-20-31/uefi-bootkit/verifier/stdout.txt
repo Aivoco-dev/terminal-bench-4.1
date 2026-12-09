@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_report_schema                             [ 33%] PASSED
+tests/test_outputs.py::test_driver_extracted                          [ 67%] PASSED
+tests/test_outputs.py::test_protocols                                 [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_protocols __________________________________
+    def test_protocols():
+        produced = load_output()
+>       assert produced == expected, "protocols"
+E       AssertionError: protocols
+E       assert 6.585 == 7.585
+
+========================= 1 failed, 2 passed in 1.03s =========================

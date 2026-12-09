@@ -1,0 +1,50 @@
+{
+  "task_name": "sglang-qwen-burst",
+  "trial_name": "sglang-qwen-burst__ca31e2ab",
+  "instruction": "Tune the SGLang server config in /app/config.yaml so that the burst benchmark in /app/bench_burst.py reaches at least 2400 output tokens per second and a p99 latency below 900 ms, then write the measured numbers to /app/out/bench.json.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:20:50.801447+00:00",
+  "completed_at": "2026-11-28T15:26:21.887060+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:20:56.801447+00:00",
+    "finished_at": "2026-11-28T15:26:18.887060+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_throughput",
+        "status": "passed"
+      },
+      {
+        "name": "test_p99",
+        "status": "failed"
+      },
+      {
+        "name": "test_bench_json",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3017791,
+  "n_output_tokens": 2074,
+  "metrics": {
+    "steps": 15,
+    "duration_s": 331.09,
+    "partial_credit": 0.3333,
+    "task_normalise": {
+      "clauses": 1,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

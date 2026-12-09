@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_regression_suite",
+      "status": "passed"
+    },
+    {
+      "name": "test_ttl_numeric",
+      "status": "passed"
+    },
+    {
+      "name": "test_root_cause_doc",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.5
+}

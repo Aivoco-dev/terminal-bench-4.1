@@ -1,0 +1,7 @@
+2026-11-28T17:27:08.902581+00:00 INFO trial start task=music-harmony
+2026-11-28T17:27:10.199846+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/music-harmony:4.1.0
+2026-11-28T17:27:11.870935+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T17:27:14.027188+00:00 INFO normalise clauses=2 artifacts=2 dropped=0 fidelity=1.00
+2026-11-28T17:34:52.148974+00:00 INFO agent finished steps=18
+2026-11-28T17:34:53.618173+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T17:34:55.144383+00:00 INFO trial end duration=468.3s

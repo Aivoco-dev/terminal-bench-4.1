@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_throughput",
+      "status": "passed"
+    },
+    {
+      "name": "test_p99",
+      "status": "passed"
+    },
+    {
+      "name": "test_bench_json",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.9
+}

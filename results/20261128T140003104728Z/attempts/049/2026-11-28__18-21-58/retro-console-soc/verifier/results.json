@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_all_roms",
+      "status": "passed"
+    },
+    {
+      "name": "test_frame_hashes",
+      "status": "passed"
+    },
+    {
+      "name": "test_cycles",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.58
+}

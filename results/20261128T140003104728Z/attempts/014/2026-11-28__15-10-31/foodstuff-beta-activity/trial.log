@@ -1,0 +1,7 @@
+2026-11-28T15:10:35.014592+00:00 INFO trial start task=foodstuff-beta-activity
+2026-11-28T15:10:35.736283+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/foodstuff-beta-activity:4.1.0
+2026-11-28T15:10:37.405387+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:10:41.610605+00:00 INFO normalise clauses=2 artifacts=4 dropped=0 fidelity=1.00
+2026-11-28T15:13:10.777685+00:00 INFO agent finished steps=11
+2026-11-28T15:13:14.930148+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T15:13:15.768424+00:00 INFO trial end duration=162.1s

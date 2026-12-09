@@ -1,0 +1,59 @@
+{
+  "id": "react-lead-form",
+  "image": "ghcr.io/laude-institute/terminal-bench/react-lead-form:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The React lead form in /app submits twice when the user presses Enter and does not show server errors. Fix the form in /app/src and make /app/tests/lead-form.test.tsx pass with vitest. Keep the existing field names and the aria labels.",
+    "checks": [
+      "test_single_submit",
+      "test_error_rendering",
+      "test_types"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3acc293f80953b9a70a580880c3d15aca397cc4051a1a387edcaf7df4a3763f1"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The React lead form in /app submits twice when the user presses Enter and does not show server errors.",
+      "Fix the form in /app/src and make /app/tests/lead-form.test.tsx pass with vitest.",
+      "Keep the existing field names and the aria labels."
+    ],
+    "spec": {
+      "task": "react-lead-form",
+      "clauses": [
+        "The React lead form in /app submits twice when the user presses Enter and does not show server errors.",
+        "Fix the form in /app/src and make /app/tests/lead-form.test.tsx pass with vitest.",
+        "Keep the existing field names and the aria labels."
+      ],
+      "artifacts": [
+        "/app/src",
+        "/app/tests/lead-form.test.tsx"
+      ],
+      "checks": [
+        "test_single_submit",
+        "test_error_rendering",
+        "test_types"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The React lead form in /app submits twice when the user presses Enter and does not show server errors. Fix the form in /app/src and make /app/tests/lead-form.test.tsx pass with vitest. Keep the existing field names and the aria labels.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

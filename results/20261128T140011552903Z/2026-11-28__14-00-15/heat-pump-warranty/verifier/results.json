@@ -1,0 +1,23 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_columns_present",
+      "status": "passed"
+    },
+    {
+      "name": "test_late_claim_rejection",
+      "status": "passed"
+    },
+    {
+      "name": "test_service_record_cap",
+      "status": "passed"
+    },
+    {
+      "name": "test_summary_counts",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 2.04
+}

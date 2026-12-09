@@ -1,0 +1,59 @@
+{
+  "task_name": "legacy-utility-triage",
+  "trial_name": "legacy-utility-triage__38645c66",
+  "instruction": "A legacy Perl utility in /app/legacy/ is used by three shell scripts in /app/bin. Decide for each of the 12 subroutines whether it is still reachable, and refactor only the reachable ones into /app/modern/util.py. Write /app/out/triage.json with the reachability decisions and the evidence you used.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T17:00:34.170375+00:00",
+  "completed_at": "2026-11-28T17:05:22.361338+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T17:00:40.170375+00:00",
+    "finished_at": "2026-11-28T17:05:19.361338+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_triage_complete",
+        "status": "failed"
+      },
+      {
+        "name": "test_reachable_set",
+        "status": "passed"
+      },
+      {
+        "name": "test_modern_util_importable",
+        "status": "passed"
+      },
+      {
+        "name": "test_no_dead_code",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3381470,
+  "n_output_tokens": 2546,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 288.19,
+    "partial_credit": 0.75,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "59b626a62bbba058fd7c181a8061a5b9a443dbc6ec7b432837fe81bd34ed3aa0",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

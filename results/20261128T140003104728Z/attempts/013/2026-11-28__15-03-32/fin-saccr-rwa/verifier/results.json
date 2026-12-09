@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_rwa_file_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_netting_set_aggregation",
+      "status": "passed"
+    },
+    {
+      "name": "test_supervisory_duration",
+      "status": "passed"
+    },
+    {
+      "name": "test_summary_totals",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.47
+}

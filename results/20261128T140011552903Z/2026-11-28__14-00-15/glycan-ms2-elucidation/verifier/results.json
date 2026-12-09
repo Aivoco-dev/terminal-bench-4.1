@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_glycan_composition",
+      "status": "passed"
+    },
+    {
+      "name": "test_fragments_file",
+      "status": "failed"
+    },
+    {
+      "name": "test_oxonium_assignment",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.71
+}

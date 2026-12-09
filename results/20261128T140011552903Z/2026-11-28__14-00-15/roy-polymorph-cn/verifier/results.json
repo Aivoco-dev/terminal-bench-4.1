@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_match_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_polymorph_assignment",
+      "status": "passed"
+    },
+    {
+      "name": "test_scores_present",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.05
+}

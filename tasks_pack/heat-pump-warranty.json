@@ -1,0 +1,61 @@
+{
+  "id": "heat-pump-warranty",
+  "image": "ghcr.io/laude-institute/terminal-bench/heat-pump-warranty:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The warranty claim export in /app/data/claims.csv must be scored against the policy in /app/docs/warranty_policy.md. Produce /app/out/claims_scored.csv adding decision, coverage_years and reason columns, and /app/out/summary.json with counts per decision.",
+    "checks": [
+      "test_columns_present",
+      "test_late_claim_rejection",
+      "test_service_record_cap",
+      "test_summary_counts"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:927b24a6cf38f4bba5e2666f627b61ba6466c7fe2281f66c41d5f01129889761"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The warranty claim export in /app/data/claims.csv must be scored against the policy in /app/docs/warranty_policy.md.",
+      "Produce /app/out/claims_scored.csv adding decision, coverage_years and reason columns, and /app/out/summary.json with counts per decision."
+    ],
+    "spec": {
+      "task": "heat-pump-warranty",
+      "clauses": [
+        "The warranty claim export in /app/data/claims.csv must be scored against the policy in /app/docs/warranty_policy.md.",
+        "Produce /app/out/claims_scored.csv adding decision, coverage_years and reason columns, and /app/out/summary.json with counts per decision."
+      ],
+      "artifacts": [
+        "/app/data/claims.csv",
+        "/app/docs/warranty_policy.md",
+        "/app/out/claims_scored.csv",
+        "/app/out/summary.json"
+      ],
+      "checks": [
+        "test_columns_present",
+        "test_late_claim_rejection",
+        "test_service_record_cap",
+        "test_summary_counts"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The warranty claim export in /app/data/claims.csv must be scored against the policy in /app/docs/warranty_policy.md. Produce /app/out/claims_scored.csv adding decision, coverage_years and reason columns, and /app/out/summary.json with counts per decision.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

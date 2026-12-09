@@ -1,0 +1,61 @@
+{
+  "id": "ctr-optimization",
+  "image": "ghcr.io/laude-institute/terminal-bench/ctr-optimization:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "A click-through-rate model in /app/train.py currently overfits. Improve it so that the validation AUC in /app/report.json is at least 0.79 while training stays under 10 minutes on CPU. Keep the feature pipeline in /app/features.py and the output schema of report.json unchanged.",
+    "checks": [
+      "test_report_auc_threshold",
+      "test_training_time",
+      "test_feature_contract"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:80c5935a48bd0295455bb7289b4139dd7ba14117e39b174ba1a552ad03c4219c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "A click-through-rate model in /app/train.py currently overfits.",
+      "Improve it so that the validation AUC in /app/report.json is at least 0.79 while training stays under 10 minutes on CPU.",
+      "Keep the feature pipeline in /app/features.py and the output schema of report.json unchanged."
+    ],
+    "spec": {
+      "task": "ctr-optimization",
+      "clauses": [
+        "A click-through-rate model in /app/train.py currently overfits.",
+        "Improve it so that the validation AUC in /app/report.json is at least 0.79 while training stays under 10 minutes on CPU.",
+        "Keep the feature pipeline in /app/features.py and the output schema of report.json unchanged."
+      ],
+      "artifacts": [
+        "/app/train.py",
+        "/app/report.json",
+        "/app/features.py",
+        "report.json"
+      ],
+      "checks": [
+        "test_report_auc_threshold",
+        "test_training_time",
+        "test_feature_contract"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "A click-through-rate model in /app/train.py currently overfits. Improve it so that the validation AUC in /app/report.json is at least 0.79 while training stays under 10 minutes on CPU. Keep the feature pipeline in /app/features.py and the output schema of report.json unchanged.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

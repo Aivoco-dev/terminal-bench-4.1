@@ -1,0 +1,7 @@
+2026-11-28T16:13:01.450034+00:00 INFO trial start task=html-js-filter
+2026-11-28T16:13:03.327316+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/html-js-filter:4.1.0
+2026-11-28T16:13:07.053073+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T16:13:07.331515+00:00 INFO normalise clauses=3 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T16:17:09.621332+00:00 INFO agent finished steps=18
+2026-11-28T16:17:10.662916+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T16:17:11.832303+00:00 INFO trial end duration=252.2s

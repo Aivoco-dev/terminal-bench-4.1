@@ -1,0 +1,50 @@
+{
+  "task_name": "photonic-waveguide-routing",
+  "trial_name": "photonic-waveguide-routing__cdf9cedd",
+  "instruction": "Route 6 waveguides across the photonic interposer defined in /app/data/layout.json so that no two paths cross and every path respects the 2 um bend radius. Write /app/out/paths.json with the polyline for each net and the total length, then run /app/verify_paths.py.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:06:50.580264+00:00",
+  "completed_at": "2026-11-28T15:13:44.437281+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:06:56.580264+00:00",
+    "finished_at": "2026-11-28T15:13:41.437281+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_no_conflicts",
+        "status": "passed"
+      },
+      {
+        "name": "test_all_nets_routed",
+        "status": "passed"
+      },
+      {
+        "name": "test_manhattan_moves",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3954835,
+  "n_output_tokens": 3348,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 413.86,
+    "partial_credit": 0.6667,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "task_name": "lake-temp-glm",
+  "trial_name": "lake-temp-glm__72c4339c",
+  "instruction": "Fit a generalized linear model of lake surface temperature for the time series in /app/data/lake.csv and forecast the next 30 days. Write /app/out/forecast.csv with date,predicted_temp and /app/out/metrics.json containing rmse, mae and the chosen family.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T16:45:00.561679+00:00",
+  "completed_at": "2026-11-28T16:49:48.752642+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T16:45:06.561679+00:00",
+    "finished_at": "2026-11-28T16:49:45.752642+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_forecast_shape",
+        "status": "passed"
+      },
+      {
+        "name": "test_metrics_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_rmse_threshold",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3709436,
+  "n_output_tokens": 3443,
+  "metrics": {
+    "steps": 19,
+    "duration_s": 288.19,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "abd6b94f5d87e8cb199f90ac97b6d8b79646422501a7960e170b274f9e644676",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

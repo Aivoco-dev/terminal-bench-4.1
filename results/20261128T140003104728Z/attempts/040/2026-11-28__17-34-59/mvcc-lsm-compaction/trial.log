@@ -1,0 +1,7 @@
+2026-11-28T17:35:01.471715+00:00 INFO trial start task=mvcc-lsm-compaction
+2026-11-28T17:35:02.795638+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/mvcc-lsm-compaction:4.1.0
+2026-11-28T17:35:05.504089+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T17:35:07.507267+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T17:41:15.065322+00:00 INFO agent finished steps=18
+2026-11-28T17:41:16.879488+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T17:41:18.415441+00:00 INFO trial end duration=378.3s

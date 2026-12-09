@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_compaction_suite",
+      "status": "passed"
+    },
+    {
+      "name": "test_snapshot_isolation",
+      "status": "passed"
+    },
+    {
+      "name": "test_space_amplification",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.86
+}

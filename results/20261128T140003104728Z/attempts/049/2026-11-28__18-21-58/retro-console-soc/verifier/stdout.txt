@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_all_roms                                  [ 33%] PASSED
+tests/test_outputs.py::test_frame_hashes                              [ 67%] PASSED
+tests/test_outputs.py::test_cycles                                    [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_cycles __________________________________
+    def test_cycles():
+        value = load_value("cycles")
+>       assert value is not None, "cycles missing from the output"
+E       AssertionError: cycles missing from the output
+
+========================= 1 failed, 2 passed in 1.29s =========================

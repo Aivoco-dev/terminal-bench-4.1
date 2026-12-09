@@ -1,0 +1,7 @@
+2026-11-28T14:37:25.276354+00:00 INFO trial start task=interleaved-vigenere
+2026-11-28T14:37:25.575239+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/interleaved-vigenere:4.1.0
+2026-11-28T14:37:27.928699+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:37:30.613740+00:00 INFO normalise clauses=3 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T14:41:27.649015+00:00 INFO agent finished steps=16
+2026-11-28T14:41:30.446009+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T14:41:30.154814+00:00 INFO trial end duration=248.3s

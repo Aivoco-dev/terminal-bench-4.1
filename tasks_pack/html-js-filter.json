@@ -1,0 +1,62 @@
+{
+  "id": "html-js-filter",
+  "image": "ghcr.io/laude-institute/terminal-bench/html-js-filter:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The static report in /app/report.html loads /app/data/rows.json and filters it client side. Add a filter bar that supports a free-text search, a category multi-select and a numeric range on the amount column, without any external dependencies. /app/test_filter.js drives the page with puppeteer and must pass.",
+    "checks": [
+      "test_search_filter",
+      "test_category_multiselect",
+      "test_amount_range",
+      "test_no_external_dependencies"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:61d419282ad8a49ef58aa4f661f93dbf4b35c414a877496253cbd77f5728b349"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The static report in /app/report.html loads /app/data/rows.json and filters it client side.",
+      "Add a filter bar that supports a free-text search, a category multi-select and a numeric range on the amount column, without any external dependencies.",
+      "/app/test_filter.js drives the page with puppeteer and must pass."
+    ],
+    "spec": {
+      "task": "html-js-filter",
+      "clauses": [
+        "The static report in /app/report.html loads /app/data/rows.json and filters it client side.",
+        "Add a filter bar that supports a free-text search, a category multi-select and a numeric range on the amount column, without any external dependencies.",
+        "/app/test_filter.js drives the page with puppeteer and must pass."
+      ],
+      "artifacts": [
+        "/app/report.html",
+        "/app/data/rows.json",
+        "/app/test_filter.js"
+      ],
+      "checks": [
+        "test_search_filter",
+        "test_category_multiselect",
+        "test_amount_range",
+        "test_no_external_dependencies"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The static report in /app/report.html loads /app/data/rows.json and filters it client side. Add a filter bar that supports a free-text search, a category multi-select and a numeric range on the amount column, without any external dependencies. /app/test_filter.js drives the page with puppeteer and must pass.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "gsea-proteomics",
+  "image": "ghcr.io/laude-institute/terminal-bench/gsea-proteomics:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Run a GSEA style enrichment on the protein differential expression table in /app/data/de.tsv against the gene sets in /app/data/sets.gmt. Write the top 15 enriched sets to /app/out/gsea.tsv with NES, p-value and FDR, using 1000 permutations and the set size limits 15-500.",
+    "checks": [
+      "test_output_columns",
+      "test_top15_sets",
+      "test_running_sum",
+      "test_fdr_monotone"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:347eb8f240e6e554f06831c7512321386ca1d7e32951cfcdab039e1a186a096f"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Run a GSEA style enrichment on the protein differential expression table in /app/data/de.tsv against the gene sets in /app/data/sets.gmt.",
+      "Write the top 15 enriched sets to /app/out/gsea.tsv with NES, p-value and FDR, using 1000 permutations and the set size limits 15-500."
+    ],
+    "spec": {
+      "task": "gsea-proteomics",
+      "clauses": [
+        "Run a GSEA style enrichment on the protein differential expression table in /app/data/de.tsv against the gene sets in /app/data/sets.gmt.",
+        "Write the top 15 enriched sets to /app/out/gsea.tsv with NES, p-value and FDR, using 1000 permutations and the set size limits 15-500."
+      ],
+      "artifacts": [
+        "/app/data/de.tsv",
+        "/app/data/sets.gmt",
+        "/app/out/gsea.tsv"
+      ],
+      "checks": [
+        "test_output_columns",
+        "test_top15_sets",
+        "test_running_sum",
+        "test_fdr_monotone"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Run a GSEA style enrichment on the protein differential expression table in /app/data/de.tsv against the gene sets in /app/data/sets.gmt. Write the top 15 enriched sets to /app/out/gsea.tsv with NES, p-value and FDR, using 1000 permutations and the set size limits 15-500.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

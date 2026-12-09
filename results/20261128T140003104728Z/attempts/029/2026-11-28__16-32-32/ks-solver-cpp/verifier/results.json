@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_build",
+      "status": "passed"
+    },
+    {
+      "name": "test_l2_error",
+      "status": "passed"
+    },
+    {
+      "name": "test_output_shape",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.87
+}

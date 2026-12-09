@@ -1,0 +1,61 @@
+{
+  "id": "biped-contact-dynamics",
+  "image": "ghcr.io/laude-institute/terminal-bench/biped-contact-dynamics:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "A planar biped contact model is provided in /app/model.py. Simulate 2 seconds at 1 kHz under the provided gait input and write the state trajectory to /app/trajectory.npz with arrays t, q, qd and a scalar metadata entry energy_drift. The simulation must remain finite and the contact impulses must be non-negative.",
+    "checks": [
+      "test_trajectory_arrays",
+      "test_trajectory_finite",
+      "test_contact_impulses_non_negative",
+      "test_energy_drift_bounded"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:dfbabd478a99d00114c8a4051eb59d055339ef533a48d47d0cbe70a03320de72"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "A planar biped contact model is provided in /app/model.py.",
+      "Simulate 2 seconds at 1 kHz under the provided gait input and write the state trajectory to /app/trajectory.npz with arrays t, q, qd and a scalar metadata entry energy_drift.",
+      "The simulation must remain finite and the contact impulses must be non-negative."
+    ],
+    "spec": {
+      "task": "biped-contact-dynamics",
+      "clauses": [
+        "A planar biped contact model is provided in /app/model.py.",
+        "Simulate 2 seconds at 1 kHz under the provided gait input and write the state trajectory to /app/trajectory.npz with arrays t, q, qd and a scalar metadata entry energy_drift.",
+        "The simulation must remain finite and the contact impulses must be non-negative."
+      ],
+      "artifacts": [
+        "/app/model.py",
+        "/app/trajectory.npz"
+      ],
+      "checks": [
+        "test_trajectory_arrays",
+        "test_trajectory_finite",
+        "test_contact_impulses_non_negative",
+        "test_energy_drift_bounded"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "A planar biped contact model is provided in /app/model.py. Simulate 2 seconds at 1 kHz under the provided gait input and write the state trajectory to /app/trajectory.npz with arrays t, q, qd and a scalar metadata entry energy_drift. The simulation must remain finite and the contact impulses must be non-negative.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

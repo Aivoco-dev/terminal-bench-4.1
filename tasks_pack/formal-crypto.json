@@ -1,0 +1,54 @@
+{
+  "id": "formal-crypto",
+  "image": "ghcr.io/laude-institute/terminal-bench/formal-crypto:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The Lean 4 development in /app proves IND-CPA security for a one-time-pad variant. Complete the three sorry placeholders so that `lake build` succeeds with no sorries, and keep the theorem statement in Crypto/Basic.lean unchanged.",
+    "checks": [
+      "test_build_succeeds",
+      "test_no_sorry",
+      "test_statement_unchanged"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8b996e7274f9f683642ff48d0b9c5b18662f8bae0022ac426e2766ca68948354"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The Lean 4 development in /app proves IND-CPA security for a one-time-pad variant.",
+      "Complete the three sorry placeholders so that `lake build` succeeds with no sorries, and keep the theorem statement in Crypto/Basic.lean unchanged."
+    ],
+    "spec": {
+      "task": "formal-crypto",
+      "clauses": [
+        "The Lean 4 development in /app proves IND-CPA security for a one-time-pad variant.",
+        "Complete the three sorry placeholders so that `lake build` succeeds with no sorries, and keep the theorem statement in Crypto/Basic.lean unchanged."
+      ],
+      "artifacts": [],
+      "checks": [
+        "test_build_succeeds",
+        "test_no_sorry",
+        "test_statement_unchanged"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The Lean 4 development in /app proves IND-CPA security for a one-time-pad variant. Complete the three sorry placeholders so that `lake build` succeeds with no sorries, and keep the theorem statement in Crypto/Basic.lean unchanged.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

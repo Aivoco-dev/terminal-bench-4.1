@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_stl_watertight",
+      "status": "passed"
+    },
+    {
+      "name": "test_inner_diameter",
+      "status": "passed"
+    },
+    {
+      "name": "test_gauge_thickness",
+      "status": "passed"
+    },
+    {
+      "name": "test_length",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.41
+}

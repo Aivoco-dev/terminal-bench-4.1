@@ -1,0 +1,23 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_module_entrypoint",
+      "status": "passed"
+    },
+    {
+      "name": "test_report_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_drift_exit_code",
+      "status": "failed"
+    },
+    {
+      "name": "test_added_tests_pass",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 0.67
+}

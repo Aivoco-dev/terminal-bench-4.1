@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_clean_replay",
+      "status": "passed"
+    },
+    {
+      "name": "test_torn_tail",
+      "status": "failed"
+    },
+    {
+      "name": "test_duplicate_lsn",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.95
+}

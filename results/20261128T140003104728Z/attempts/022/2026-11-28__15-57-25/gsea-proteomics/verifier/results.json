@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_output_columns",
+      "status": "passed"
+    },
+    {
+      "name": "test_top15_sets",
+      "status": "passed"
+    },
+    {
+      "name": "test_running_sum",
+      "status": "passed"
+    },
+    {
+      "name": "test_fdr_monotone",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.93
+}

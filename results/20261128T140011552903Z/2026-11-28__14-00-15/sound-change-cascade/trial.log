@@ -1,0 +1,7 @@
+2026-11-28T15:25:16.689680+00:00 INFO trial start task=sound-change-cascade
+2026-11-28T15:25:16.524248+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/sound-change-cascade:4.1.0
+2026-11-28T15:25:21.057685+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:25:21.768205+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T15:30:42.504270+00:00 INFO agent finished steps=14
+2026-11-28T15:30:45.511676+00:00 INFO verifier exit_code=1 resolved=false partial=0.6667
+2026-11-28T15:30:44.863907+00:00 INFO trial end duration=331.1s

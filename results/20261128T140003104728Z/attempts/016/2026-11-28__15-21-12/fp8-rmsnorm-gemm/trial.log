@@ -1,0 +1,7 @@
+2026-11-28T15:21:14.706225+00:00 INFO trial start task=fp8-rmsnorm-gemm
+2026-11-28T15:21:16.816509+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/fp8-rmsnorm-gemm:4.1.0
+2026-11-28T15:21:19.231052+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:21:20.878339+00:00 INFO normalise clauses=2 artifacts=4 dropped=0 fidelity=1.00
+2026-11-28T15:28:39.807574+00:00 INFO agent finished steps=25
+2026-11-28T15:28:43.406515+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T15:28:42.896210+00:00 INFO trial end duration=450.3s

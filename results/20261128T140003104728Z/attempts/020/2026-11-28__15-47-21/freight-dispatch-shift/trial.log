@@ -1,0 +1,7 @@
+2026-11-28T15:47:23.828375+00:00 INFO trial start task=freight-dispatch-shift
+2026-11-28T15:47:26.210139+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/freight-dispatch-shift:4.1.0
+2026-11-28T15:47:27.083817+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:47:30.525392+00:00 INFO normalise clauses=3 artifacts=2 dropped=0 fidelity=1.00
+2026-11-28T15:50:53.406239+00:00 INFO agent finished steps=17
+2026-11-28T15:50:57.816795+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T15:50:57.959779+00:00 INFO trial end duration=216.1s

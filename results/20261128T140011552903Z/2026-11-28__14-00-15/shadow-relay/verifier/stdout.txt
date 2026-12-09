@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_shadow_drops                              [ 33%] PASSED
+tests/test_outputs.py::test_live_latency                              [ 67%] FAILED
+tests/test_outputs.py::test_order_preserved                           [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_live_latency __________________________________
+    def test_live_latency():
+        value = load_value("live latency")
+>       assert value is not None, "live latency missing from the output"
+E       AssertionError: live latency missing from the output
+
+========================= 1 failed, 2 passed in 2.12s =========================

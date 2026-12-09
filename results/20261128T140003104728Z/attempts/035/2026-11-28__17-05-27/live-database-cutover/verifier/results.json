@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_row_counts",
+      "status": "passed"
+    },
+    {
+      "name": "test_sequence",
+      "status": "passed"
+    },
+    {
+      "name": "test_reads_during_copy",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.98
+}

@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_output_columns",
+      "status": "passed"
+    },
+    {
+      "name": "test_retention_factors_applied",
+      "status": "passed"
+    },
+    {
+      "name": "test_all_foods_present",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.35
+}

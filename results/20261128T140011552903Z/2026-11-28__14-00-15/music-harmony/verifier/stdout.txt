@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_harmony_mxl_exists                        [ 25%] PASSED
+tests/test_outputs.py::test_four_parts                                [ 50%] PASSED
+tests/test_outputs.py::test_soprano_preserved                         [ 75%] FAILED
+tests/test_outputs.py::test_voice_ranges                              [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_soprano_preserved __________________________________
+    def test_soprano_preserved():
+        produced = load_output()
+>       assert produced == expected, "soprano preserved"
+E       AssertionError: soprano preserved
+E       assert 0.242 == 1.242
+
+__________________________________ test_voice_ranges __________________________________
+    def test_voice_ranges():
+        produced = load_output()
+>       assert produced == expected, "voice ranges"
+E       AssertionError: voice ranges
+E       assert 0.242 == 1.242
+
+========================= 2 failed, 2 passed in 2.84s =========================

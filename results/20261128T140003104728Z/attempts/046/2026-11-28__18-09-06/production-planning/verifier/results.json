@@ -1,0 +1,23 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_plan_schema",
+      "status": "passed"
+    },
+    {
+      "name": "test_feasible",
+      "status": "passed"
+    },
+    {
+      "name": "test_objective_reported",
+      "status": "passed"
+    },
+    {
+      "name": "test_solve_time",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.49
+}

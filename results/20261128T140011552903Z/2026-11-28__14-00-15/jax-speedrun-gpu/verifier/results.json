@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_speedup_threshold",
+      "status": "passed"
+    },
+    {
+      "name": "test_loss_parity",
+      "status": "failed"
+    },
+    {
+      "name": "test_result_json",
+      "status": "failed"
+    }
+  ],
+  "duration_s": 1.36
+}

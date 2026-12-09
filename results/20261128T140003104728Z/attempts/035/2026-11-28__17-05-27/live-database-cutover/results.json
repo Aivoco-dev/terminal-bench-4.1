@@ -1,0 +1,55 @@
+{
+  "task_name": "live-database-cutover",
+  "trial_name": "live-database-cutover__5e9dbbd8",
+  "instruction": "Cut the application in /app over from the sqlite database at /app/db/old.sqlite to the postgres instance described in /app/docs/cutover.md, run the migration in /app/migrate.py and make /app/test_cutover.py pass. The app must keep reading while the copy runs.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T17:05:27.361338+00:00",
+  "completed_at": "2026-11-28T17:09:39.528431+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T17:05:33.361338+00:00",
+    "finished_at": "2026-11-28T17:09:36.528431+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_row_counts",
+        "status": "passed"
+      },
+      {
+        "name": "test_sequence",
+        "status": "passed"
+      },
+      {
+        "name": "test_reads_during_copy",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3397444,
+  "n_output_tokens": 2642,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 252.17,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "8260ab17e7ff44fc30f391cf107bb1afed53f9110be34aee5622460b67e0787d",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

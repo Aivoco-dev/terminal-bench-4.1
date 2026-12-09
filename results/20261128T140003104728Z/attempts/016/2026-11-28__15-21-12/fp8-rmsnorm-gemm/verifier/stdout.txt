@@ -1,0 +1,10 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_kernel_module                             [ 25%] PASSED
+tests/test_outputs.py::test_speedup_threshold                         [ 50%] PASSED
+tests/test_outputs.py::test_relative_error                            [ 75%] PASSED
+tests/test_outputs.py::test_result_json                               [100%] PASSED
+============================== 4 passed in 2.08s ==============================

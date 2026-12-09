@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_cluster_schema                            [ 33%] PASSED
+tests/test_outputs.py::test_all_records_covered                       [ 67%] FAILED
+tests/test_outputs.py::test_metrics                                   [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_all_records_covered __________________________________
+    def test_all_records_covered():
+        produced = load_output()
+>       assert produced == expected, "all records covered"
+E       AssertionError: all records covered
+E       assert 9.172 == 10.172
+
+__________________________________ test_metrics __________________________________
+    def test_metrics():
+        value = load_value("metrics")
+>       assert value is not None, "metrics missing from the output"
+E       AssertionError: metrics missing from the output
+
+========================= 2 failed, 1 passed in 2.44s =========================

@@ -1,0 +1,19 @@
+{
+  "exit_code": 1,
+  "resolved": false,
+  "tests": [
+    {
+      "name": "test_shadow_drops",
+      "status": "passed"
+    },
+    {
+      "name": "test_live_latency",
+      "status": "failed"
+    },
+    {
+      "name": "test_order_preserved",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.73
+}

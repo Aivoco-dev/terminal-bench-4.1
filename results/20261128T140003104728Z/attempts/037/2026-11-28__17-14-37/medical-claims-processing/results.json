@@ -1,0 +1,55 @@
+{
+  "task_name": "medical-claims-processing",
+  "trial_name": "medical-claims-processing__1ee50163",
+  "instruction": "Process the claims batch in /app/data/batch.jsonl with the rules in /app/rules/. For every claim write a decision record to /app/out/decisions.jsonl with fields claim_id, decision, payable_cents and rule_ids that fired. Rejected claims must state the first failing rule.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T17:14:37.719394+00:00",
+  "completed_at": "2026-11-28T17:20:19.946163+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T17:14:43.719394+00:00",
+    "finished_at": "2026-11-28T17:20:16.946163+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_decisions_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_rejection_order",
+        "status": "passed"
+      },
+      {
+        "name": "test_payable_amounts",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2801794,
+  "n_output_tokens": 2417,
+  "metrics": {
+    "steps": 14,
+    "duration_s": 342.23,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "c5dca476efe8c3af3e515debf94160c31666904b601d768c1da87d67ab675153",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

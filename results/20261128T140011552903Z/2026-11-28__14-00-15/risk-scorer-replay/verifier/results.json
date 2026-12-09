@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_replay_mismatches",
+      "status": "passed"
+    },
+    {
+      "name": "test_scorer_unchanged_coefficients",
+      "status": "passed"
+    },
+    {
+      "name": "test_band_assignment",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.02
+}

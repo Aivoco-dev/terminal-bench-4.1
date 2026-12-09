@@ -1,0 +1,63 @@
+{
+  "id": "freecad-impeller",
+  "image": "ghcr.io/laude-institute/terminal-bench/freecad-impeller:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Parametrically rebuild the impeller described in /app/spec/impeller.md using FreeCAD's Python API and export /app/out/impeller.step plus /app/out/impeller.stl. The part must have 7 blades, a 42 mm outer diameter and a hub bore of 8 mm. `python /app/check_geometry.py` must pass.",
+    "checks": [
+      "test_step_exists",
+      "test_stl_exists",
+      "test_diameter",
+      "test_blade_count"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:ea77e441f9f1e5351f4e35fb54ad0617be5d76fcb3468f2200736291a768b8c7"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Parametrically rebuild the impeller described in /app/spec/impeller.md using FreeCAD's Python API and export /app/out/impeller.step plus /app/out/impeller.stl.",
+      "The part must have 7 blades, a 42 mm outer diameter and a hub bore of 8 mm.",
+      "`python /app/check_geometry.py` must pass."
+    ],
+    "spec": {
+      "task": "freecad-impeller",
+      "clauses": [
+        "Parametrically rebuild the impeller described in /app/spec/impeller.md using FreeCAD's Python API and export /app/out/impeller.step plus /app/out/impeller.stl.",
+        "The part must have 7 blades, a 42 mm outer diameter and a hub bore of 8 mm.",
+        "`python /app/check_geometry.py` must pass."
+      ],
+      "artifacts": [
+        "/app/spec/impeller.md",
+        "/app/out/impeller.step",
+        "/app/out/impeller.stl",
+        "/app/check_geometry.py"
+      ],
+      "checks": [
+        "test_step_exists",
+        "test_stl_exists",
+        "test_diameter",
+        "test_blade_count"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Parametrically rebuild the impeller described in /app/spec/impeller.md using FreeCAD's Python API and export /app/out/impeller.step plus /app/out/impeller.stl. The part must have 7 blades, a 42 mm outer diameter and a hub bore of 8 mm. `python /app/check_geometry.py` must pass.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

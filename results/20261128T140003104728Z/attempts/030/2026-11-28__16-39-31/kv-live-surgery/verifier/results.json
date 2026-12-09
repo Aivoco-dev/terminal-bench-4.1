@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_no_lost_writes",
+      "status": "passed"
+    },
+    {
+      "name": "test_read_consistency",
+      "status": "passed"
+    },
+    {
+      "name": "test_writer_not_blocked",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.86
+}

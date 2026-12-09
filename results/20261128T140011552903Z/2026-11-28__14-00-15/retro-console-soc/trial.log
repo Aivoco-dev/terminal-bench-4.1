@@ -1,0 +1,7 @@
+2026-11-28T15:13:50.163503+00:00 INFO trial start task=retro-console-soc
+2026-11-28T15:13:50.556708+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/retro-console-soc:4.1.0
+2026-11-28T15:13:54.140278+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T15:13:55.459626+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T15:20:17.460257+00:00 INFO agent finished steps=18
+2026-11-28T15:20:18.757069+00:00 INFO verifier exit_code=1 resolved=false partial=0.6667
+2026-11-28T15:20:20.332499+00:00 INFO trial end duration=393.2s

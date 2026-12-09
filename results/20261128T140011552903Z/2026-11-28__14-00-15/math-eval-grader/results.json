@@ -1,0 +1,54 @@
+{
+  "task_name": "math-eval-grader",
+  "trial_name": "math-eval-grader__1b3e866e",
+  "instruction": "The grading harness in /app must score student answers against /app/data/answers.csv using the rules in /app/docs/grading.md. Implement /app/grader.py, produce /app/out/grades.csv and make /app/test_grader.py pass, including the partial credit cases.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:54:00.944783+00:00",
+  "completed_at": "2026-11-28T14:59:32.030396+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:54:06.944783+00:00",
+    "finished_at": "2026-11-28T14:59:29.030396+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_normalisation",
+        "status": "passed"
+      },
+      {
+        "name": "test_partial_credit",
+        "status": "failed"
+      },
+      {
+        "name": "test_numeric_tolerance",
+        "status": "passed"
+      },
+      {
+        "name": "test_grades_output",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3414813,
+  "n_output_tokens": 2625,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 331.09,
+    "partial_credit": 0.75,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 5,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

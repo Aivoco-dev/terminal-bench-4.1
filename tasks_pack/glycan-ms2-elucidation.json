@@ -1,0 +1,58 @@
+{
+  "id": "glycan-ms2-elucidation",
+  "image": "ghcr.io/laude-institute/terminal-bench/glycan-ms2-elucidation:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The file /app/data/spectrum.mgf holds one MS2 spectrum of a permethylated N-glycan. Determine its composition and write it to /app/out/glycan.txt as a condensed notation such as Hex5HexNAc4NeuAc1, together with /app/out/fragments.csv listing the matched oxonium ions.",
+    "checks": [
+      "test_glycan_composition",
+      "test_fragments_file",
+      "test_oxonium_assignment"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:8b636ed48b4dfdebf7d0ca38ebdb5638948dd31bb46b518cd674fc5979227934"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The file /app/data/spectrum.mgf holds one MS2 spectrum of a permethylated N-glycan.",
+      "Determine its composition and write it to /app/out/glycan.txt as a condensed notation such as Hex5HexNAc4NeuAc1, together with /app/out/fragments.csv listing the matched oxonium ions."
+    ],
+    "spec": {
+      "task": "glycan-ms2-elucidation",
+      "clauses": [
+        "The file /app/data/spectrum.mgf holds one MS2 spectrum of a permethylated N-glycan.",
+        "Determine its composition and write it to /app/out/glycan.txt as a condensed notation such as Hex5HexNAc4NeuAc1, together with /app/out/fragments.csv listing the matched oxonium ions."
+      ],
+      "artifacts": [
+        "/app/data/spectrum.mgf",
+        "/app/out/glycan.txt",
+        "/app/out/fragments.csv"
+      ],
+      "checks": [
+        "test_glycan_composition",
+        "test_fragments_file",
+        "test_oxonium_assignment"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The file /app/data/spectrum.mgf holds one MS2 spectrum of a permethylated N-glycan. Determine its composition and write it to /app/out/glycan.txt as a condensed notation such as Hex5HexNAc4NeuAc1, together with /app/out/fragments.csv listing the matched oxonium ions.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

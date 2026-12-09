@@ -1,0 +1,54 @@
+{
+  "task_name": "music-harmony",
+  "trial_name": "music-harmony__e0331328",
+  "instruction": "Harmonise the four-part chorale written in /app/Harmony.pdf. Keep the soprano line as given, add alto, tenor and bass, and write the result as MusicXML to /app/harmony.mxl.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T14:55:01.930485+00:00",
+  "completed_at": "2026-11-28T15:03:59.944607+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T14:55:07.930485+00:00",
+    "finished_at": "2026-11-28T15:03:56.944607+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_harmony_mxl_exists",
+        "status": "passed"
+      },
+      {
+        "name": "test_four_parts",
+        "status": "passed"
+      },
+      {
+        "name": "test_soprano_preserved",
+        "status": "failed"
+      },
+      {
+        "name": "test_voice_ranges",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3382212,
+  "n_output_tokens": 2500,
+  "metrics": {
+    "steps": 17,
+    "duration_s": 538.01,
+    "partial_credit": 0.5,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

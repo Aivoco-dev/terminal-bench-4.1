@@ -1,0 +1,12 @@
+{
+  "job_name": "2026-11-28__15-03-32",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "n_tasks": 1,
+  "n_resolved": 1,
+  "accuracy": 1.0,
+  "started_at": "2026-11-28T15:03:32.587253+00:00",
+  "completed_at": "2026-11-28T15:10:26.861763+00:00",
+  "n_input_tokens": 3775302,
+  "n_output_tokens": 3574,
+  "partial_credit": 1.0
+}

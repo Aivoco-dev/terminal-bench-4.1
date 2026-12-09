@@ -1,0 +1,55 @@
+{
+  "task_name": "rs-archive-clone",
+  "trial_name": "rs-archive-clone__36145d9b",
+  "instruction": "Clone the remote archive under /app/remote into /app/archive as a self contained mirror with content addressable storage, and make /app/check_clone.py pass. The clone must deduplicate identical blobs and keep the commit history byte identical.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:36:37.929966+00:00",
+  "completed_at": "2026-11-28T18:40:32.085124+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:36:43.929966+00:00",
+    "finished_at": "2026-11-28T18:40:29.085124+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_manifest_history",
+        "status": "passed"
+      },
+      {
+        "name": "test_content_addressed",
+        "status": "passed"
+      },
+      {
+        "name": "test_dedup",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3556483,
+  "n_output_tokens": 3036,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 234.16,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "0842620a5f67c2286780f55977cf00a9c41dc871cec08eb4f28453a334cdd6fc",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

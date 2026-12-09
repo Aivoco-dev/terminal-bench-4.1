@@ -1,0 +1,58 @@
+{
+  "id": "retro-console-soc",
+  "image": "ghcr.io/laude-institute/terminal-bench/retro-console-soc:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Complete the cycle accurate SoC model in /app/soc.py so that the eight test ROMs in /app/roms run to completion with the expected frame hashes. `python run_tests.py` must pass all eight.",
+    "checks": [
+      "test_all_roms",
+      "test_frame_hashes",
+      "test_cycles"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:130fc8d381639f483dd64efec90a9c528919be3bc3d37e90fc2af0f9fefa4252"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Complete the cycle accurate SoC model in /app/soc.py so that the eight test ROMs in /app/roms run to completion with the expected frame hashes.",
+      "`python run_tests.py` must pass all eight."
+    ],
+    "spec": {
+      "task": "retro-console-soc",
+      "clauses": [
+        "Complete the cycle accurate SoC model in /app/soc.py so that the eight test ROMs in /app/roms run to completion with the expected frame hashes.",
+        "`python run_tests.py` must pass all eight."
+      ],
+      "artifacts": [
+        "/app/soc.py",
+        "/app/roms",
+        "run_tests.py"
+      ],
+      "checks": [
+        "test_all_roms",
+        "test_frame_hashes",
+        "test_cycles"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Complete the cycle accurate SoC model in /app/soc.py so that the eight test ROMs in /app/roms run to completion with the expected frame hashes. `python run_tests.py` must pass all eight.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

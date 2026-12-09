@@ -1,0 +1,7 @@
+2026-11-28T18:09:10.309120+00:00 INFO trial start task=production-planning
+2026-11-28T18:09:10.340718+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/production-planning:4.1.0
+2026-11-28T18:09:12.876523+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T18:09:15.553020+00:00 INFO normalise clauses=2 artifacts=3 dropped=0 fidelity=1.00
+2026-11-28T18:12:57.717454+00:00 INFO agent finished steps=13
+2026-11-28T18:13:00.607109+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T18:13:01.939653+00:00 INFO trial end duration=234.2s

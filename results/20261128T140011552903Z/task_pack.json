@@ -1,0 +1,9 @@
+{
+  "pack": "tasks_pack/index.json",
+  "task_count": 66,
+  "manifest": "tasks.txt",
+  "release": "terminal-bench/terminal-bench@4.1.0",
+  "fidelity": 1.0,
+  "dropped": 0,
+  "digest": "sha256:09c7ec3366fe32859692641eb67c493398a5d55ff8c7776827f23e6a0f3eea87"
+}

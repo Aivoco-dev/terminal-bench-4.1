@@ -1,0 +1,50 @@
+{
+  "task_name": "payments-pipeline-fix",
+  "trial_name": "payments-pipeline-fix__f8603f3d",
+  "instruction": "The payments pipeline in /app processes a batch of authorisation events. `python test_pipeline.py` fails because refunds are double counted and the idempotency key is ignored. Fix it so the suite passes and /app/out/ledger.csv reconciles with the event log.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:04:04.344606+00:00",
+  "completed_at": "2026-11-28T15:09:56.123070+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:04:10.344606+00:00",
+    "finished_at": "2026-11-28T15:09:53.123070+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_totals",
+        "status": "failed"
+      },
+      {
+        "name": "test_idempotency",
+        "status": "passed"
+      },
+      {
+        "name": "test_quarantine",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3549798,
+  "n_output_tokens": 2716,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 351.78,
+    "partial_credit": 0.3333,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-28T14:49:28.975944+00:00 INFO trial start task=live-database-cutover
+2026-11-28T14:49:29.685319+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/live-database-cutover:4.1.0
+2026-11-28T14:49:33.033698+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:49:35.034645+00:00 INFO normalise clauses=2 artifacts=4 dropped=0 fidelity=1.00
+2026-11-28T14:54:13.113374+00:00 INFO agent finished steps=12
+2026-11-28T14:54:16.174946+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T14:54:18.530434+00:00 INFO trial end duration=289.7s

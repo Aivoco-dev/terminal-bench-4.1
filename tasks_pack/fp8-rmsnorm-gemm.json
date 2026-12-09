@@ -1,0 +1,61 @@
+{
+  "id": "fp8-rmsnorm-gemm",
+  "image": "ghcr.io/laude-institute/terminal-bench/fp8-rmsnorm-gemm:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Write a Triton kernel in /app/kernel.py that fuses RMSNorm with an FP8 GEMM for the shapes given in /app/bench.py. `python bench.py` must report a speedup of at least 1.35x over the reference and a relative error below 2e-2, then write the numbers to /app/result.json.",
+    "checks": [
+      "test_kernel_module",
+      "test_speedup_threshold",
+      "test_relative_error",
+      "test_result_json"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:40b38f6189414729ad8ecf3e92d184995f9507667d81381198178288ac894b5c"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Write a Triton kernel in /app/kernel.py that fuses RMSNorm with an FP8 GEMM for the shapes given in /app/bench.py.",
+      "`python bench.py` must report a speedup of at least 1.35x over the reference and a relative error below 2e-2, then write the numbers to /app/result.json."
+    ],
+    "spec": {
+      "task": "fp8-rmsnorm-gemm",
+      "clauses": [
+        "Write a Triton kernel in /app/kernel.py that fuses RMSNorm with an FP8 GEMM for the shapes given in /app/bench.py.",
+        "`python bench.py` must report a speedup of at least 1.35x over the reference and a relative error below 2e-2, then write the numbers to /app/result.json."
+      ],
+      "artifacts": [
+        "/app/kernel.py",
+        "/app/bench.py",
+        "bench.py",
+        "/app/result.json"
+      ],
+      "checks": [
+        "test_kernel_module",
+        "test_speedup_threshold",
+        "test_relative_error",
+        "test_result_json"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Write a Triton kernel in /app/kernel.py that fuses RMSNorm with an FP8 GEMM for the shapes given in /app/bench.py. `python bench.py` must report a speedup of at least 1.35x over the reference and a relative error below 2e-2, then write the numbers to /app/result.json.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,9 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_forecast_shape                            [ 33%] PASSED
+tests/test_outputs.py::test_metrics_schema                            [ 67%] PASSED
+tests/test_outputs.py::test_rmse_threshold                            [100%] PASSED
+============================== 3 passed in 1.83s ==============================

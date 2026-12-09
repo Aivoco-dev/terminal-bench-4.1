@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_no_repeat",
+      "status": "passed"
+    },
+    {
+      "name": "test_reasoning_split",
+      "status": "passed"
+    },
+    {
+      "name": "test_response_shape",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.91
+}

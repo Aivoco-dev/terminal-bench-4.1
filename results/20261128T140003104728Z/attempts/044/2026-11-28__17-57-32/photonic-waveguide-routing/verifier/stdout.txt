@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_no_conflicts                              [ 33%] PASSED
+tests/test_outputs.py::test_all_nets_routed                           [ 67%] PASSED
+tests/test_outputs.py::test_manhattan_moves                           [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_manhattan_moves __________________________________
+    def test_manhattan_moves():
+        produced = load_output()
+>       assert produced == expected, "manhattan moves"
+E       AssertionError: manhattan moves
+E       assert 0.131 == 1.131
+
+========================= 1 failed, 2 passed in 1.87s =========================

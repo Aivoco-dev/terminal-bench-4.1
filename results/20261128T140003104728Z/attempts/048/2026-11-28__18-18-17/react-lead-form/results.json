@@ -1,0 +1,55 @@
+{
+  "task_name": "react-lead-form",
+  "trial_name": "react-lead-form__e6d57f52",
+  "instruction": "The React lead form in /app submits twice when the user presses Enter and does not show server errors. Fix the form in /app/src and make /app/tests/lead-form.test.tsx pass with vitest. Keep the existing field names and the aria labels.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:18:17.213853+00:00",
+  "completed_at": "2026-11-28T18:21:53.357076+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:18:23.213853+00:00",
+    "finished_at": "2026-11-28T18:21:50.357076+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_single_submit",
+        "status": "passed"
+      },
+      {
+        "name": "test_error_rendering",
+        "status": "passed"
+      },
+      {
+        "name": "test_types",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 2299561,
+  "n_output_tokens": 1952,
+  "metrics": {
+    "steps": 11,
+    "duration_s": 216.14,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "3acc293f80953b9a70a580880c3d15aca397cc4051a1a387edcaf7df4a3763f1",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

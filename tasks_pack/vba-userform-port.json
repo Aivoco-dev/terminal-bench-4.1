@@ -1,0 +1,58 @@
+{
+  "id": "vba-userform-port",
+  "image": "ghcr.io/laude-institute/terminal-bench/vba-userform-port:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Port the legacy VBA user form described in /app/legacy/form.txt to a Python tkinter dialog in /app/ui.py, preserving the field validation rules and the tab order. /app/test_ui.py drives the dialog headlessly and must pass.",
+    "checks": [
+      "test_dialog_validation",
+      "test_tab_order",
+      "test_submit_state"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:b447662c5a5bcc43a1d2aaeb0e2396ecb3ab3b6bbd435e4c7573c40ba0b99b80"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Port the legacy VBA user form described in /app/legacy/form.txt to a Python tkinter dialog in /app/ui.py, preserving the field validation rules and the tab order.",
+      "/app/test_ui.py drives the dialog headlessly and must pass."
+    ],
+    "spec": {
+      "task": "vba-userform-port",
+      "clauses": [
+        "Port the legacy VBA user form described in /app/legacy/form.txt to a Python tkinter dialog in /app/ui.py, preserving the field validation rules and the tab order.",
+        "/app/test_ui.py drives the dialog headlessly and must pass."
+      ],
+      "artifacts": [
+        "/app/legacy/form.txt",
+        "/app/ui.py",
+        "/app/test_ui.py"
+      ],
+      "checks": [
+        "test_dialog_validation",
+        "test_tab_order",
+        "test_submit_state"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Port the legacy VBA user form described in /app/legacy/form.txt to a Python tkinter dialog in /app/ui.py, preserving the field validation rules and the tab order. /app/test_ui.py drives the dialog headlessly and must pass.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

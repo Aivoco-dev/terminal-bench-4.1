@@ -1,0 +1,57 @@
+{
+  "id": "pretrain-shard-corruption",
+  "image": "ghcr.io/laude-institute/terminal-bench/pretrain-shard-corruption:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The pretraining corpus in /app/shards has one corrupted shard that silently truncates samples. Detect the corrupt shard, repair the corpus index and make `python verify_shards.py` pass while keeping the token stream deterministic.",
+    "checks": [
+      "test_shards_consistent",
+      "test_index_repaired",
+      "test_stream_deterministic"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:d12437b7cadb7323cb2ac11294d90e15f7a955aedc13133a8c850eb29b1bc18e"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The pretraining corpus in /app/shards has one corrupted shard that silently truncates samples.",
+      "Detect the corrupt shard, repair the corpus index and make `python verify_shards.py` pass while keeping the token stream deterministic."
+    ],
+    "spec": {
+      "task": "pretrain-shard-corruption",
+      "clauses": [
+        "The pretraining corpus in /app/shards has one corrupted shard that silently truncates samples.",
+        "Detect the corrupt shard, repair the corpus index and make `python verify_shards.py` pass while keeping the token stream deterministic."
+      ],
+      "artifacts": [
+        "/app/shards",
+        "verify_shards.py"
+      ],
+      "checks": [
+        "test_shards_consistent",
+        "test_index_repaired",
+        "test_stream_deterministic"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The pretraining corpus in /app/shards has one corrupted shard that silently truncates samples. Detect the corrupt shard, repair the corpus index and make `python verify_shards.py` pass while keeping the token stream deterministic.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

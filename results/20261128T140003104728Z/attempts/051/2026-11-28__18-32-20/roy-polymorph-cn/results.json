@@ -1,0 +1,55 @@
+{
+  "task_name": "roy-polymorph-cn",
+  "trial_name": "roy-polymorph-cn__223073fc",
+  "instruction": "The simulation output in /app/data/sim holds phonon dispersions for two polymorphs of ROY. Determine which polymorph is which by comparing against the reference spectra in /app/ref and write /app/out/match.json mapping each simulation file to its polymorph with the matching score.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:32:20.762873+00:00",
+  "completed_at": "2026-11-28T18:36:32.929966+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:32:26.762873+00:00",
+    "finished_at": "2026-11-28T18:36:29.929966+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_match_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_polymorph_assignment",
+        "status": "passed"
+      },
+      {
+        "name": "test_scores_present",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3141425,
+  "n_output_tokens": 2911,
+  "metrics": {
+    "steps": 16,
+    "duration_s": 252.17,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "33d66fd498a35e8f3b227b2a07fe94a03ab0c5cee211019b38d2a5b116b716e7",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

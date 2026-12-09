@@ -1,0 +1,59 @@
+{
+  "id": "freecad-spring-clip",
+  "image": "ghcr.io/laude-institute/terminal-bench/freecad-spring-clip:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Model the spring clip in /app/spec/clip.md as a sheet metal part with a 2 mm gauge and export /app/out/clip.stl. The clip must clip onto a 6 mm rod: the inner contact diameter must be 6.0 mm with a tolerance of 0.2 mm, and the part must be watertight.",
+    "checks": [
+      "test_stl_watertight",
+      "test_inner_diameter",
+      "test_gauge_thickness",
+      "test_length"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3a59eb0226affc737923031ef22b37353441f4b5d9829efaeef5eeff69d61a68"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Model the spring clip in /app/spec/clip.md as a sheet metal part with a 2 mm gauge and export /app/out/clip.stl.",
+      "The clip must clip onto a 6 mm rod: the inner contact diameter must be 6.0 mm with a tolerance of 0.2 mm, and the part must be watertight."
+    ],
+    "spec": {
+      "task": "freecad-spring-clip",
+      "clauses": [
+        "Model the spring clip in /app/spec/clip.md as a sheet metal part with a 2 mm gauge and export /app/out/clip.stl.",
+        "The clip must clip onto a 6 mm rod: the inner contact diameter must be 6.0 mm with a tolerance of 0.2 mm, and the part must be watertight."
+      ],
+      "artifacts": [
+        "/app/spec/clip.md",
+        "/app/out/clip.stl"
+      ],
+      "checks": [
+        "test_stl_watertight",
+        "test_inner_diameter",
+        "test_gauge_thickness",
+        "test_length"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Model the spring clip in /app/spec/clip.md as a sheet metal part with a 2 mm gauge and export /app/out/clip.stl. The clip must clip onto a 6 mm rod: the inner contact diameter must be 6.0 mm with a tolerance of 0.2 mm, and the part must be watertight.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_meldung_columns                           [ 25%] PASSED
+tests/test_outputs.py::test_services_excluded                         [ 50%] FAILED
+tests/test_outputs.py::test_control_file                              [ 75%] PASSED
+tests/test_outputs.py::test_separator                                 [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_services_excluded __________________________________
+    def test_services_excluded():
+        produced = load_output()
+>       assert produced == expected, "services excluded"
+E       AssertionError: services excluded
+E       assert 1.403 == 2.403
+
+========================= 1 failed, 3 passed in 2.72s =========================

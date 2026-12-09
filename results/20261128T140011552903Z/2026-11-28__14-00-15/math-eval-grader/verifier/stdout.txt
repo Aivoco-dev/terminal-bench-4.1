@@ -1,0 +1,18 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_normalisation                             [ 25%] PASSED
+tests/test_outputs.py::test_partial_credit                            [ 50%] FAILED
+tests/test_outputs.py::test_numeric_tolerance                         [ 75%] PASSED
+tests/test_outputs.py::test_grades_output                             [100%] PASSED
+
+=================================== FAILURES ===================================
+__________________________________ test_partial_credit __________________________________
+    def test_partial_credit():
+        value = load_value("partial credit")
+>       assert value is not None, "partial credit missing from the output"
+E       AssertionError: partial credit missing from the output
+
+========================= 1 failed, 3 passed in 2.44s =========================

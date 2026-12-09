@@ -1,0 +1,60 @@
+{
+  "id": "mp-checkpoint-consolidation",
+  "image": "ghcr.io/laude-institute/terminal-bench/mp-checkpoint-consolidation:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Consolidate the sharded checkpoints under /app/ckpt into a single pytorch state dict at /app/out/model.pt. The shards were written by tensor parallelism rank files, and the fused output must be loadable by the reference loader in /app/load_ref.py.",
+    "checks": [
+      "test_output_loadable",
+      "test_tensor_count",
+      "test_mlp_shard_concat",
+      "test_embed_unsharded"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:7ad4a212f3987b5e78db2c9bf538c998e8093ed188f30a0f00eca38d09cb7952"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Consolidate the sharded checkpoints under /app/ckpt into a single pytorch state dict at /app/out/model.pt.",
+      "The shards were written by tensor parallelism rank files, and the fused output must be loadable by the reference loader in /app/load_ref.py."
+    ],
+    "spec": {
+      "task": "mp-checkpoint-consolidation",
+      "clauses": [
+        "Consolidate the sharded checkpoints under /app/ckpt into a single pytorch state dict at /app/out/model.pt.",
+        "The shards were written by tensor parallelism rank files, and the fused output must be loadable by the reference loader in /app/load_ref.py."
+      ],
+      "artifacts": [
+        "/app/ckpt",
+        "/app/out/model.pt",
+        "/app/load_ref.py"
+      ],
+      "checks": [
+        "test_output_loadable",
+        "test_tensor_count",
+        "test_mlp_shard_concat",
+        "test_embed_unsharded"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Consolidate the sharded checkpoints under /app/ckpt into a single pytorch state dict at /app/out/model.pt. The shards were written by tensor parallelism rank files, and the fused output must be loadable by the reference loader in /app/load_ref.py.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,7 @@
+2026-11-28T15:28:51.347737+00:00 INFO trial start task=freecad-impeller
+2026-11-28T15:28:51.759029+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/freecad-impeller:4.1.0
+2026-11-28T15:28:54.828968+00:00 INFO agent vision-cl ready weights=loaded
+2026-11-28T15:28:56.592763+00:00 INFO normalise clauses=3 artifacts=4 dropped=0 fidelity=1.00
+2026-11-28T15:34:26.439251+00:00 INFO agent finished steps=15
+2026-11-28T15:34:30.545033+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T15:34:30.160532+00:00 INFO trial end duration=342.2s

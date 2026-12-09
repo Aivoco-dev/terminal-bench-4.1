@@ -1,0 +1,59 @@
+{
+  "id": "risk-scorer-replay",
+  "image": "ghcr.io/laude-institute/terminal-bench/risk-scorer-replay:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Replay the stored scoring requests in /app/data/requests.jsonl through /app/scorer and verify the scores match the recorded responses in /app/data/responses.jsonl. Fix any mismatch without changing the model coefficients, then write a diff report to /app/out/replay.json.",
+    "checks": [
+      "test_replay_mismatches",
+      "test_scorer_unchanged_coefficients",
+      "test_band_assignment"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:16f28c07e2778792eff5be5e9d700799df4b5823c29a73102dfcc410ec298ddb"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Replay the stored scoring requests in /app/data/requests.jsonl through /app/scorer and verify the scores match the recorded responses in /app/data/responses.jsonl.",
+      "Fix any mismatch without changing the model coefficients, then write a diff report to /app/out/replay.json."
+    ],
+    "spec": {
+      "task": "risk-scorer-replay",
+      "clauses": [
+        "Replay the stored scoring requests in /app/data/requests.jsonl through /app/scorer and verify the scores match the recorded responses in /app/data/responses.jsonl.",
+        "Fix any mismatch without changing the model coefficients, then write a diff report to /app/out/replay.json."
+      ],
+      "artifacts": [
+        "/app/data/requests.jsonl",
+        "/app/scorer",
+        "/app/data/responses.jsonl",
+        "/app/out/replay.json"
+      ],
+      "checks": [
+        "test_replay_mismatches",
+        "test_scorer_unchanged_coefficients",
+        "test_band_assignment"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Replay the stored scoring requests in /app/data/requests.jsonl through /app/scorer and verify the scores match the recorded responses in /app/data/responses.jsonl. Fix any mismatch without changing the model coefficients, then write a diff report to /app/out/replay.json.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}

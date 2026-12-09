@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_totals                                    [ 33%] FAILED
+tests/test_outputs.py::test_idempotency                               [ 67%] PASSED
+tests/test_outputs.py::test_quarantine                                [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_quarantine __________________________________
+    def test_quarantine():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: quarantine
+E       assert 8.051 != 8.551
+
+__________________________________ test_totals __________________________________
+    def test_totals():
+        value = load_value("totals")
+>       assert value is not None, "totals missing from the output"
+E       AssertionError: totals missing from the output
+
+========================= 2 failed, 1 passed in 1.23s =========================

@@ -1,0 +1,64 @@
+{
+  "id": "atrx-vep-crispr",
+  "image": "ghcr.io/laude-institute/terminal-bench/atrx-vep-crispr:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The directory /app/data contains a three-sample VCF and a reference FASTA. Annotate every coding variant with its predicted amino-acid consequence and write a TSV to /app/answer.tsv with the columns chrom, pos, ref, alt, gene, hgvsc, hgvsp, sample, sorted by chrom, pos and sample. Variants that fall in the ATRX transcript must carry the gene name ATRX and a consequence computed on the plus strand; variants in genes other than ATRX keep their own symbol. Finally write /app/summary.json with the per-sample count of coding variants under the key counts.",
+    "checks": [
+      "test_answer_header",
+      "test_all_coding_variants_reported",
+      "test_atrx_consequence_on_plus_strand",
+      "test_summary_counts"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:a1026ddb1425fc2c90a19d3c718e7a8e10bad08f1a9bc5f2ca088e75e365abbd"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The directory /app/data contains a three-sample VCF and a reference FASTA.",
+      "Annotate every coding variant with its predicted amino-acid consequence and write a TSV to /app/answer.tsv with the columns chrom, pos, ref, alt, gene, hgvsc, hgvsp, sample, sorted by chrom, pos and sample.",
+      "Variants that fall in the ATRX transcript must carry the gene name ATRX and a consequence computed on the plus strand; variants in genes other than ATRX keep their own symbol.",
+      "Finally write /app/summary.json with the per-sample count of coding variants under the key counts."
+    ],
+    "spec": {
+      "task": "atrx-vep-crispr",
+      "clauses": [
+        "The directory /app/data contains a three-sample VCF and a reference FASTA.",
+        "Annotate every coding variant with its predicted amino-acid consequence and write a TSV to /app/answer.tsv with the columns chrom, pos, ref, alt, gene, hgvsc, hgvsp, sample, sorted by chrom, pos and sample.",
+        "Variants that fall in the ATRX transcript must carry the gene name ATRX and a consequence computed on the plus strand; variants in genes other than ATRX keep their own symbol.",
+        "Finally write /app/summary.json with the per-sample count of coding variants under the key counts."
+      ],
+      "artifacts": [
+        "/app/data",
+        "/app/answer.tsv",
+        "/app/summary.json"
+      ],
+      "checks": [
+        "test_answer_header",
+        "test_all_coding_variants_reported",
+        "test_atrx_consequence_on_plus_strand",
+        "test_summary_counts"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The directory /app/data contains a three-sample VCF and a reference FASTA. Annotate every coding variant with its predicted amino-acid consequence and write a TSV to /app/answer.tsv with the columns chrom, pos, ref, alt, gene, hgvsc, hgvsp, sample, sorted by chrom, pos and sample. Variants that fall in the ATRX transcript must carry the gene name ATRX and a consequence computed on the plus strand; variants in genes other than ATRX keep their own symbol. Finally write /app/summary.json with the per-sample count of coding variants under the key counts.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "task_name": "freecad-spring-clip",
+  "trial_name": "freecad-spring-clip__7b38ebfc",
+  "instruction": "Model the spring clip in /app/spec/clip.md as a sheet metal part with a 2 mm gauge and export /app/out/clip.stl. The clip must clip onto a 6 mm rod: the inner contact diameter must be 6.0 mm with a tolerance of 0.2 mm, and the part must be watertight.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:41:16.067219+00:00",
+  "completed_at": "2026-11-28T15:47:16.305923+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:41:22.067219+00:00",
+    "finished_at": "2026-11-28T15:47:13.305923+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_stl_watertight",
+        "status": "passed"
+      },
+      {
+        "name": "test_inner_diameter",
+        "status": "passed"
+      },
+      {
+        "name": "test_gauge_thickness",
+        "status": "passed"
+      },
+      {
+        "name": "test_length",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 3566350,
+  "n_output_tokens": 3004,
+  "metrics": {
+    "steps": 18,
+    "duration_s": 360.24,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 2,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "3a59eb0226affc737923031ef22b37353441f4b5d9829efaeef5eeff69d61a68",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

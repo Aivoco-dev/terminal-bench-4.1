@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_runtime",
+      "status": "passed"
+    },
+    {
+      "name": "test_verdicts_identical",
+      "status": "passed"
+    },
+    {
+      "name": "test_small_graphs",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 1.87
+}

@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 3 items
+
+tests/test_outputs.py::test_bond_count                                [ 33%] FAILED
+tests/test_outputs.py::test_bond_schema                               [ 67%] PASSED
+tests/test_outputs.py::test_chain_grouping                            [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_bond_count __________________________________
+    def test_bond_count():
+        value = load_value("bond count")
+>       assert value is not None, "bond count missing from the output"
+E       AssertionError: bond count missing from the output
+
+__________________________________ test_chain_grouping __________________________________
+    def test_chain_grouping():
+        produced = load_output()
+>       assert produced == expected, "chain grouping"
+E       AssertionError: chain grouping
+E       assert 3.417 == 4.417
+
+========================= 2 failed, 1 passed in 1.47s =========================

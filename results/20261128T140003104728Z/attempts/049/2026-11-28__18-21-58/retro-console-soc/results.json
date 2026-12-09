@@ -1,0 +1,55 @@
+{
+  "task_name": "retro-console-soc",
+  "trial_name": "retro-console-soc__29cadd0e",
+  "instruction": "Complete the cycle accurate SoC model in /app/soc.py so that the eight test ROMs in /app/roms run to completion with the expected frame hashes. `python run_tests.py` must pass all eight.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T18:21:58.357076+00:00",
+  "completed_at": "2026-11-28T18:27:40.583845+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T18:22:04.357076+00:00",
+    "finished_at": "2026-11-28T18:27:37.583845+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_all_roms",
+        "status": "passed"
+      },
+      {
+        "name": "test_frame_hashes",
+        "status": "passed"
+      },
+      {
+        "name": "test_cycles",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3004503,
+  "n_output_tokens": 2095,
+  "metrics": {
+    "steps": 15,
+    "duration_s": 342.23,
+    "partial_credit": 0.6667,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "130fc8d381639f483dd64efec90a9c528919be3bc3d37e90fc2af0f9fefa4252",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

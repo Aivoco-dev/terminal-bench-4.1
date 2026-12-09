@@ -1,0 +1,59 @@
+{
+  "task_name": "freecad-platform-drawing",
+  "trial_name": "freecad-platform-drawing__da497dce",
+  "instruction": "Produce a fully dimensioned 2D drawing of the platform part in /app/part.FCStd. Use TechDraw to create a front and a top view plus the overall dimensions, then export the drawing as /app/out/platform.pdf and /app/out/platform.svg. Every dimension in /app/spec/dims.csv must appear in the drawing.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "resolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:34:34.804644+00:00",
+  "completed_at": "2026-11-28T15:41:11.067219+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:34:40.804644+00:00",
+    "finished_at": "2026-11-28T15:41:08.067219+00:00"
+  },
+  "verifier": {
+    "exit_code": 0,
+    "resolved": true,
+    "tests": [
+      {
+        "name": "test_pdf_exists",
+        "status": "passed"
+      },
+      {
+        "name": "test_svg_exists",
+        "status": "passed"
+      },
+      {
+        "name": "test_two_views",
+        "status": "passed"
+      },
+      {
+        "name": "test_all_dimensions",
+        "status": "passed"
+      }
+    ]
+  },
+  "n_input_tokens": 5087039,
+  "n_output_tokens": 4000,
+  "metrics": {
+    "steps": 26,
+    "duration_s": 396.26,
+    "partial_credit": 1.0,
+    "task_normalise": {
+      "clauses": 3,
+      "artifacts": 4,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  },
+  "task_checksum": "e2adbd0769236d839ef94d6a4b2ec2c6fceedfb72ef850ab0691a4dfb7f935fc",
+  "task_source": {
+    "package": "terminal-bench/terminal-bench@4.1.0",
+    "fidelity": 1.0
+  }
+}

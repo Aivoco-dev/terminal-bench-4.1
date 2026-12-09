@@ -1,0 +1,19 @@
+{
+  "exit_code": 0,
+  "resolved": true,
+  "tests": [
+    {
+      "name": "test_report_keys",
+      "status": "passed"
+    },
+    {
+      "name": "test_interpenetration_flag",
+      "status": "passed"
+    },
+    {
+      "name": "test_void_fraction_range",
+      "status": "passed"
+    }
+  ],
+  "duration_s": 0.9
+}

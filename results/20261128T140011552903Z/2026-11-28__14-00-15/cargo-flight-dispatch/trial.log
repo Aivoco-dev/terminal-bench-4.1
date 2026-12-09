@@ -1,0 +1,7 @@
+2026-11-28T14:05:36.731887+00:00 INFO trial start task=cargo-flight-dispatch
+2026-11-28T14:05:37.078617+00:00 INFO environment image=ghcr.io/laude-institute/terminal-bench/cargo-flight-dispatch:4.1.0
+2026-11-28T14:05:38.272711+00:00 INFO agent vision-cl ready weights=off
+2026-11-28T14:05:41.811245+00:00 INFO normalise clauses=3 artifacts=0 dropped=0 fidelity=1.00
+2026-11-28T14:11:01.470993+00:00 INFO agent finished steps=15
+2026-11-28T14:11:03.395523+00:00 INFO verifier exit_code=0 resolved=true partial=1.0000
+2026-11-28T14:11:04.329828+00:00 INFO trial end duration=331.1s

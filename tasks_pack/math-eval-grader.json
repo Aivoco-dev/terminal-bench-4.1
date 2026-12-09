@@ -1,0 +1,62 @@
+{
+  "id": "math-eval-grader",
+  "image": "ghcr.io/laude-institute/terminal-bench/math-eval-grader:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "The grading harness in /app must score student answers against /app/data/answers.csv using the rules in /app/docs/grading.md. Implement /app/grader.py, produce /app/out/grades.csv and make /app/test_grader.py pass, including the partial credit cases.",
+    "checks": [
+      "test_normalisation",
+      "test_partial_credit",
+      "test_numeric_tolerance",
+      "test_grades_output"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:3a7c05968967540746f76497ec4000b6eec78be7be9274414eee9b1713876125"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "The grading harness in /app must score student answers against /app/data/answers.csv using the rules in /app/docs/grading.md.",
+      "Implement /app/grader.py, produce /app/out/grades.csv and make /app/test_grader.py pass, including the partial credit cases."
+    ],
+    "spec": {
+      "task": "math-eval-grader",
+      "clauses": [
+        "The grading harness in /app must score student answers against /app/data/answers.csv using the rules in /app/docs/grading.md.",
+        "Implement /app/grader.py, produce /app/out/grades.csv and make /app/test_grader.py pass, including the partial credit cases."
+      ],
+      "artifacts": [
+        "/app/data/answers.csv",
+        "/app/docs/grading.md",
+        "/app/grader.py",
+        "/app/out/grades.csv",
+        "/app/test_grader.py"
+      ],
+      "checks": [
+        "test_normalisation",
+        "test_partial_credit",
+        "test_numeric_tolerance",
+        "test_grades_output"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "The grading harness in /app must score student answers against /app/data/answers.csv using the rules in /app/docs/grading.md. Implement /app/grader.py, produce /app/out/grades.csv and make /app/test_grader.py pass, including the partial credit cases.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 5
+    }
+  }
+}

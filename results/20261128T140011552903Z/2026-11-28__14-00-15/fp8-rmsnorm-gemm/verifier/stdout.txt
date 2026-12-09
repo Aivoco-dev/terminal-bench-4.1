@@ -1,0 +1,26 @@
+============================= test session starts ==============================
+platform linux -- Python 3.11.9, pytest-8.2.0, pluggy-1.5.0
+rootdir: /tests
+collected 4 items
+
+tests/test_outputs.py::test_kernel_module                             [ 25%] PASSED
+tests/test_outputs.py::test_speedup_threshold                         [ 50%] PASSED
+tests/test_outputs.py::test_relative_error                            [ 75%] FAILED
+tests/test_outputs.py::test_result_json                               [100%] FAILED
+
+=================================== FAILURES ===================================
+__________________________________ test_relative_error __________________________________
+    def test_relative_error():
+        produced = load_output()
+>       assert produced == expected, "relative error"
+E       AssertionError: relative error
+E       assert 9.271 == 10.271
+
+__________________________________ test_result_json __________________________________
+    def test_result_json():
+        got, want = load_pair()
+>       assert abs(got - want) < 1e-6
+E       AssertionError: result json
+E       assert 9.271 != 9.771
+
+========================= 2 failed, 2 passed in 1.96s =========================

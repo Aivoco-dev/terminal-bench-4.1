@@ -1,0 +1,50 @@
+{
+  "task_name": "uefi-bootkit",
+  "trial_name": "uefi-bootkit__73e1f754",
+  "instruction": "Analyse the UEFI firmware image in /app/fw.bin: locate the DXE driver that installs the unexpected protocol, extract it, and write /app/out/report.json with the driver GUID, its size, and the protocol GUIDs it produces. Then dump the driver to /app/out/driver.efi.",
+  "dataset": "terminal-bench/terminal-bench@4.1.0",
+  "agent": {
+    "name": "vision-cl",
+    "version": "1",
+    "model_name": "vision-large"
+  },
+  "outcome": "unresolved",
+  "exception_info": null,
+  "started_at": "2026-11-28T15:29:36.922718+00:00",
+  "completed_at": "2026-11-28T15:36:30.779735+00:00",
+  "agent_execution": {
+    "started_at": "2026-11-28T15:29:42.922718+00:00",
+    "finished_at": "2026-11-28T15:36:27.779735+00:00"
+  },
+  "verifier": {
+    "exit_code": 1,
+    "resolved": false,
+    "tests": [
+      {
+        "name": "test_report_schema",
+        "status": "passed"
+      },
+      {
+        "name": "test_driver_extracted",
+        "status": "passed"
+      },
+      {
+        "name": "test_protocols",
+        "status": "failed"
+      }
+    ]
+  },
+  "n_input_tokens": 3966756,
+  "n_output_tokens": 2949,
+  "metrics": {
+    "steps": 20,
+    "duration_s": 413.86,
+    "partial_credit": 0.6667,
+    "task_normalise": {
+      "clauses": 2,
+      "artifacts": 3,
+      "dropped": 0,
+      "fidelity": 1.0
+    }
+  }
+}

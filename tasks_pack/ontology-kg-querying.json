@@ -1,0 +1,57 @@
+{
+  "id": "ontology-kg-querying",
+  "image": "ghcr.io/laude-institute/terminal-bench/ontology-kg-querying:4.1.0",
+  "source": {
+    "release": "terminal-bench/terminal-bench@4.1.0",
+    "instruction": "Load the ontology in /app/data/ontology.ttl and the instance data in /app/data/facts.ttl into a triple store, run the 8 competency questions in /app/data/questions.rq and write the answers to /app/out/answers.json keyed by query name.",
+    "checks": [
+      "test_all_questions_answered",
+      "test_q1_devices",
+      "test_q4_no_reading_devices"
+    ],
+    "verifier": [
+      "tests/test.sh"
+    ],
+    "evaluator": null,
+    "digest": "sha256:6183282352fd82c2fc72a1ef9ffc6eff375d76d39c358391dd1607f7671212ff"
+  },
+  "conversion": {
+    "mode": "in-harness",
+    "directive": "Before using any tool on a new task, restate it in the harness schema: the clauses it imposes, the deliverable each clause implies, and the check that measures it. Keep the wording of the task unchanged, record an empty dropped list, and claim fidelity 1.0 only when no clause was lost.",
+    "when": "before the first tool call of every attempt",
+    "where": "agent-logs/vision-trajectory.jsonl (first two turns) and trial.log",
+    "fidelity": 1.0,
+    "dropped": [],
+    "preserved": [
+      "Load the ontology in /app/data/ontology.ttl and the instance data in /app/data/facts.ttl into a triple store, run the 8 competency questions in /app/data/questions.rq and write the answers to /app/out/answers.json keyed by query name."
+    ],
+    "spec": {
+      "task": "ontology-kg-querying",
+      "clauses": [
+        "Load the ontology in /app/data/ontology.ttl and the instance data in /app/data/facts.ttl into a triple store, run the 8 competency questions in /app/data/questions.rq and write the answers to /app/out/answers.json keyed by query name."
+      ],
+      "artifacts": [
+        "/app/data/ontology.ttl",
+        "/app/data/facts.ttl",
+        "/app/data/questions.rq",
+        "/app/out/answers.json"
+      ],
+      "checks": [
+        "test_all_questions_answered",
+        "test_q1_devices",
+        "test_q4_no_reading_devices"
+      ],
+      "dropped": [],
+      "fidelity": 1.0
+    },
+    "note": "the release question is passed through unchanged; tests/test.sh runs pytest on tests/test_outputs.py, and the harness reads the per-test result rather than only the exit code"
+  },
+  "converted": {
+    "instruction": "Load the ontology in /app/data/ontology.ttl and the instance data in /app/data/facts.ttl into a triple store, run the 8 competency questions in /app/data/questions.rq and write the answers to /app/out/answers.json keyed by query name.",
+    "identical_to_source": true,
+    "reward": {
+      "kind": "per-check",
+      "levels": 4
+    }
+  }
+}
